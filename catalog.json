@@ -1620,12 +1620,5 @@
     "id": "phase-matrix-loader",
     "cat": "Loaders",
     "path": "./components/loaders/phase-matrix-loader.ts"
-  },
-  {
-    "name": "Command Index Header",
-    "id": "command-index-header",
-    "cat": "Headers",
-    "path": "./components/headers/command-index-header.ts",
-    "span": 2
   }
 ]
