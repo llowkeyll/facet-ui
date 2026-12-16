@@ -78,6 +78,13 @@ try {
     await demo.getByText('25:00').waitFor()
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Gradient Studio')
+    const demo = page.locator('.example')
+    await demo.getByLabel('Angle').press('ArrowRight')
+    assert.match(await demo.locator('output').innerText(), /121deg/)
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()
@@ -123,4 +130,3 @@ try {
   await browser.close()
   server.httpServer.close()
 }
-

@@ -1,5 +1,11 @@
 [
   {
+    "name": "Gradient Studio",
+    "id": "gradient-studio",
+    "cat": "Inputs",
+    "path": "./components/inputs/gradient-studio.ts"
+  },
+  {
     "name": "Focus Timer",
     "id": "focus-timer",
     "cat": "Cards",
