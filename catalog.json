@@ -198,6 +198,12 @@
     "path": "./components/inputs/chroma-plane.ts"
   },
   {
+    "name": "Fold Receipt",
+    "id": "fold-receipt",
+    "cat": "Cards",
+    "path": "./components/cards/fold-receipt.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

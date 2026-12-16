@@ -253,6 +253,11 @@ try {
                 check(el('output').textContent.includes('90%'))
                 break
               }
+              case 'fold-receipt': {
+                el('button').click()
+                check(!el('#lines').inert)
+                break
+              }
               // component checks
               default:
                 return false
