@@ -63,6 +63,11 @@ try {
                 check(el('button').ariaPressed === 'true')
                 break
               }
+              case 'gravity-dock': {
+                el('button:last-child').click()
+                check(el('output').textContent === 'Export')
+                break
+              }
               // component checks
               default:
                 return false

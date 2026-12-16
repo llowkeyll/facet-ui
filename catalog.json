@@ -6,6 +6,12 @@
     "path": "./components/buttons/flux-launch.ts"
   },
   {
+    "name": "Gravity Dock",
+    "id": "gravity-dock",
+    "cat": "Navigation",
+    "path": "./components/navigation/gravity-dock.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
