@@ -36,6 +36,12 @@
     "path": "./components/cards/postcard-stack.ts"
   },
   {
+    "name": "Signal Console",
+    "id": "signal-console",
+    "cat": "Overlays",
+    "path": "./components/overlays/signal-console.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

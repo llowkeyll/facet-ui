@@ -93,6 +93,12 @@ try {
                 check(el('.back').disabled)
                 break
               }
+              case 'signal-console': {
+                el('input').value = 'tests'
+                el('input').dispatchEvent(new Event('input'))
+                check(root.querySelectorAll('button:not([hidden])').length === 1)
+                break
+              }
               // component checks
               default:
                 return false
