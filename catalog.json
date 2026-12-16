@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Rubber Band Range",
-    "id": "rubber-band-range",
-    "cat": "Inputs",
-    "path": "./components/inputs/rubber-band-range.ts"
-  },
-  {
     "name": "Floating Label Stack",
     "id": "floating-label-stack",
     "cat": "Inputs",
