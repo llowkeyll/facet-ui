@@ -1164,12 +1164,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Nested Context Tree",
-    "id": "nested-context-tree",
-    "cat": "Navigation",
-    "path": "./components/navigation/nested-context-tree.ts"
-  },
-  {
     "name": "Radial Action Navigator",
     "id": "radial-action-navigator",
     "cat": "Navigation",
