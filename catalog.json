@@ -1488,5 +1488,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/inline-status-notice.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Signal Feedback Banner",
+    "id": "signal-feedback-banner",
+    "cat": "Feedback",
+    "path": "./components/feedback/signal-feedback-banner.ts",
+    "span": "1x1"
   }
 ]
