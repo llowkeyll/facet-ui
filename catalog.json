@@ -1244,12 +1244,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Swipe Notice",
-    "id": "toast-swipe-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/toast-swipe-notice.ts"
-  },
-  {
     "name": "Stack Notice",
     "id": "toast-stack-notice",
     "cat": "Feedback",
