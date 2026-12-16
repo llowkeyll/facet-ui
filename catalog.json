@@ -1376,5 +1376,12 @@
     "cat": "Data display",
     "path": "./components/data-display/delta-kpi-indicator.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Signal Strength Metric",
+    "id": "signal-strength-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/signal-strength-metric.ts",
+    "span": "1x1"
   }
 ]
