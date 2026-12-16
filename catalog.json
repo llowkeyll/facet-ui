@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Compare Reveal Slider",
-    "id": "compare-reveal-slider",
-    "cat": "Media",
-    "path": "./components/media/compare-reveal-slider.ts"
-  },
-  {
     "name": "Roving Command List",
     "id": "roving-command-list",
     "cat": "Navigation",
