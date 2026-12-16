@@ -228,6 +228,12 @@
     "path": "./components/navigation/session-rail.ts"
   },
   {
+    "name": "Page Curl",
+    "id": "page-curl",
+    "cat": "Navigation",
+    "path": "./components/navigation/page-curl.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

@@ -280,6 +280,11 @@ try {
                 check(el('button:last-of-type').ariaPressed === 'true')
                 break
               }
+              case 'page-curl': {
+                el('button').click()
+                check(el('b').textContent === 'Return')
+                break
+              }
               // component checks
               default:
                 return false
