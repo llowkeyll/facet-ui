@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Slide Toggle",
-    "id": "toggle-slide-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/toggle-slide-toggle.ts"
-  },
-  {
     "name": "Pulse Toggle",
     "id": "toggle-pulse-toggle",
     "cat": "Toggles",
