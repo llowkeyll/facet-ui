@@ -1622,13 +1622,6 @@
     "path": "./components/loaders/phase-matrix-loader.ts"
   },
   {
-    "name": "Scroll Story Header",
-    "id": "scroll-story-header",
-    "cat": "Headers",
-    "path": "./components/headers/scroll-story-header.ts",
-    "span": 3
-  },
-  {
     "name": "Responsive Mega Header",
     "id": "responsive-mega-header",
     "cat": "Headers",
