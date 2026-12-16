@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Spotlight Trigger",
-    "id": "spotlight-trigger",
-    "cat": "Buttons",
-    "path": "./components/buttons/spotlight-trigger.ts"
-  },
-  {
     "name": "Split Command Button",
     "id": "split-command-button",
     "cat": "Buttons",
