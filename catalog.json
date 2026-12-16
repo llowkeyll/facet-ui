@@ -54,6 +54,12 @@
     "path": "./components/overlays/canvas-context-menu.ts"
   },
   {
+    "name": "Route Wizard",
+    "id": "route-wizard",
+    "cat": "Navigation",
+    "path": "./components/navigation/route-wizard.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

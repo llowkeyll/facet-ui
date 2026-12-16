@@ -113,6 +113,11 @@ try {
                 check(el('div').hidden)
                 break
               }
+              case 'route-wizard': {
+                el('.primary').click()
+                check(el('label').textContent === 'Audience')
+                break
+              }
               // component checks
               default:
                 return false

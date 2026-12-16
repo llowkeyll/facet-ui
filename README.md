@@ -1,6 +1,6 @@
 # Facet UI
 
-A local playground for 135 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+A local playground for 136 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
 
 ![Facet component gallery](docs/gallery.png)
 
