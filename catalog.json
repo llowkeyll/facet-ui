@@ -1341,5 +1341,12 @@
     "cat": "Cards",
     "path": "./components/cards/sticky-story-layout.ts",
     "span": "2x2"
+  },
+  {
+    "name": "Orbit Product Display",
+    "id": "orbit-product-display",
+    "cat": "Cards",
+    "path": "./components/cards/orbit-product-display.ts",
+    "span": "2x2"
   }
 ]
