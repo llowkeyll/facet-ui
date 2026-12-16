@@ -1096,5 +1096,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/orbiting-shortcut-dock.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Glide Navigation Action",
+    "id": "glide-navigation-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/glide-navigation-action.ts",
+    "span": "1x1"
   }
 ]
