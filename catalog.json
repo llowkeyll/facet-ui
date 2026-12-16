@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Number Odometer XL",
-    "id": "number-odometer-xl",
-    "cat": "Data display",
-    "path": "./components/data-display/number-odometer-xl.ts"
-  },
-  {
     "name": "Sibling Metric Row",
     "id": "sibling-metric-row",
     "cat": "Data display",
