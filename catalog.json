@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Velocity Carousel",
-    "id": "velocity-carousel",
-    "cat": "Media",
-    "path": "./components/media/velocity-carousel.ts"
-  },
-  {
     "name": "Morph Tabs",
     "id": "morph-tabs",
     "cat": "Navigation",
