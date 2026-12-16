@@ -1674,12 +1674,6 @@
     "span": 2
   },
   {
-    "name": "Intrinsic Feature Card",
-    "id": "intrinsic-feature-card",
-    "cat": "Cards",
-    "path": "./components/cards/intrinsic-feature-card.ts"
-  },
-  {
     "name": "Staggered Signal Grid",
     "id": "staggered-signal-grid",
     "cat": "Cards",
