@@ -1434,11 +1434,5 @@
     "id": "delayed-help-tooltip",
     "cat": "Overlays",
     "path": "./components/overlays/delayed-help-tooltip.ts"
-  },
-  {
-    "name": "Phase Matrix Loader",
-    "id": "phase-matrix-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/phase-matrix-loader.ts"
   }
 ]
