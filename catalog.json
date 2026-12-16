@@ -1164,12 +1164,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Morph Breadcrumb Trail",
-    "id": "morph-breadcrumb-trail",
-    "cat": "Navigation",
-    "path": "./components/navigation/morph-breadcrumb-trail.ts"
-  },
-  {
     "name": "Nested Context Tree",
     "id": "nested-context-tree",
     "cat": "Navigation",
