@@ -1164,12 +1164,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Radial Action Navigator",
-    "id": "radial-action-navigator",
-    "cat": "Navigation",
-    "path": "./components/navigation/radial-action-navigator.ts"
-  },
-  {
     "name": "Scroll Spy Rail",
     "id": "scroll-spy-rail",
     "cat": "Navigation",
