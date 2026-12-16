@@ -1132,11 +1132,5 @@
     "id": "hold-gesture-switch",
     "cat": "Toggles",
     "path": "./components/toggles/hold-gesture-switch.ts"
-  },
-  {
-    "name": "Delayed Help Tooltip",
-    "id": "delayed-help-tooltip",
-    "cat": "Overlays",
-    "path": "./components/overlays/delayed-help-tooltip.ts"
   }
 ]
