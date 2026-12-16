@@ -216,6 +216,12 @@
     "path": "./components/inputs/time-reels.ts"
   },
   {
+    "name": "Agenda Slots",
+    "id": "agenda-slots",
+    "cat": "Inputs",
+    "path": "./components/inputs/agenda-slots.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

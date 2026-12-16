@@ -269,6 +269,12 @@ try {
                 check(el('output').textContent === '08:30')
                 break
               }
+              case 'agenda-slots': {
+                el('button').click()
+                el('button:last-child').click()
+                check(el('output').textContent === '180 min')
+                break
+              }
               // component checks
               default:
                 return false
