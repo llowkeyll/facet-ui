@@ -30,6 +30,12 @@
     "path": "./components/media/kinetic-panorama.ts"
   },
   {
+    "name": "Postcard Stack",
+    "id": "postcard-stack",
+    "cat": "Cards",
+    "path": "./components/cards/postcard-stack.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

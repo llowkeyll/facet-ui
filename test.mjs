@@ -86,6 +86,13 @@ try {
                 check(el('.back').disabled)
                 break
               }
+              case 'postcard-stack': {
+                el('.next').click()
+                check(el('output').textContent === '2 of 4')
+                el('div').dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft' }))
+                check(el('.back').disabled)
+                break
+              }
               // component checks
               default:
                 return false
