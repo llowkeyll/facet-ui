@@ -1256,12 +1256,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Pulse Metric",
-    "id": "metric-pulse-metric",
-    "cat": "Data display",
-    "path": "./components/data-display/metric-pulse-metric.ts"
-  },
-  {
     "name": "Delta Metric",
     "id": "metric-delta-metric",
     "cat": "Data display",
