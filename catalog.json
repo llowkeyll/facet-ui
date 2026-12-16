@@ -78,6 +78,12 @@
     "path": "./components/inputs/slug-check.ts"
   },
   {
+    "name": "Secure Phrase",
+    "id": "secure-phrase",
+    "cat": "Inputs",
+    "path": "./components/inputs/secure-phrase.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

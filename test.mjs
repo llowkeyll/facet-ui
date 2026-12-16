@@ -136,6 +136,14 @@ try {
                 check(el('input').ariaInvalid === 'false')
                 break
               }
+              case 'secure-phrase': {
+                el('button').click()
+                check(el('input').ariaInvalid === 'true')
+                el('input').value = 'correct horse battery'
+                el('button').click()
+                check(el('input').ariaInvalid === 'false')
+                break
+              }
               // component checks
               default:
                 return false
