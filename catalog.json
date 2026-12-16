@@ -1467,5 +1467,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/shake-validation-field.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Swipe Dismiss Toast",
+    "id": "swipe-dismiss-toast",
+    "cat": "Feedback",
+    "path": "./components/feedback/swipe-dismiss-toast.ts",
+    "span": "1x1"
   }
 ]
