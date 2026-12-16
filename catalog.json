@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Detent Meter",
-    "id": "detent-meter",
-    "cat": "Data display",
-    "path": "./components/data-display/detent-meter.ts"
-  },
-  {
     "name": "Pulse Stat",
     "id": "pulse-stat",
     "cat": "Data display",
