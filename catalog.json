@@ -1628,5 +1628,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/breadcrumb-morph-trail.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Roving Command List",
+    "id": "roving-command-list",
+    "cat": "Navigation",
+    "path": "./components/navigation/roving-command-list.ts",
+    "span": "2x1"
   }
 ]
