@@ -118,6 +118,11 @@ try {
                 check(el('label').textContent === 'Audience')
                 break
               }
+              case 'layer-accordion': {
+                el('button').click()
+                check(el('button').ariaExpanded === 'false')
+                break
+              }
               // component checks
               default:
                 return false

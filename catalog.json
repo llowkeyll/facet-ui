@@ -60,6 +60,12 @@
     "path": "./components/navigation/route-wizard.ts"
   },
   {
+    "name": "Layer Accordion",
+    "id": "layer-accordion",
+    "cat": "Overlays",
+    "path": "./components/overlays/layer-accordion.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
