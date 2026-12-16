@@ -1218,13 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Horizontal Story Track",
-    "id": "horizontal-story-track",
-    "cat": "Media",
-    "path": "./components/media/horizontal-story-track.ts",
-    "span": 3
-  },
-  {
     "name": "Scroll Chapter Rail",
     "id": "scroll-chapter-rail",
     "cat": "Media",
