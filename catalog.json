@@ -1425,5 +1425,12 @@
     "cat": "Data display",
     "path": "./components/data-display/large-odometer-display.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Sibling Metric Matrix",
+    "id": "sibling-metric-matrix",
+    "cat": "Data display",
+    "path": "./components/data-display/sibling-metric-matrix.ts",
+    "span": "1x1"
   }
 ]
