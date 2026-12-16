@@ -1226,12 +1226,6 @@
     "path": "./components/inputs/field-tempo-field.ts"
   },
   {
-    "name": "Drift Card",
-    "id": "card-drift-card",
-    "cat": "Cards",
-    "path": "./components/cards/card-drift-card.ts"
-  },
-  {
     "name": "Orbit Card",
     "id": "card-orbit-card",
     "cat": "Cards",
