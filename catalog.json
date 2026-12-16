@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Sticky Reading Progress",
-    "id": "sticky-reading-progress",
-    "cat": "Media",
-    "path": "./components/media/sticky-reading-progress.ts"
-  },
-  {
     "name": "Horizontal Story Track",
     "id": "horizontal-story-track",
     "cat": "Media",
