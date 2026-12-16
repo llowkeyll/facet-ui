@@ -1226,5 +1226,589 @@
     "cat": "Cards",
     "path": "./components/compositions/scroll-turning-showcase.ts",
     "span": 4
+  },
+  {
+    "name": "Ripple Action",
+    "id": "action-ripple-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-ripple-action.ts"
+  },
+  {
+    "name": "Orbit Action",
+    "id": "action-orbit-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-orbit-action.ts"
+  },
+  {
+    "name": "Glide Action",
+    "id": "action-glide-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-glide-action.ts"
+  },
+  {
+    "name": "Pulse Action",
+    "id": "action-pulse-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-pulse-action.ts"
+  },
+  {
+    "name": "Tension Action",
+    "id": "action-tension-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-tension-action.ts"
+  },
+  {
+    "name": "Halo Action",
+    "id": "action-halo-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-halo-action.ts"
+  },
+  {
+    "name": "Vector Action",
+    "id": "action-vector-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-vector-action.ts"
+  },
+  {
+    "name": "Latch Action",
+    "id": "action-latch-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/action-latch-action.ts"
+  },
+  {
+    "name": "Detent Field",
+    "id": "field-detent-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-detent-field.ts"
+  },
+  {
+    "name": "Velocity Field",
+    "id": "field-velocity-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-velocity-field.ts"
+  },
+  {
+    "name": "Range Field",
+    "id": "field-range-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-range-field.ts"
+  },
+  {
+    "name": "Signal Field",
+    "id": "field-signal-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-signal-field.ts"
+  },
+  {
+    "name": "Notch Field",
+    "id": "field-notch-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-notch-field.ts"
+  },
+  {
+    "name": "Dial Field",
+    "id": "field-dial-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-dial-field.ts"
+  },
+  {
+    "name": "Span Field",
+    "id": "field-span-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-span-field.ts"
+  },
+  {
+    "name": "Tempo Field",
+    "id": "field-tempo-field",
+    "cat": "Inputs",
+    "path": "./components/inputs/field-tempo-field.ts"
+  },
+  {
+    "name": "Drift Card",
+    "id": "card-drift-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-drift-card.ts"
+  },
+  {
+    "name": "Orbit Card",
+    "id": "card-orbit-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-orbit-card.ts"
+  },
+  {
+    "name": "Tactile Card",
+    "id": "card-tactile-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-tactile-card.ts"
+  },
+  {
+    "name": "Tilt Card",
+    "id": "card-tilt-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-tilt-card.ts"
+  },
+  {
+    "name": "Stack Card",
+    "id": "card-stack-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-stack-card.ts"
+  },
+  {
+    "name": "Depth Card",
+    "id": "card-depth-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-depth-card.ts"
+  },
+  {
+    "name": "Parallax Card",
+    "id": "card-parallax-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-parallax-card.ts"
+  },
+  {
+    "name": "Focus Card",
+    "id": "card-focus-card",
+    "cat": "Cards",
+    "path": "./components/cards/card-focus-card.ts"
+  },
+  {
+    "name": "Rail Tabs",
+    "id": "tabs-rail-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-rail-tabs.ts"
+  },
+  {
+    "name": "Signal Tabs",
+    "id": "tabs-signal-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-signal-tabs.ts"
+  },
+  {
+    "name": "Orbit Tabs",
+    "id": "tabs-orbit-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-orbit-tabs.ts"
+  },
+  {
+    "name": "Morph Rail",
+    "id": "tabs-morph-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-morph-rail.ts"
+  },
+  {
+    "name": "Pill Rail",
+    "id": "tabs-pill-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-pill-rail.ts"
+  },
+  {
+    "name": "Focus Rail",
+    "id": "tabs-focus-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-focus-rail.ts"
+  },
+  {
+    "name": "Switch Rail",
+    "id": "tabs-switch-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-switch-rail.ts"
+  },
+  {
+    "name": "Index Rail",
+    "id": "tabs-index-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/tabs-index-rail.ts"
+  },
+  {
+    "name": "Pulse Metric",
+    "id": "metric-pulse-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-pulse-metric.ts"
+  },
+  {
+    "name": "Delta Metric",
+    "id": "metric-delta-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-delta-metric.ts"
+  },
+  {
+    "name": "Signal Metric",
+    "id": "metric-signal-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-signal-metric.ts"
+  },
+  {
+    "name": "Count Metric",
+    "id": "metric-count-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-count-metric.ts"
+  },
+  {
+    "name": "Velocity Metric",
+    "id": "metric-velocity-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-velocity-metric.ts"
+  },
+  {
+    "name": "Stack Metric",
+    "id": "metric-stack-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-stack-metric.ts"
+  },
+  {
+    "name": "Trend Metric",
+    "id": "metric-trend-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-trend-metric.ts"
+  },
+  {
+    "name": "Gauge Metric",
+    "id": "metric-gauge-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-gauge-metric.ts"
+  },
+  {
+    "name": "Swipe Notice",
+    "id": "toast-swipe-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-swipe-notice.ts"
+  },
+  {
+    "name": "Stack Notice",
+    "id": "toast-stack-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-stack-notice.ts"
+  },
+  {
+    "name": "Inline Notice",
+    "id": "toast-inline-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-inline-notice.ts"
+  },
+  {
+    "name": "Signal Notice",
+    "id": "toast-signal-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-signal-notice.ts"
+  },
+  {
+    "name": "Undo Notice",
+    "id": "toast-undo-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-undo-notice.ts"
+  },
+  {
+    "name": "Queue Notice",
+    "id": "toast-queue-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-queue-notice.ts"
+  },
+  {
+    "name": "Status Notice",
+    "id": "toast-status-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-status-notice.ts"
+  },
+  {
+    "name": "Action Notice",
+    "id": "toast-action-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-action-notice.ts"
+  },
+  {
+    "name": "Orbit Menu",
+    "id": "menu-orbit-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-orbit-menu.ts"
+  },
+  {
+    "name": "Radial Menu",
+    "id": "menu-radial-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-radial-menu.ts"
+  },
+  {
+    "name": "Context Menu",
+    "id": "menu-context-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-context-menu.ts"
+  },
+  {
+    "name": "Quick Menu",
+    "id": "menu-quick-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-quick-menu.ts"
+  },
+  {
+    "name": "Command Menu",
+    "id": "menu-command-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-command-menu.ts"
+  },
+  {
+    "name": "Edge Menu",
+    "id": "menu-edge-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-edge-menu.ts"
+  },
+  {
+    "name": "Action Menu",
+    "id": "menu-action-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-action-menu.ts"
+  },
+  {
+    "name": "Focus Menu",
+    "id": "menu-focus-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/menu-focus-menu.ts"
+  },
+  {
+    "name": "Spring Toggle",
+    "id": "toggle-spring-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-spring-toggle.ts"
+  },
+  {
+    "name": "Orbit Toggle",
+    "id": "toggle-orbit-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-orbit-toggle.ts"
+  },
+  {
+    "name": "Latch Toggle",
+    "id": "toggle-latch-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-latch-toggle.ts"
+  },
+  {
+    "name": "Slide Toggle",
+    "id": "toggle-slide-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-slide-toggle.ts"
+  },
+  {
+    "name": "Pulse Toggle",
+    "id": "toggle-pulse-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-pulse-toggle.ts"
+  },
+  {
+    "name": "Quiet Toggle",
+    "id": "toggle-quiet-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-quiet-toggle.ts"
+  },
+  {
+    "name": "Dual Toggle",
+    "id": "toggle-dual-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-dual-toggle.ts"
+  },
+  {
+    "name": "Beacon Toggle",
+    "id": "toggle-beacon-toggle",
+    "cat": "Toggles",
+    "path": "./components/toggles/toggle-beacon-toggle.ts"
+  },
+  {
+    "name": "Orbit Loader XL",
+    "id": "loader-orbit-loader-xl",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-orbit-loader-xl.ts"
+  },
+  {
+    "name": "Signal Loader",
+    "id": "loader-signal-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-signal-loader.ts"
+  },
+  {
+    "name": "Pulse Loader",
+    "id": "loader-pulse-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-pulse-loader.ts"
+  },
+  {
+    "name": "Ring Loader",
+    "id": "loader-ring-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-ring-loader.ts"
+  },
+  {
+    "name": "Drift Loader",
+    "id": "loader-drift-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-drift-loader.ts"
+  },
+  {
+    "name": "Phase Loader",
+    "id": "loader-phase-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-phase-loader.ts"
+  },
+  {
+    "name": "Vector Loader",
+    "id": "loader-vector-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-vector-loader.ts"
+  },
+  {
+    "name": "Prism Loader",
+    "id": "loader-prism-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/loader-prism-loader.ts"
+  },
+  {
+    "name": "Frame Scrubber",
+    "id": "scrub-frame-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-frame-scrubber.ts"
+  },
+  {
+    "name": "Wave Scrubber",
+    "id": "scrub-wave-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-wave-scrubber.ts"
+  },
+  {
+    "name": "Scene Scrubber",
+    "id": "scrub-scene-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-scene-scrubber.ts"
+  },
+  {
+    "name": "Tempo Scrubber",
+    "id": "scrub-tempo-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-tempo-scrubber.ts"
+  },
+  {
+    "name": "Chapter Scrubber",
+    "id": "scrub-chapter-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-chapter-scrubber.ts"
+  },
+  {
+    "name": "Focus Scrubber",
+    "id": "scrub-focus-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-focus-scrubber.ts"
+  },
+  {
+    "name": "Film Scrubber",
+    "id": "scrub-film-scrubber",
+    "cat": "Media",
+    "path": "./components/media/scrub-film-scrubber.ts"
+  },
+  {
+    "name": "Range Player",
+    "id": "scrub-range-player",
+    "cat": "Media",
+    "path": "./components/media/scrub-range-player.ts"
+  },
+  {
+    "name": "Signal Header XL",
+    "id": "layout-signal-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-signal-header-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Editorial Header XL",
+    "id": "layout-editorial-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-editorial-header-xl.ts"
+  },
+  {
+    "name": "Orbit Header XL",
+    "id": "layout-orbit-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-orbit-header-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Studio Header XL",
+    "id": "layout-studio-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-studio-header-xl.ts"
+  },
+  {
+    "name": "Focus Header XL",
+    "id": "layout-focus-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-focus-header-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Index Header XL",
+    "id": "layout-index-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-index-header-xl.ts"
+  },
+  {
+    "name": "North Header XL",
+    "id": "layout-north-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-north-header-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Frame Header XL",
+    "id": "layout-frame-header-xl",
+    "cat": "Headers",
+    "path": "./components/headers/layout-frame-header-xl.ts"
+  },
+  {
+    "name": "Signal Footer XL",
+    "id": "layout-signal-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-signal-footer-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Utility Footer XL2",
+    "id": "layout-utility-footer-xl2",
+    "cat": "Footers",
+    "path": "./components/footers/layout-utility-footer-xl2.ts"
+  },
+  {
+    "name": "Editorial Footer XL",
+    "id": "layout-editorial-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-editorial-footer-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Studio Footer XL",
+    "id": "layout-studio-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-studio-footer-xl.ts"
+  },
+  {
+    "name": "Quiet Footer XL",
+    "id": "layout-quiet-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-quiet-footer-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Index Footer XL",
+    "id": "layout-index-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-index-footer-xl.ts"
+  },
+  {
+    "name": "North Footer XL",
+    "id": "layout-north-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-north-footer-xl.ts",
+    "span": 2
+  },
+  {
+    "name": "Frame Footer XL",
+    "id": "layout-frame-footer-xl",
+    "cat": "Footers",
+    "path": "./components/footers/layout-frame-footer-xl.ts"
   }
 ]
