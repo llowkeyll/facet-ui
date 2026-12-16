@@ -285,6 +285,13 @@ try {
                 check(el('b').textContent === 'Return')
                 break
               }
+              case 'stack-router': {
+                el('main button').click()
+                check(el('b').textContent === 'Studio')
+                el('header button').click()
+                check(el('b').textContent === 'Home')
+                break
+              }
               // component checks
               default:
                 return false

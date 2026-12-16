@@ -234,6 +234,12 @@
     "path": "./components/navigation/page-curl.ts"
   },
   {
+    "name": "Stack Router",
+    "id": "stack-router",
+    "cat": "Navigation",
+    "path": "./components/navigation/stack-router.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
