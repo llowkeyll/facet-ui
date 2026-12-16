@@ -1473,13 +1473,6 @@
     "span": 2
   },
   {
-    "name": "Quiet Footer XL",
-    "id": "layout-quiet-footer-xl",
-    "cat": "Footers",
-    "path": "./components/footers/layout-quiet-footer-xl.ts",
-    "span": 2
-  },
-  {
     "name": "Index Footer XL",
     "id": "layout-index-footer-xl",
     "cat": "Footers",
