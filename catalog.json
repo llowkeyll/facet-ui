@@ -1173,5 +1173,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/hold-spring-release.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Shortcut Command Trigger",
+    "id": "shortcut-command-trigger",
+    "cat": "Buttons",
+    "path": "./components/buttons/shortcut-command-trigger.ts",
+    "span": "1x1"
   }
 ]
