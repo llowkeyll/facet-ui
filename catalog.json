@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "OTP Pad",
-    "id": "otp-pad",
-    "cat": "Inputs",
-    "path": "./components/inputs/otp-pad.ts"
-  },
-  {
     "name": "Range Scrubber",
     "id": "range-scrubber",
     "cat": "Inputs",
