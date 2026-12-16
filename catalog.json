@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Toast Rail",
-    "id": "toast-rail",
-    "cat": "Feedback",
-    "path": "./components/feedback/toast-rail.ts"
-  },
-  {
     "name": "Utility Footer",
     "id": "utility-footer",
     "cat": "Footers",
