@@ -1089,5 +1089,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/ripple-feedback-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Orbiting Shortcut Dock",
+    "id": "orbiting-shortcut-dock",
+    "cat": "Buttons",
+    "path": "./components/buttons/orbiting-shortcut-dock.ts",
+    "span": "1x1"
   }
 ]
