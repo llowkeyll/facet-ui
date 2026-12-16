@@ -224,6 +224,12 @@ try {
                 check(el('div').classList.contains('off'))
                 break
               }
+              case 'frost-lens': {
+                el('input').value = '20'
+                el('input').dispatchEvent(new Event('input'))
+                check(el('output').textContent === '20 px')
+                break
+              }
               // component checks
               default:
                 return false

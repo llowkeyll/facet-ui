@@ -168,6 +168,12 @@
     "path": "./components/cards/relay-beam.ts"
   },
   {
+    "name": "Frost Lens",
+    "id": "frost-lens",
+    "cat": "Cards",
+    "path": "./components/cards/frost-lens.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
