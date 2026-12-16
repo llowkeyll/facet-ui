@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Radial Shortcut Menu",
-    "id": "radial-shortcut-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/radial-shortcut-menu.ts"
-  },
-  {
     "name": "Delayed Help Tooltip",
     "id": "delayed-help-tooltip",
     "cat": "Overlays",
