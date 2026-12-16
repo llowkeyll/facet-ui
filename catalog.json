@@ -1572,5 +1572,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/activity-feed-notice.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Pinnable Inspector",
+    "id": "pinnable-inspector",
+    "cat": "Overlays",
+    "path": "./components/overlays/pinnable-inspector.ts",
+    "span": "1x1"
   }
 ]
