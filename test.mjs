@@ -236,6 +236,11 @@ try {
                 check(el('#songs').hidden)
                 break
               }
+              case 'presence-fan': {
+                el('button:last-child').click()
+                check(el('output').textContent.includes('Mo'))
+                break
+              }
               // component checks
               default:
                 return false

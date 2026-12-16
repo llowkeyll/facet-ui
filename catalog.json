@@ -180,6 +180,12 @@
     "path": "./components/overlays/album-drawer.ts"
   },
   {
+    "name": "Presence Fan",
+    "id": "presence-fan",
+    "cat": "Cards",
+    "path": "./components/cards/presence-fan.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
