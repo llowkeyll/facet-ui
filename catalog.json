@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "OTP Focus Grid",
-    "id": "otp-focus-grid",
-    "cat": "Inputs",
-    "path": "./components/inputs/otp-focus-grid.ts"
-  },
-  {
     "name": "Dual Range Timeline",
     "id": "dual-range-timeline",
     "cat": "Inputs",
