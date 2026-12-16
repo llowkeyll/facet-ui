@@ -275,6 +275,11 @@ try {
                 check(el('output').textContent === '180 min')
                 break
               }
+              case 'session-rail': {
+                el('button:last-of-type').click()
+                check(el('button:last-of-type').ariaPressed === 'true')
+                break
+              }
               // component checks
               default:
                 return false

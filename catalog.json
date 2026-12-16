@@ -222,6 +222,12 @@
     "path": "./components/inputs/agenda-slots.ts"
   },
   {
+    "name": "Session Rail",
+    "id": "session-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/session-rail.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
