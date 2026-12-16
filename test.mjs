@@ -186,6 +186,12 @@ try {
                 check(root.querySelectorAll('article').length === 3)
                 break
               }
+              case 'exposure-stops': {
+                el('input').value = '1'
+                el('input').dispatchEvent(new Event('input'))
+                check(el('output').textContent === '−2 EV')
+                break
+              }
               // component checks
               default:
                 return false

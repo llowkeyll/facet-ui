@@ -126,6 +126,12 @@
     "path": "./components/feedback/momentum-toasts.ts"
   },
   {
+    "name": "Exposure Stops",
+    "id": "exposure-stops",
+    "cat": "Inputs",
+    "path": "./components/inputs/exposure-stops.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
