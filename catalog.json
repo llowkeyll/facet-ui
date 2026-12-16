@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Shake Validation Field",
-    "id": "shake-validation-field",
-    "cat": "Inputs",
-    "path": "./components/inputs/shake-validation-field.ts"
-  },
-  {
     "name": "Rubber Band Range",
     "id": "rubber-band-range",
     "cat": "Inputs",
