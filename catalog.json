@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Odometer Ticker",
-    "id": "odometer-ticker",
-    "cat": "Data display",
-    "path": "./components/data-display/odometer-ticker.ts"
-  },
-  {
     "name": "Detent Meter",
     "id": "detent-meter",
     "cat": "Data display",
