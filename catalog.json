@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Validation Shake",
-    "id": "validation-shake",
-    "cat": "Feedback",
-    "path": "./components/feedback/validation-shake.ts"
-  },
-  {
     "name": "Toast Rail",
     "id": "toast-rail",
     "cat": "Feedback",
