@@ -1,4 +1,4 @@
-/** Shared Drawer Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Shared Drawer · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string
@@ -21,7 +21,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const button = $<HTMLButtonElement>('button'), output = $('output'), body = $('.body'), glow = $('.glow')
   let value = props.value ?? '0'
   const paint = (next: string) => { value = next; output.textContent = next; props.onChange?.(next) }
-  body.innerHTML = `<div style="display:flex;justify-content:flex-end"><button data-value="Drawer open">Open drawer Ã¢â€ â€™</button></div>`
+  body.innerHTML = `<div style="display:flex;justify-content:flex-end"><button data-value="Drawer open">Open drawer →</button></div>`
   const range = root.querySelector<HTMLInputElement>('input[type=range]')
   if (range) range.value = props.value ?? range.value
   button.onclick = () => {

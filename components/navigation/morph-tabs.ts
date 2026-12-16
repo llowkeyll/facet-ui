@@ -1,4 +1,4 @@
-/** Morph Tabs Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Morph Tabs · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string

@@ -308,6 +308,7 @@ option {
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  perspective: 1200px;
 }
 article {
   background: var(--card);
@@ -316,10 +317,25 @@ article {
   position: relative;
   overflow: hidden;
   cursor: pointer;
-  transition: 0.2s;
+  transition: border-color 0.2s, transform 0.45s cubic-bezier(.16,1.2,.32,1), box-shadow 0.45s;
+  view-timeline-name: --catalog-card;
+  view-timeline-axis: block;
+  animation: card-drift linear both;
+  animation-timeline: --catalog-card;
+  animation-range: entry 0% cover 38%;
 }
 article:hover {
   border-color: color-mix(in srgb, var(--accent) 46%, var(--line));
+  transform: translateY(-3px) rotateX(1deg);
+  box-shadow: 0 18px 38px #0003;
+}
+.span-2 { grid-column: span 2; }
+.span-4 { grid-column: 1 / -1; }
+.span-4 .stage { height: clamp(430px, 44vw, 660px); }
+.span-2 .stage { height: clamp(280px, 22vw, 360px); }
+@keyframes card-drift {
+  from { opacity: .62; transform: translateY(22px) rotateX(3deg); }
+  to { opacity: 1; transform: translateY(0) rotateX(0); }
 }
 .stage,
 .demo {
@@ -379,6 +395,8 @@ small {
 #gallery.list {
   grid-template-columns: 1fr;
 }
+#gallery.list .span-2,
+#gallery.list .span-4 { grid-column: auto; }
 .list article {
   display: flex;
   flex-direction: row-reverse;
@@ -520,6 +538,7 @@ body:has(dialog[open]) {
   .content {
     padding-top: 24px;
   }
+  .span-2 { grid-column: span 2; }
 }
 @media (max-width: 900px) {
   :root {
@@ -614,6 +633,10 @@ body:has(dialog[open]) {
   .stage {
     height: 230px;
   }
+  .span-2,
+  .span-4 { grid-column: 1 / -1; }
+  .span-2 .stage,
+  .span-4 .stage { height: 300px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * {

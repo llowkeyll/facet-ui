@@ -101,6 +101,7 @@ function render() {
   gallery.replaceChildren()
   for (const x of matched.slice(0, limit)) {
     const el = document.createElement('article')
+    el.className = x.span ? `span-${x.span}` : ''
     el.innerHTML = `<div class="stage"><div class="example" data-theme="${theme}"></div></div><button class="save tool" aria-label="Save ${x.name}" aria-pressed="${saved.has(x.id)}">${icon('Bookmark', 17)}</button>
   <footer><button class="title">${x.name}${edited(x) ? ' •' : ''}<small>${x.cat}</small></button>${tool('CodeXml', 'Edit ' + x.name)}${tool('Copy', 'Copy ' + x.name)}</footer>`
     const host = el.querySelector<HTMLElement>('.example')!

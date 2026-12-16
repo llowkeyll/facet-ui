@@ -1,4 +1,4 @@
-/** Toast Rail Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Toast Rail · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string

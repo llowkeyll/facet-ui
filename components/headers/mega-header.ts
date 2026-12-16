@@ -1,4 +1,4 @@
-/** Mega Header Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Mega Header · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string

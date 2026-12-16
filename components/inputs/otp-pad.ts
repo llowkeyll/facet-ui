@@ -1,4 +1,4 @@
-/** OTP Pad Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** OTP Pad · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string
@@ -21,7 +21,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const button = $<HTMLButtonElement>('button'), output = $('output'), body = $('.body'), glow = $('.glow')
   let value = props.value ?? '0'
   const paint = (next: string) => { value = next; output.textContent = next; props.onChange?.(next) }
-  body.innerHTML = `<input aria-label="One-time code" inputmode="numeric" maxlength="6" placeholder="Ã¢â‚¬Â¢ Ã¢â‚¬Â¢ Ã¢â‚¬Â¢ Ã¢â‚¬Â¢ Ã¢â‚¬Â¢ Ã¢â‚¬Â¢" style="width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--well);letter-spacing:5px;text-align:center">`
+  body.innerHTML = `<input aria-label="One-time code" inputmode="numeric" maxlength="6" placeholder="• • • • • •" style="width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--well);letter-spacing:5px;text-align:center">`
   const range = root.querySelector<HTMLInputElement>('input[type=range]')
   if (range) range.value = props.value ?? range.value
   button.onclick = () => {

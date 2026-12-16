@@ -140,8 +140,8 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       </main>
     </div>
     <footer>
-      <button class="back" aria-label="Previous">â†</button><output></output
-      ><button class="next" aria-label="Next">â†’</button>
+      <button class="back" aria-label="Previous">←</button><output></output
+      ><button class="next" aria-label="Next">→</button>
     </footer>`
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!
   const all = (s: string) => Array.from(root.querySelectorAll<HTMLElement>(s))

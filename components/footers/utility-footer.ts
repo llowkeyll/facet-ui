@@ -1,4 +1,4 @@
-/** Utility Footer Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Utility Footer · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string
@@ -21,7 +21,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const button = $<HTMLButtonElement>('button'), output = $('output'), body = $('.body'), glow = $('.glow')
   let value = props.value ?? '0'
   const paint = (next: string) => { value = next; output.textContent = next; props.onChange?.(next) }
-  body.innerHTML = `<footer style="padding-top:12px;border-top:1px solid var(--line)"><small>Ã‚Â© 2026 Studio</small><button data-value="Privacy">Privacy</button></footer>`
+  body.innerHTML = `<footer style="padding-top:12px;border-top:1px solid var(--line)"><small>(c) 2026 Studio</small><button data-value="Privacy">Privacy</button></footer>`
   const range = root.querySelector<HTMLInputElement>('input[type=range]')
   if (range) range.value = props.value ?? range.value
   button.onclick = () => {

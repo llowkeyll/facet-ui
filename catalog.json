@@ -1,1202 +1,1230 @@
 [
-    {
-        "name":  "Flux Launch",
-        "id":  "flux-launch",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/flux-launch.ts"
-    },
-    {
-        "name":  "Gravity Dock",
-        "id":  "gravity-dock",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/gravity-dock.ts"
-    },
-    {
-        "name":  "Liquid Workspace",
-        "id":  "liquid-workspace",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/liquid-workspace.ts"
-    },
-    {
-        "name":  "Prism Inspector",
-        "id":  "prism-inspector",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/prism-inspector.ts"
-    },
-    {
-        "name":  "Kinetic Panorama",
-        "id":  "kinetic-panorama",
-        "cat":  "Media",
-        "path":  "./components/media/kinetic-panorama.ts"
-    },
-    {
-        "name":  "Postcard Stack",
-        "id":  "postcard-stack",
-        "cat":  "Cards",
-        "path":  "./components/cards/postcard-stack.ts"
-    },
-    {
-        "name":  "Signal Console",
-        "id":  "signal-console",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/signal-console.ts"
-    },
-    {
-        "name":  "Orbit Actions",
-        "id":  "orbit-actions",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/orbit-actions.ts"
-    },
-    {
-        "name":  "Canvas Context Menu",
-        "id":  "canvas-context-menu",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/canvas-context-menu.ts"
-    },
-    {
-        "name":  "Route Wizard",
-        "id":  "route-wizard",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/route-wizard.ts"
-    },
-    {
-        "name":  "Layer Accordion",
-        "id":  "layer-accordion",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/layer-accordion.ts"
-    },
-    {
-        "name":  "Project Tree",
-        "id":  "project-tree",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/project-tree.ts"
-    },
-    {
-        "name":  "Slug Check",
-        "id":  "slug-check",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/slug-check.ts"
-    },
-    {
-        "name":  "Secure Phrase",
-        "id":  "secure-phrase",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/secure-phrase.ts"
-    },
-    {
-        "name":  "Paste Code",
-        "id":  "paste-code",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/paste-code.ts"
-    },
-    {
-        "name":  "Vault Keypad",
-        "id":  "vault-keypad",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/vault-keypad.ts"
-    },
-    {
-        "name":  "Hint Cluster",
-        "id":  "hint-cluster",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/hint-cluster.ts"
-    },
-    {
-        "name":  "Theme Capsule",
-        "id":  "theme-capsule",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/theme-capsule.ts"
-    },
-    {
-        "name":  "Sprint Kanban",
-        "id":  "sprint-kanban",
-        "cat":  "Cards",
-        "path":  "./components/cards/sprint-kanban.ts"
-    },
-    {
-        "name":  "Bento Reorder",
-        "id":  "bento-reorder",
-        "cat":  "Data display",
-        "path":  "./components/data-display/bento-reorder.ts"
-    },
-    {
-        "name":  "Momentum Toasts",
-        "id":  "momentum-toasts",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/momentum-toasts.ts"
-    },
-    {
-        "name":  "Exposure Stops",
-        "id":  "exposure-stops",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/exposure-stops.ts"
-    },
-    {
-        "name":  "Playback Shuttle",
-        "id":  "playback-shuttle",
-        "cat":  "Media",
-        "path":  "./components/media/playback-shuttle.ts"
-    },
-    {
-        "name":  "Type Ramp",
-        "id":  "type-ramp",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/type-ramp.ts"
-    },
-    {
-        "name":  "Rolling Counter",
-        "id":  "rolling-counter",
-        "cat":  "Data display",
-        "path":  "./components/data-display/rolling-counter.ts"
-    },
-    {
-        "name":  "Split Flap Clock",
-        "id":  "split-flap-clock",
-        "cat":  "Data display",
-        "path":  "./components/data-display/split-flap-clock.ts"
-    },
-    {
-        "name":  "Spotlight Blueprint",
-        "id":  "spotlight-blueprint",
-        "cat":  "Cards",
-        "path":  "./components/cards/spotlight-blueprint.ts"
-    },
-    {
-        "name":  "Relay Beam",
-        "id":  "relay-beam",
-        "cat":  "Cards",
-        "path":  "./components/cards/relay-beam.ts"
-    },
-    {
-        "name":  "Frost Lens",
-        "id":  "frost-lens",
-        "cat":  "Cards",
-        "path":  "./components/cards/frost-lens.ts"
-    },
-    {
-        "name":  "Album Drawer",
-        "id":  "album-drawer",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/album-drawer.ts"
-    },
-    {
-        "name":  "Presence Fan",
-        "id":  "presence-fan",
-        "cat":  "Cards",
-        "path":  "./components/cards/presence-fan.ts"
-    },
-    {
-        "name":  "Band Selector",
-        "id":  "band-selector",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/band-selector.ts"
-    },
-    {
-        "name":  "Chroma Plane",
-        "id":  "chroma-plane",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/chroma-plane.ts"
-    },
-    {
-        "name":  "Fold Receipt",
-        "id":  "fold-receipt",
-        "cat":  "Cards",
-        "path":  "./components/cards/fold-receipt.ts"
-    },
-    {
-        "name":  "Week Navigator",
-        "id":  "week-navigator",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/week-navigator.ts"
-    },
-    {
-        "name":  "Time Reels",
-        "id":  "time-reels",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/time-reels.ts"
-    },
-    {
-        "name":  "Agenda Slots",
-        "id":  "agenda-slots",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/agenda-slots.ts"
-    },
-    {
-        "name":  "Session Rail",
-        "id":  "session-rail",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/session-rail.ts"
-    },
-    {
-        "name":  "Page Curl",
-        "id":  "page-curl",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/page-curl.ts"
-    },
-    {
-        "name":  "Stack Router",
-        "id":  "stack-router",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/stack-router.ts"
-    },
-    {
-        "name":  "Sliding Disclosure",
-        "id":  "sliding-disclosure",
-        "cat":  "Headers",
-        "path":  "./components/headers/sliding-disclosure.ts"
-    },
-    {
-        "name":  "Scroll Spy Reader",
-        "id":  "scroll-spy-reader",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/scroll-spy-reader.ts"
-    },
-    {
-        "name":  "Study Deck",
-        "id":  "study-deck",
-        "cat":  "Cards",
-        "path":  "./components/cards/study-deck.ts"
-    },
-    {
-        "name":  "Motion Curve",
-        "id":  "motion-curve",
-        "cat":  "Data display",
-        "path":  "./components/data-display/motion-curve.ts"
-    },
-    {
-        "name":  "Bill Splitter",
-        "id":  "bill-splitter",
-        "cat":  "Cards",
-        "path":  "./components/cards/bill-splitter.ts"
-    },
-    {
-        "name":  "Cinema Seats",
-        "id":  "cinema-seats",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/cinema-seats.ts"
-    },
-    {
-        "name":  "Gradient Studio",
-        "id":  "gradient-studio",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/gradient-studio.ts"
-    },
-    {
-        "name":  "Focus Timer",
-        "id":  "focus-timer",
-        "cat":  "Cards",
-        "path":  "./components/cards/focus-timer.ts"
-    },
-    {
-        "name":  "Shimmer Button",
-        "id":  "shimmer-button",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/shimmer-button.ts"
-    },
-    {
-        "name":  "Mini Player",
-        "id":  "mini-player",
-        "cat":  "Media",
-        "path":  "./components/media/mini-player.ts"
-    },
-    {
-        "name":  "Day \u0026 Night",
-        "id":  "day-night",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/day-night.ts"
-    },
-    {
-        "name":  "Revenue Chart",
-        "id":  "revenue-chart",
-        "cat":  "Data display",
-        "path":  "./components/data-display/revenue-chart.ts"
-    },
-    {
-        "name":  "Floating Dock",
-        "id":  "floating-dock",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/floating-dock.ts"
-    },
-    {
-        "name":  "Spectrum Card",
-        "id":  "spectrum-card",
-        "cat":  "Cards",
-        "path":  "./components/cards/spectrum-card.ts"
-    },
-    {
-        "name":  "Spotlight Search",
-        "id":  "spotlight-search",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/spotlight-search.ts"
-    },
-    {
-        "name":  "Reaction Meter",
-        "id":  "reaction-meter",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/reaction-meter.ts"
-    },
-    {
-        "name":  "Plasma Ring",
-        "id":  "plasma-ring",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/plasma-ring.ts"
-    },
-    {
-        "name":  "Like Burst",
-        "id":  "like-burst",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/like-burst.ts"
-    },
-    {
-        "name":  "Flight Submit",
-        "id":  "flight-submit",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/flight-submit.ts"
-    },
-    {
-        "name":  "Magnetic Arrow",
-        "id":  "magnetic-arrow",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/magnetic-arrow.ts"
-    },
-    {
-        "name":  "Press \u0026 Hold",
-        "id":  "press-hold",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/press-hold.ts"
-    },
-    {
-        "name":  "Gradient Outline",
-        "id":  "gradient-outline",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/gradient-outline.ts"
-    },
-    {
-        "name":  "Tactile Key",
-        "id":  "tactile-key",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/tactile-key.ts"
-    },
-    {
-        "name":  "Follow Pill",
-        "id":  "follow-pill",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/follow-pill.ts"
-    },
-    {
-        "name":  "Confetti Launch",
-        "id":  "confetti-launch",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/confetti-launch.ts"
-    },
-    {
-        "name":  "Ripple Tap",
-        "id":  "ripple-tap",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/ripple-tap.ts"
-    },
-    {
-        "name":  "Password Reveal",
-        "id":  "password-reveal",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/password-reveal.ts"
-    },
-    {
-        "name":  "Budget Slider",
-        "id":  "budget-slider",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/budget-slider.ts"
-    },
-    {
-        "name":  "Quantity Stepper",
-        "id":  "quantity-stepper",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/quantity-stepper.ts"
-    },
-    {
-        "name":  "Verification Code",
-        "id":  "verification-code",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/verification-code.ts"
-    },
-    {
-        "name":  "Tag Composer",
-        "id":  "tag-composer",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/tag-composer.ts"
-    },
-    {
-        "name":  "Character Limit",
-        "id":  "character-limit",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/character-limit.ts"
-    },
-    {
-        "name":  "Color Sampler",
-        "id":  "color-sampler",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/color-sampler.ts"
-    },
-    {
-        "name":  "Floating Label",
-        "id":  "floating-label",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/floating-label.ts"
-    },
-    {
-        "name":  "Currency Converter",
-        "id":  "currency-converter",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/currency-converter.ts"
-    },
-    {
-        "name":  "Power Switch",
-        "id":  "power-switch",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/power-switch.ts"
-    },
-    {
-        "name":  "Task Check",
-        "id":  "task-check",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/task-check.ts"
-    },
-    {
-        "name":  "Mute Control",
-        "id":  "mute-control",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/mute-control.ts"
-    },
-    {
-        "name":  "Sliding Lock",
-        "id":  "sliding-lock",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/sliding-lock.ts"
-    },
-    {
-        "name":  "Bookmark Ribbon",
-        "id":  "bookmark-ribbon",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/bookmark-ribbon.ts"
-    },
-    {
-        "name":  "Notification Bell",
-        "id":  "notification-bell",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/notification-bell.ts"
-    },
-    {
-        "name":  "Wi-Fi Slider",
-        "id":  "wi-fi-slider",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/wi-fi-slider.ts"
-    },
-    {
-        "name":  "Pause Morph",
-        "id":  "pause-morph",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/pause-morph.ts"
-    },
-    {
-        "name":  "Hamburger Morph",
-        "id":  "hamburger-morph",
-        "cat":  "Toggles",
-        "path":  "./components/toggles/hamburger-morph.ts"
-    },
-    {
-        "name":  "Sliding Tabs",
-        "id":  "sliding-tabs",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/sliding-tabs.ts"
-    },
-    {
-        "name":  "Underline Menu",
-        "id":  "underline-menu",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/underline-menu.ts"
-    },
-    {
-        "name":  "Step Trail",
-        "id":  "step-trail",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/step-trail.ts"
-    },
-    {
-        "name":  "Vertical Rail",
-        "id":  "vertical-rail",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/vertical-rail.ts"
-    },
-    {
-        "name":  "Page Dots",
-        "id":  "page-dots",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/page-dots.ts"
-    },
-    {
-        "name":  "Expandable Rail",
-        "id":  "expandable-rail",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/expandable-rail.ts"
-    },
-    {
-        "name":  "Folder Trail",
-        "id":  "folder-trail",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/folder-trail.ts"
-    },
-    {
-        "name":  "Vertical Chapters",
-        "id":  "vertical-chapters",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/vertical-chapters.ts"
-    },
-    {
-        "name":  "Pagination",
-        "id":  "pagination",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/pagination.ts"
-    },
-    {
-        "name":  "Studio Header",
-        "id":  "studio-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/studio-header.ts"
-    },
-    {
-        "name":  "Store Header",
-        "id":  "store-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/store-header.ts"
-    },
-    {
-        "name":  "Docs Header",
-        "id":  "docs-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/docs-header.ts"
-    },
-    {
-        "name":  "Team Header",
-        "id":  "team-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/team-header.ts"
-    },
-    {
-        "name":  "Editorial Header",
-        "id":  "editorial-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/editorial-header.ts"
-    },
-    {
-        "name":  "Search Header",
-        "id":  "search-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/search-header.ts"
-    },
-    {
-        "name":  "Compact Navbar",
-        "id":  "compact-navbar",
-        "cat":  "Headers",
-        "path":  "./components/headers/compact-navbar.ts"
-    },
-    {
-        "name":  "Project Header",
-        "id":  "project-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/project-header.ts"
-    },
-    {
-        "name":  "Announcement Bar",
-        "id":  "announcement-bar",
-        "cat":  "Headers",
-        "path":  "./components/headers/announcement-bar.ts"
-    },
-    {
-        "name":  "Workspace Header",
-        "id":  "workspace-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/workspace-header.ts"
-    },
-    {
-        "name":  "Social Footer",
-        "id":  "social-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/social-footer.ts"
-    },
-    {
-        "name":  "Newsletter Footer",
-        "id":  "newsletter-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/newsletter-footer.ts"
-    },
-    {
-        "name":  "System Status",
-        "id":  "system-status",
-        "cat":  "Footers",
-        "path":  "./components/footers/system-status.ts"
-    },
-    {
-        "name":  "Legal Footer",
-        "id":  "legal-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/legal-footer.ts"
-    },
-    {
-        "name":  "Locale Footer",
-        "id":  "locale-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/locale-footer.ts"
-    },
-    {
-        "name":  "Contact Footer",
-        "id":  "contact-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/contact-footer.ts"
-    },
-    {
-        "name":  "Sitemap Footer",
-        "id":  "sitemap-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/sitemap-footer.ts"
-    },
-    {
-        "name":  "Cookie Choices",
-        "id":  "cookie-choices",
-        "cat":  "Footers",
-        "path":  "./components/footers/cookie-choices.ts"
-    },
-    {
-        "name":  "Scroll to Top",
-        "id":  "scroll-to-top",
-        "cat":  "Footers",
-        "path":  "./components/footers/scroll-to-top.ts"
-    },
-    {
-        "name":  "Theme Footer",
-        "id":  "theme-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/theme-footer.ts"
-    },
-    {
-        "name":  "Profile Card",
-        "id":  "profile-card",
-        "cat":  "Cards",
-        "path":  "./components/cards/profile-card.ts"
-    },
-    {
-        "name":  "Pricing Plan",
-        "id":  "pricing-plan",
-        "cat":  "Cards",
-        "path":  "./components/cards/pricing-plan.ts"
-    },
-    {
-        "name":  "Weather Tile",
-        "id":  "weather-tile",
-        "cat":  "Cards",
-        "path":  "./components/cards/weather-tile.ts"
-    },
-    {
-        "name":  "Product Card",
-        "id":  "product-card",
-        "cat":  "Cards",
-        "path":  "./components/cards/product-card.ts"
-    },
-    {
-        "name":  "Boarding Pass",
-        "id":  "boarding-pass",
-        "cat":  "Cards",
-        "path":  "./components/cards/boarding-pass.ts"
-    },
-    {
-        "name":  "Task List",
-        "id":  "task-list",
-        "cat":  "Cards",
-        "path":  "./components/cards/task-list.ts"
-    },
-    {
-        "name":  "Event Invite",
-        "id":  "event-invite",
-        "cat":  "Cards",
-        "path":  "./components/cards/event-invite.ts"
-    },
-    {
-        "name":  "Quote Stack",
-        "id":  "quote-stack",
-        "cat":  "Cards",
-        "path":  "./components/cards/quote-stack.ts"
-    },
-    {
-        "name":  "Storage Plan",
-        "id":  "storage-plan",
-        "cat":  "Cards",
-        "path":  "./components/cards/storage-plan.ts"
-    },
-    {
-        "name":  "Weekly Activity",
-        "id":  "weekly-activity",
-        "cat":  "Data display",
-        "path":  "./components/data-display/weekly-activity.ts"
-    },
-    {
-        "name":  "Goal Ring",
-        "id":  "goal-ring",
-        "cat":  "Data display",
-        "path":  "./components/data-display/goal-ring.ts"
-    },
-    {
-        "name":  "Expense Split",
-        "id":  "expense-split",
-        "cat":  "Data display",
-        "path":  "./components/data-display/expense-split.ts"
-    },
-    {
-        "name":  "Sortable Table",
-        "id":  "sortable-table",
-        "cat":  "Data display",
-        "path":  "./components/data-display/sortable-table.ts"
-    },
-    {
-        "name":  "Time Zones",
-        "id":  "time-zones",
-        "cat":  "Data display",
-        "path":  "./components/data-display/time-zones.ts"
-    },
-    {
-        "name":  "Contribution Grid",
-        "id":  "contribution-grid",
-        "cat":  "Data display",
-        "path":  "./components/data-display/contribution-grid.ts"
-    },
-    {
-        "name":  "Balance Mask",
-        "id":  "balance-mask",
-        "cat":  "Data display",
-        "path":  "./components/data-display/balance-mask.ts"
-    },
-    {
-        "name":  "Metric Delta",
-        "id":  "metric-delta",
-        "cat":  "Data display",
-        "path":  "./components/data-display/metric-delta.ts"
-    },
-    {
-        "name":  "Rank Board",
-        "id":  "rank-board",
-        "cat":  "Data display",
-        "path":  "./components/data-display/rank-board.ts"
-    },
-    {
-        "name":  "Equalizer",
-        "id":  "equalizer",
-        "cat":  "Media",
-        "path":  "./components/media/equalizer.ts"
-    },
-    {
-        "name":  "Record Deck",
-        "id":  "record-deck",
-        "cat":  "Media",
-        "path":  "./components/media/record-deck.ts"
-    },
-    {
-        "name":  "Photo Filter",
-        "id":  "photo-filter",
-        "cat":  "Media",
-        "path":  "./components/media/photo-filter.ts"
-    },
-    {
-        "name":  "Volume Mixer",
-        "id":  "volume-mixer",
-        "cat":  "Media",
-        "path":  "./components/media/volume-mixer.ts"
-    },
-    {
-        "name":  "Image Comparison",
-        "id":  "image-comparison",
-        "cat":  "Media",
-        "path":  "./components/media/image-comparison.ts"
-    },
-    {
-        "name":  "Color Slides",
-        "id":  "color-slides",
-        "cat":  "Media",
-        "path":  "./components/media/color-slides.ts"
-    },
-    {
-        "name":  "Audio Pads",
-        "id":  "audio-pads",
-        "cat":  "Media",
-        "path":  "./components/media/audio-pads.ts"
-    },
-    {
-        "name":  "Video Scrubber",
-        "id":  "video-scrubber",
-        "cat":  "Media",
-        "path":  "./components/media/video-scrubber.ts"
-    },
-    {
-        "name":  "Voice Activity",
-        "id":  "voice-activity",
-        "cat":  "Media",
-        "path":  "./components/media/voice-activity.ts"
-    },
-    {
-        "name":  "Bounce Dots",
-        "id":  "bounce-dots",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/bounce-dots.ts"
-    },
-    {
-        "name":  "Orbit Paths",
-        "id":  "orbit-paths",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/orbit-paths.ts"
-    },
-    {
-        "name":  "Breathing Bloom",
-        "id":  "breathing-bloom",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/breathing-bloom.ts"
-    },
-    {
-        "name":  "Skeleton Profile",
-        "id":  "skeleton-profile",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/skeleton-profile.ts"
-    },
-    {
-        "name":  "Scan Line",
-        "id":  "scan-line",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/scan-line.ts"
-    },
-    {
-        "name":  "Pixel Wave",
-        "id":  "pixel-wave",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/pixel-wave.ts"
-    },
-    {
-        "name":  "Liquid Bar",
-        "id":  "liquid-bar",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/liquid-bar.ts"
-    },
-    {
-        "name":  "Folding Cube",
-        "id":  "folding-cube",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/folding-cube.ts"
-    },
-    {
-        "name":  "Text Cascade",
-        "id":  "text-cascade",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/text-cascade.ts"
-    },
-    {
-        "name":  "Undo Toast",
-        "id":  "undo-toast",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/undo-toast.ts"
-    },
-    {
-        "name":  "Inline Alert",
-        "id":  "inline-alert",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/inline-alert.ts"
-    },
-    {
-        "name":  "Star Rating",
-        "id":  "star-rating",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/star-rating.ts"
-    },
-    {
-        "name":  "File Progress",
-        "id":  "file-progress",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/file-progress.ts"
-    },
-    {
-        "name":  "Release Notice",
-        "id":  "release-notice",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/release-notice.ts"
-    },
-    {
-        "name":  "Connection Status",
-        "id":  "connection-status",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/connection-status.ts"
-    },
-    {
-        "name":  "Retry State",
-        "id":  "retry-state",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/retry-state.ts"
-    },
-    {
-        "name":  "Vote Counter",
-        "id":  "vote-counter",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/vote-counter.ts"
-    },
-    {
-        "name":  "Empty Folder",
-        "id":  "empty-folder",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/empty-folder.ts"
-    },
-    {
-        "name":  "Action Menu",
-        "id":  "action-menu",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/action-menu.ts"
-    },
-    {
-        "name":  "Confirm Panel",
-        "id":  "confirm-panel",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/confirm-panel.ts"
-    },
-    {
-        "name":  "Help Tooltip",
-        "id":  "help-tooltip",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/help-tooltip.ts"
-    },
-    {
-        "name":  "Profile Popover",
-        "id":  "profile-popover",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/profile-popover.ts"
-    },
-    {
-        "name":  "Emoji Tray",
-        "id":  "emoji-tray",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/emoji-tray.ts"
-    },
-    {
-        "name":  "Share Sheet",
-        "id":  "share-sheet",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/share-sheet.ts"
-    },
-    {
-        "name":  "Quick Settings",
-        "id":  "quick-settings",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/quick-settings.ts"
-    },
-    {
-        "name":  "Color Menu",
-        "id":  "color-menu",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/color-menu.ts"
-    },
-    {
-        "name":  "Filter Sheet",
-        "id":  "filter-sheet",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/filter-sheet.ts"
-    },
-    {
-        "name":  "Command Palette",
-        "id":  "command-palette",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/command-palette.ts"
-    },
-    {
-        "name":  "Allocation Mixer",
-        "id":  "allocation-mixer",
-        "cat":  "Data display",
-        "path":  "./components/data-display/allocation-mixer.ts"
-    },
-    {
-        "name":  "Radar Skills",
-        "id":  "radar-skills",
-        "cat":  "Data display",
-        "path":  "./components/data-display/radar-skills.ts"
-    },
-    {
-        "name":  "Lap Chronograph",
-        "id":  "lap-chronograph",
-        "cat":  "Data display",
-        "path":  "./components/data-display/lap-chronograph.ts"
-    },
-    {
-        "name":  "Matrix Sequencer",
-        "id":  "matrix-sequencer",
-        "cat":  "Media",
-        "path":  "./components/media/matrix-sequencer.ts"
-    },
-    {
-        "name":  "Crop Framer",
-        "id":  "crop-framer",
-        "cat":  "Media",
-        "path":  "./components/media/crop-framer.ts"
-    },
-    {
-        "name":  "Waveform Trimmer",
-        "id":  "waveform-trimmer",
-        "cat":  "Media",
-        "path":  "./components/media/waveform-trimmer.ts"
-    },
-    {
-        "name":  "Pixel Loupe",
-        "id":  "pixel-loupe",
-        "cat":  "Media",
-        "path":  "./components/media/pixel-loupe.ts"
-    },
-    {
-        "name":  "Threshold Gauge",
-        "id":  "threshold-gauge",
-        "cat":  "Data display",
-        "path":  "./components/data-display/threshold-gauge.ts"
-    },
-    {
-        "name":  "Magnetic Button",
-        "id":  "magnetic-button",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/magnetic-button.ts"
-    },
-    {
-        "name":  "Spring Button",
-        "id":  "spring-button",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/spring-button.ts"
-    },
-    {
-        "name":  "Hold To Confirm",
-        "id":  "hold-to-confirm",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/hold-to-confirm.ts"
-    },
-    {
-        "name":  "Split Button",
-        "id":  "split-button",
-        "cat":  "Buttons",
-        "path":  "./components/buttons/split-button.ts"
-    },
-    {
-        "name":  "Glass Panel",
-        "id":  "glass-panel",
-        "cat":  "Cards",
-        "path":  "./components/cards/glass-panel.ts"
-    },
-    {
-        "name":  "Swipe Card Stack",
-        "id":  "swipe-card-stack",
-        "cat":  "Cards",
-        "path":  "./components/cards/swipe-card-stack.ts"
-    },
-    {
-        "name":  "Odometer Ticker",
-        "id":  "odometer-ticker",
-        "cat":  "Data display",
-        "path":  "./components/data-display/odometer-ticker.ts"
-    },
-    {
-        "name":  "Detent Meter",
-        "id":  "detent-meter",
-        "cat":  "Data display",
-        "path":  "./components/data-display/detent-meter.ts"
-    },
-    {
-        "name":  "Pulse Stat",
-        "id":  "pulse-stat",
-        "cat":  "Data display",
-        "path":  "./components/data-display/pulse-stat.ts"
-    },
-    {
-        "name":  "Validation Shake",
-        "id":  "validation-shake",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/validation-shake.ts"
-    },
-    {
-        "name":  "Toast Rail",
-        "id":  "toast-rail",
-        "cat":  "Feedback",
-        "path":  "./components/feedback/toast-rail.ts"
-    },
-    {
-        "name":  "Utility Footer",
-        "id":  "utility-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/utility-footer.ts"
-    },
-    {
-        "name":  "Mega Footer",
-        "id":  "mega-footer",
-        "cat":  "Footers",
-        "path":  "./components/footers/mega-footer.ts"
-    },
-    {
-        "name":  "Command Header",
-        "id":  "command-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/command-header.ts"
-    },
-    {
-        "name":  "Mega Header",
-        "id":  "mega-header",
-        "cat":  "Headers",
-        "path":  "./components/headers/mega-header.ts"
-    },
-    {
-        "name":  "Detent Slider",
-        "id":  "detent-slider",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/detent-slider.ts"
-    },
-    {
-        "name":  "OTP Pad",
-        "id":  "otp-pad",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/otp-pad.ts"
-    },
-    {
-        "name":  "Range Scrubber",
-        "id":  "range-scrubber",
-        "cat":  "Inputs",
-        "path":  "./components/inputs/range-scrubber.ts"
-    },
-    {
-        "name":  "Spring Loader",
-        "id":  "spring-loader",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/spring-loader.ts"
-    },
-    {
-        "name":  "Shimmer Orbit",
-        "id":  "shimmer-orbit",
-        "cat":  "Loaders",
-        "path":  "./components/loaders/shimmer-orbit.ts"
-    },
-    {
-        "name":  "Velocity Carousel",
-        "id":  "velocity-carousel",
-        "cat":  "Media",
-        "path":  "./components/media/velocity-carousel.ts"
-    },
-    {
-        "name":  "Morph Tabs",
-        "id":  "morph-tabs",
-        "cat":  "Navigation",
-        "path":  "./components/navigation/morph-tabs.ts"
-    },
-    {
-        "name":  "Context Radial",
-        "id":  "context-radial",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/context-radial.ts"
-    },
-    {
-        "name":  "Shared Drawer",
-        "id":  "shared-drawer",
-        "cat":  "Overlays",
-        "path":  "./components/overlays/shared-drawer.ts"
-    }
+  {
+    "name": "Flux Launch",
+    "id": "flux-launch",
+    "cat": "Buttons",
+    "path": "./components/buttons/flux-launch.ts"
+  },
+  {
+    "name": "Gravity Dock",
+    "id": "gravity-dock",
+    "cat": "Navigation",
+    "path": "./components/navigation/gravity-dock.ts"
+  },
+  {
+    "name": "Liquid Workspace",
+    "id": "liquid-workspace",
+    "cat": "Navigation",
+    "path": "./components/navigation/liquid-workspace.ts"
+  },
+  {
+    "name": "Prism Inspector",
+    "id": "prism-inspector",
+    "cat": "Overlays",
+    "path": "./components/overlays/prism-inspector.ts"
+  },
+  {
+    "name": "Kinetic Panorama",
+    "id": "kinetic-panorama",
+    "cat": "Media",
+    "path": "./components/media/kinetic-panorama.ts"
+  },
+  {
+    "name": "Postcard Stack",
+    "id": "postcard-stack",
+    "cat": "Cards",
+    "path": "./components/cards/postcard-stack.ts"
+  },
+  {
+    "name": "Signal Console",
+    "id": "signal-console",
+    "cat": "Overlays",
+    "path": "./components/overlays/signal-console.ts"
+  },
+  {
+    "name": "Orbit Actions",
+    "id": "orbit-actions",
+    "cat": "Overlays",
+    "path": "./components/overlays/orbit-actions.ts"
+  },
+  {
+    "name": "Canvas Context Menu",
+    "id": "canvas-context-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/canvas-context-menu.ts"
+  },
+  {
+    "name": "Route Wizard",
+    "id": "route-wizard",
+    "cat": "Navigation",
+    "path": "./components/navigation/route-wizard.ts"
+  },
+  {
+    "name": "Layer Accordion",
+    "id": "layer-accordion",
+    "cat": "Overlays",
+    "path": "./components/overlays/layer-accordion.ts"
+  },
+  {
+    "name": "Project Tree",
+    "id": "project-tree",
+    "cat": "Navigation",
+    "path": "./components/navigation/project-tree.ts"
+  },
+  {
+    "name": "Slug Check",
+    "id": "slug-check",
+    "cat": "Inputs",
+    "path": "./components/inputs/slug-check.ts"
+  },
+  {
+    "name": "Secure Phrase",
+    "id": "secure-phrase",
+    "cat": "Inputs",
+    "path": "./components/inputs/secure-phrase.ts"
+  },
+  {
+    "name": "Paste Code",
+    "id": "paste-code",
+    "cat": "Inputs",
+    "path": "./components/inputs/paste-code.ts"
+  },
+  {
+    "name": "Vault Keypad",
+    "id": "vault-keypad",
+    "cat": "Inputs",
+    "path": "./components/inputs/vault-keypad.ts"
+  },
+  {
+    "name": "Hint Cluster",
+    "id": "hint-cluster",
+    "cat": "Overlays",
+    "path": "./components/overlays/hint-cluster.ts"
+  },
+  {
+    "name": "Theme Capsule",
+    "id": "theme-capsule",
+    "cat": "Toggles",
+    "path": "./components/toggles/theme-capsule.ts"
+  },
+  {
+    "name": "Sprint Kanban",
+    "id": "sprint-kanban",
+    "cat": "Cards",
+    "path": "./components/cards/sprint-kanban.ts"
+  },
+  {
+    "name": "Bento Reorder",
+    "id": "bento-reorder",
+    "cat": "Data display",
+    "path": "./components/data-display/bento-reorder.ts"
+  },
+  {
+    "name": "Momentum Toasts",
+    "id": "momentum-toasts",
+    "cat": "Feedback",
+    "path": "./components/feedback/momentum-toasts.ts"
+  },
+  {
+    "name": "Exposure Stops",
+    "id": "exposure-stops",
+    "cat": "Inputs",
+    "path": "./components/inputs/exposure-stops.ts"
+  },
+  {
+    "name": "Playback Shuttle",
+    "id": "playback-shuttle",
+    "cat": "Media",
+    "path": "./components/media/playback-shuttle.ts"
+  },
+  {
+    "name": "Type Ramp",
+    "id": "type-ramp",
+    "cat": "Inputs",
+    "path": "./components/inputs/type-ramp.ts"
+  },
+  {
+    "name": "Rolling Counter",
+    "id": "rolling-counter",
+    "cat": "Data display",
+    "path": "./components/data-display/rolling-counter.ts"
+  },
+  {
+    "name": "Split Flap Clock",
+    "id": "split-flap-clock",
+    "cat": "Data display",
+    "path": "./components/data-display/split-flap-clock.ts"
+  },
+  {
+    "name": "Spotlight Blueprint",
+    "id": "spotlight-blueprint",
+    "cat": "Cards",
+    "path": "./components/cards/spotlight-blueprint.ts"
+  },
+  {
+    "name": "Relay Beam",
+    "id": "relay-beam",
+    "cat": "Cards",
+    "path": "./components/cards/relay-beam.ts"
+  },
+  {
+    "name": "Frost Lens",
+    "id": "frost-lens",
+    "cat": "Cards",
+    "path": "./components/cards/frost-lens.ts"
+  },
+  {
+    "name": "Album Drawer",
+    "id": "album-drawer",
+    "cat": "Overlays",
+    "path": "./components/overlays/album-drawer.ts"
+  },
+  {
+    "name": "Presence Fan",
+    "id": "presence-fan",
+    "cat": "Cards",
+    "path": "./components/cards/presence-fan.ts"
+  },
+  {
+    "name": "Band Selector",
+    "id": "band-selector",
+    "cat": "Inputs",
+    "path": "./components/inputs/band-selector.ts"
+  },
+  {
+    "name": "Chroma Plane",
+    "id": "chroma-plane",
+    "cat": "Inputs",
+    "path": "./components/inputs/chroma-plane.ts"
+  },
+  {
+    "name": "Fold Receipt",
+    "id": "fold-receipt",
+    "cat": "Cards",
+    "path": "./components/cards/fold-receipt.ts"
+  },
+  {
+    "name": "Week Navigator",
+    "id": "week-navigator",
+    "cat": "Navigation",
+    "path": "./components/navigation/week-navigator.ts"
+  },
+  {
+    "name": "Time Reels",
+    "id": "time-reels",
+    "cat": "Inputs",
+    "path": "./components/inputs/time-reels.ts"
+  },
+  {
+    "name": "Agenda Slots",
+    "id": "agenda-slots",
+    "cat": "Inputs",
+    "path": "./components/inputs/agenda-slots.ts"
+  },
+  {
+    "name": "Session Rail",
+    "id": "session-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/session-rail.ts"
+  },
+  {
+    "name": "Page Curl",
+    "id": "page-curl",
+    "cat": "Navigation",
+    "path": "./components/navigation/page-curl.ts"
+  },
+  {
+    "name": "Stack Router",
+    "id": "stack-router",
+    "cat": "Navigation",
+    "path": "./components/navigation/stack-router.ts"
+  },
+  {
+    "name": "Sliding Disclosure",
+    "id": "sliding-disclosure",
+    "cat": "Headers",
+    "path": "./components/headers/sliding-disclosure.ts"
+  },
+  {
+    "name": "Scroll Spy Reader",
+    "id": "scroll-spy-reader",
+    "cat": "Navigation",
+    "path": "./components/navigation/scroll-spy-reader.ts"
+  },
+  {
+    "name": "Study Deck",
+    "id": "study-deck",
+    "cat": "Cards",
+    "path": "./components/cards/study-deck.ts"
+  },
+  {
+    "name": "Motion Curve",
+    "id": "motion-curve",
+    "cat": "Data display",
+    "path": "./components/data-display/motion-curve.ts"
+  },
+  {
+    "name": "Bill Splitter",
+    "id": "bill-splitter",
+    "cat": "Cards",
+    "path": "./components/cards/bill-splitter.ts"
+  },
+  {
+    "name": "Cinema Seats",
+    "id": "cinema-seats",
+    "cat": "Inputs",
+    "path": "./components/inputs/cinema-seats.ts"
+  },
+  {
+    "name": "Gradient Studio",
+    "id": "gradient-studio",
+    "cat": "Inputs",
+    "path": "./components/inputs/gradient-studio.ts"
+  },
+  {
+    "name": "Focus Timer",
+    "id": "focus-timer",
+    "cat": "Cards",
+    "path": "./components/cards/focus-timer.ts"
+  },
+  {
+    "name": "Shimmer Button",
+    "id": "shimmer-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/shimmer-button.ts"
+  },
+  {
+    "name": "Mini Player",
+    "id": "mini-player",
+    "cat": "Media",
+    "path": "./components/media/mini-player.ts"
+  },
+  {
+    "name": "Day & Night",
+    "id": "day-night",
+    "cat": "Toggles",
+    "path": "./components/toggles/day-night.ts"
+  },
+  {
+    "name": "Revenue Chart",
+    "id": "revenue-chart",
+    "cat": "Data display",
+    "path": "./components/data-display/revenue-chart.ts"
+  },
+  {
+    "name": "Floating Dock",
+    "id": "floating-dock",
+    "cat": "Navigation",
+    "path": "./components/navigation/floating-dock.ts"
+  },
+  {
+    "name": "Spectrum Card",
+    "id": "spectrum-card",
+    "cat": "Cards",
+    "path": "./components/cards/spectrum-card.ts"
+  },
+  {
+    "name": "Spotlight Search",
+    "id": "spotlight-search",
+    "cat": "Inputs",
+    "path": "./components/inputs/spotlight-search.ts"
+  },
+  {
+    "name": "Reaction Meter",
+    "id": "reaction-meter",
+    "cat": "Feedback",
+    "path": "./components/feedback/reaction-meter.ts"
+  },
+  {
+    "name": "Plasma Ring",
+    "id": "plasma-ring",
+    "cat": "Loaders",
+    "path": "./components/loaders/plasma-ring.ts"
+  },
+  {
+    "name": "Like Burst",
+    "id": "like-burst",
+    "cat": "Buttons",
+    "path": "./components/buttons/like-burst.ts"
+  },
+  {
+    "name": "Flight Submit",
+    "id": "flight-submit",
+    "cat": "Buttons",
+    "path": "./components/buttons/flight-submit.ts"
+  },
+  {
+    "name": "Magnetic Arrow",
+    "id": "magnetic-arrow",
+    "cat": "Buttons",
+    "path": "./components/buttons/magnetic-arrow.ts"
+  },
+  {
+    "name": "Press & Hold",
+    "id": "press-hold",
+    "cat": "Buttons",
+    "path": "./components/buttons/press-hold.ts"
+  },
+  {
+    "name": "Gradient Outline",
+    "id": "gradient-outline",
+    "cat": "Buttons",
+    "path": "./components/buttons/gradient-outline.ts"
+  },
+  {
+    "name": "Tactile Key",
+    "id": "tactile-key",
+    "cat": "Buttons",
+    "path": "./components/buttons/tactile-key.ts"
+  },
+  {
+    "name": "Follow Pill",
+    "id": "follow-pill",
+    "cat": "Buttons",
+    "path": "./components/buttons/follow-pill.ts"
+  },
+  {
+    "name": "Confetti Launch",
+    "id": "confetti-launch",
+    "cat": "Buttons",
+    "path": "./components/buttons/confetti-launch.ts"
+  },
+  {
+    "name": "Ripple Tap",
+    "id": "ripple-tap",
+    "cat": "Buttons",
+    "path": "./components/buttons/ripple-tap.ts"
+  },
+  {
+    "name": "Password Reveal",
+    "id": "password-reveal",
+    "cat": "Inputs",
+    "path": "./components/inputs/password-reveal.ts"
+  },
+  {
+    "name": "Budget Slider",
+    "id": "budget-slider",
+    "cat": "Inputs",
+    "path": "./components/inputs/budget-slider.ts"
+  },
+  {
+    "name": "Quantity Stepper",
+    "id": "quantity-stepper",
+    "cat": "Inputs",
+    "path": "./components/inputs/quantity-stepper.ts"
+  },
+  {
+    "name": "Verification Code",
+    "id": "verification-code",
+    "cat": "Inputs",
+    "path": "./components/inputs/verification-code.ts"
+  },
+  {
+    "name": "Tag Composer",
+    "id": "tag-composer",
+    "cat": "Inputs",
+    "path": "./components/inputs/tag-composer.ts"
+  },
+  {
+    "name": "Character Limit",
+    "id": "character-limit",
+    "cat": "Inputs",
+    "path": "./components/inputs/character-limit.ts"
+  },
+  {
+    "name": "Color Sampler",
+    "id": "color-sampler",
+    "cat": "Inputs",
+    "path": "./components/inputs/color-sampler.ts"
+  },
+  {
+    "name": "Floating Label",
+    "id": "floating-label",
+    "cat": "Inputs",
+    "path": "./components/inputs/floating-label.ts"
+  },
+  {
+    "name": "Currency Converter",
+    "id": "currency-converter",
+    "cat": "Inputs",
+    "path": "./components/inputs/currency-converter.ts"
+  },
+  {
+    "name": "Power Switch",
+    "id": "power-switch",
+    "cat": "Toggles",
+    "path": "./components/toggles/power-switch.ts"
+  },
+  {
+    "name": "Task Check",
+    "id": "task-check",
+    "cat": "Toggles",
+    "path": "./components/toggles/task-check.ts"
+  },
+  {
+    "name": "Mute Control",
+    "id": "mute-control",
+    "cat": "Toggles",
+    "path": "./components/toggles/mute-control.ts"
+  },
+  {
+    "name": "Sliding Lock",
+    "id": "sliding-lock",
+    "cat": "Toggles",
+    "path": "./components/toggles/sliding-lock.ts"
+  },
+  {
+    "name": "Bookmark Ribbon",
+    "id": "bookmark-ribbon",
+    "cat": "Toggles",
+    "path": "./components/toggles/bookmark-ribbon.ts"
+  },
+  {
+    "name": "Notification Bell",
+    "id": "notification-bell",
+    "cat": "Toggles",
+    "path": "./components/toggles/notification-bell.ts"
+  },
+  {
+    "name": "Wi-Fi Slider",
+    "id": "wi-fi-slider",
+    "cat": "Toggles",
+    "path": "./components/toggles/wi-fi-slider.ts"
+  },
+  {
+    "name": "Pause Morph",
+    "id": "pause-morph",
+    "cat": "Toggles",
+    "path": "./components/toggles/pause-morph.ts"
+  },
+  {
+    "name": "Hamburger Morph",
+    "id": "hamburger-morph",
+    "cat": "Toggles",
+    "path": "./components/toggles/hamburger-morph.ts"
+  },
+  {
+    "name": "Sliding Tabs",
+    "id": "sliding-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/sliding-tabs.ts"
+  },
+  {
+    "name": "Underline Menu",
+    "id": "underline-menu",
+    "cat": "Navigation",
+    "path": "./components/navigation/underline-menu.ts"
+  },
+  {
+    "name": "Step Trail",
+    "id": "step-trail",
+    "cat": "Navigation",
+    "path": "./components/navigation/step-trail.ts"
+  },
+  {
+    "name": "Vertical Rail",
+    "id": "vertical-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/vertical-rail.ts"
+  },
+  {
+    "name": "Page Dots",
+    "id": "page-dots",
+    "cat": "Navigation",
+    "path": "./components/navigation/page-dots.ts"
+  },
+  {
+    "name": "Expandable Rail",
+    "id": "expandable-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/expandable-rail.ts"
+  },
+  {
+    "name": "Folder Trail",
+    "id": "folder-trail",
+    "cat": "Navigation",
+    "path": "./components/navigation/folder-trail.ts"
+  },
+  {
+    "name": "Vertical Chapters",
+    "id": "vertical-chapters",
+    "cat": "Navigation",
+    "path": "./components/navigation/vertical-chapters.ts"
+  },
+  {
+    "name": "Pagination",
+    "id": "pagination",
+    "cat": "Navigation",
+    "path": "./components/navigation/pagination.ts"
+  },
+  {
+    "name": "Studio Header",
+    "id": "studio-header",
+    "cat": "Headers",
+    "path": "./components/headers/studio-header.ts"
+  },
+  {
+    "name": "Store Header",
+    "id": "store-header",
+    "cat": "Headers",
+    "path": "./components/headers/store-header.ts"
+  },
+  {
+    "name": "Docs Header",
+    "id": "docs-header",
+    "cat": "Headers",
+    "path": "./components/headers/docs-header.ts"
+  },
+  {
+    "name": "Team Header",
+    "id": "team-header",
+    "cat": "Headers",
+    "path": "./components/headers/team-header.ts"
+  },
+  {
+    "name": "Editorial Header",
+    "id": "editorial-header",
+    "cat": "Headers",
+    "path": "./components/headers/editorial-header.ts"
+  },
+  {
+    "name": "Search Header",
+    "id": "search-header",
+    "cat": "Headers",
+    "path": "./components/headers/search-header.ts"
+  },
+  {
+    "name": "Compact Navbar",
+    "id": "compact-navbar",
+    "cat": "Headers",
+    "path": "./components/headers/compact-navbar.ts"
+  },
+  {
+    "name": "Project Header",
+    "id": "project-header",
+    "cat": "Headers",
+    "path": "./components/headers/project-header.ts"
+  },
+  {
+    "name": "Announcement Bar",
+    "id": "announcement-bar",
+    "cat": "Headers",
+    "path": "./components/headers/announcement-bar.ts"
+  },
+  {
+    "name": "Workspace Header",
+    "id": "workspace-header",
+    "cat": "Headers",
+    "path": "./components/headers/workspace-header.ts"
+  },
+  {
+    "name": "Social Footer",
+    "id": "social-footer",
+    "cat": "Footers",
+    "path": "./components/footers/social-footer.ts"
+  },
+  {
+    "name": "Newsletter Footer",
+    "id": "newsletter-footer",
+    "cat": "Footers",
+    "path": "./components/footers/newsletter-footer.ts"
+  },
+  {
+    "name": "System Status",
+    "id": "system-status",
+    "cat": "Footers",
+    "path": "./components/footers/system-status.ts"
+  },
+  {
+    "name": "Legal Footer",
+    "id": "legal-footer",
+    "cat": "Footers",
+    "path": "./components/footers/legal-footer.ts"
+  },
+  {
+    "name": "Locale Footer",
+    "id": "locale-footer",
+    "cat": "Footers",
+    "path": "./components/footers/locale-footer.ts"
+  },
+  {
+    "name": "Contact Footer",
+    "id": "contact-footer",
+    "cat": "Footers",
+    "path": "./components/footers/contact-footer.ts"
+  },
+  {
+    "name": "Sitemap Footer",
+    "id": "sitemap-footer",
+    "cat": "Footers",
+    "path": "./components/footers/sitemap-footer.ts"
+  },
+  {
+    "name": "Cookie Choices",
+    "id": "cookie-choices",
+    "cat": "Footers",
+    "path": "./components/footers/cookie-choices.ts"
+  },
+  {
+    "name": "Scroll to Top",
+    "id": "scroll-to-top",
+    "cat": "Footers",
+    "path": "./components/footers/scroll-to-top.ts"
+  },
+  {
+    "name": "Theme Footer",
+    "id": "theme-footer",
+    "cat": "Footers",
+    "path": "./components/footers/theme-footer.ts"
+  },
+  {
+    "name": "Profile Card",
+    "id": "profile-card",
+    "cat": "Cards",
+    "path": "./components/cards/profile-card.ts"
+  },
+  {
+    "name": "Pricing Plan",
+    "id": "pricing-plan",
+    "cat": "Cards",
+    "path": "./components/cards/pricing-plan.ts"
+  },
+  {
+    "name": "Weather Tile",
+    "id": "weather-tile",
+    "cat": "Cards",
+    "path": "./components/cards/weather-tile.ts"
+  },
+  {
+    "name": "Product Card",
+    "id": "product-card",
+    "cat": "Cards",
+    "path": "./components/cards/product-card.ts"
+  },
+  {
+    "name": "Boarding Pass",
+    "id": "boarding-pass",
+    "cat": "Cards",
+    "path": "./components/cards/boarding-pass.ts"
+  },
+  {
+    "name": "Task List",
+    "id": "task-list",
+    "cat": "Cards",
+    "path": "./components/cards/task-list.ts"
+  },
+  {
+    "name": "Event Invite",
+    "id": "event-invite",
+    "cat": "Cards",
+    "path": "./components/cards/event-invite.ts"
+  },
+  {
+    "name": "Quote Stack",
+    "id": "quote-stack",
+    "cat": "Cards",
+    "path": "./components/cards/quote-stack.ts"
+  },
+  {
+    "name": "Storage Plan",
+    "id": "storage-plan",
+    "cat": "Cards",
+    "path": "./components/cards/storage-plan.ts"
+  },
+  {
+    "name": "Weekly Activity",
+    "id": "weekly-activity",
+    "cat": "Data display",
+    "path": "./components/data-display/weekly-activity.ts"
+  },
+  {
+    "name": "Goal Ring",
+    "id": "goal-ring",
+    "cat": "Data display",
+    "path": "./components/data-display/goal-ring.ts"
+  },
+  {
+    "name": "Expense Split",
+    "id": "expense-split",
+    "cat": "Data display",
+    "path": "./components/data-display/expense-split.ts"
+  },
+  {
+    "name": "Sortable Table",
+    "id": "sortable-table",
+    "cat": "Data display",
+    "path": "./components/data-display/sortable-table.ts"
+  },
+  {
+    "name": "Time Zones",
+    "id": "time-zones",
+    "cat": "Data display",
+    "path": "./components/data-display/time-zones.ts"
+  },
+  {
+    "name": "Contribution Grid",
+    "id": "contribution-grid",
+    "cat": "Data display",
+    "path": "./components/data-display/contribution-grid.ts"
+  },
+  {
+    "name": "Balance Mask",
+    "id": "balance-mask",
+    "cat": "Data display",
+    "path": "./components/data-display/balance-mask.ts"
+  },
+  {
+    "name": "Metric Delta",
+    "id": "metric-delta",
+    "cat": "Data display",
+    "path": "./components/data-display/metric-delta.ts"
+  },
+  {
+    "name": "Rank Board",
+    "id": "rank-board",
+    "cat": "Data display",
+    "path": "./components/data-display/rank-board.ts"
+  },
+  {
+    "name": "Equalizer",
+    "id": "equalizer",
+    "cat": "Media",
+    "path": "./components/media/equalizer.ts"
+  },
+  {
+    "name": "Record Deck",
+    "id": "record-deck",
+    "cat": "Media",
+    "path": "./components/media/record-deck.ts"
+  },
+  {
+    "name": "Photo Filter",
+    "id": "photo-filter",
+    "cat": "Media",
+    "path": "./components/media/photo-filter.ts"
+  },
+  {
+    "name": "Volume Mixer",
+    "id": "volume-mixer",
+    "cat": "Media",
+    "path": "./components/media/volume-mixer.ts"
+  },
+  {
+    "name": "Image Comparison",
+    "id": "image-comparison",
+    "cat": "Media",
+    "path": "./components/media/image-comparison.ts"
+  },
+  {
+    "name": "Color Slides",
+    "id": "color-slides",
+    "cat": "Media",
+    "path": "./components/media/color-slides.ts"
+  },
+  {
+    "name": "Audio Pads",
+    "id": "audio-pads",
+    "cat": "Media",
+    "path": "./components/media/audio-pads.ts"
+  },
+  {
+    "name": "Video Scrubber",
+    "id": "video-scrubber",
+    "cat": "Media",
+    "path": "./components/media/video-scrubber.ts"
+  },
+  {
+    "name": "Voice Activity",
+    "id": "voice-activity",
+    "cat": "Media",
+    "path": "./components/media/voice-activity.ts"
+  },
+  {
+    "name": "Bounce Dots",
+    "id": "bounce-dots",
+    "cat": "Loaders",
+    "path": "./components/loaders/bounce-dots.ts"
+  },
+  {
+    "name": "Orbit Paths",
+    "id": "orbit-paths",
+    "cat": "Loaders",
+    "path": "./components/loaders/orbit-paths.ts"
+  },
+  {
+    "name": "Breathing Bloom",
+    "id": "breathing-bloom",
+    "cat": "Loaders",
+    "path": "./components/loaders/breathing-bloom.ts"
+  },
+  {
+    "name": "Skeleton Profile",
+    "id": "skeleton-profile",
+    "cat": "Loaders",
+    "path": "./components/loaders/skeleton-profile.ts"
+  },
+  {
+    "name": "Scan Line",
+    "id": "scan-line",
+    "cat": "Loaders",
+    "path": "./components/loaders/scan-line.ts"
+  },
+  {
+    "name": "Pixel Wave",
+    "id": "pixel-wave",
+    "cat": "Loaders",
+    "path": "./components/loaders/pixel-wave.ts"
+  },
+  {
+    "name": "Liquid Bar",
+    "id": "liquid-bar",
+    "cat": "Loaders",
+    "path": "./components/loaders/liquid-bar.ts"
+  },
+  {
+    "name": "Folding Cube",
+    "id": "folding-cube",
+    "cat": "Loaders",
+    "path": "./components/loaders/folding-cube.ts"
+  },
+  {
+    "name": "Text Cascade",
+    "id": "text-cascade",
+    "cat": "Loaders",
+    "path": "./components/loaders/text-cascade.ts"
+  },
+  {
+    "name": "Undo Toast",
+    "id": "undo-toast",
+    "cat": "Feedback",
+    "path": "./components/feedback/undo-toast.ts"
+  },
+  {
+    "name": "Inline Alert",
+    "id": "inline-alert",
+    "cat": "Feedback",
+    "path": "./components/feedback/inline-alert.ts"
+  },
+  {
+    "name": "Star Rating",
+    "id": "star-rating",
+    "cat": "Feedback",
+    "path": "./components/feedback/star-rating.ts"
+  },
+  {
+    "name": "File Progress",
+    "id": "file-progress",
+    "cat": "Feedback",
+    "path": "./components/feedback/file-progress.ts"
+  },
+  {
+    "name": "Release Notice",
+    "id": "release-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/release-notice.ts"
+  },
+  {
+    "name": "Connection Status",
+    "id": "connection-status",
+    "cat": "Feedback",
+    "path": "./components/feedback/connection-status.ts"
+  },
+  {
+    "name": "Retry State",
+    "id": "retry-state",
+    "cat": "Feedback",
+    "path": "./components/feedback/retry-state.ts"
+  },
+  {
+    "name": "Vote Counter",
+    "id": "vote-counter",
+    "cat": "Feedback",
+    "path": "./components/feedback/vote-counter.ts"
+  },
+  {
+    "name": "Empty Folder",
+    "id": "empty-folder",
+    "cat": "Feedback",
+    "path": "./components/feedback/empty-folder.ts"
+  },
+  {
+    "name": "Action Menu",
+    "id": "action-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/action-menu.ts"
+  },
+  {
+    "name": "Confirm Panel",
+    "id": "confirm-panel",
+    "cat": "Overlays",
+    "path": "./components/overlays/confirm-panel.ts"
+  },
+  {
+    "name": "Help Tooltip",
+    "id": "help-tooltip",
+    "cat": "Overlays",
+    "path": "./components/overlays/help-tooltip.ts"
+  },
+  {
+    "name": "Profile Popover",
+    "id": "profile-popover",
+    "cat": "Overlays",
+    "path": "./components/overlays/profile-popover.ts"
+  },
+  {
+    "name": "Emoji Tray",
+    "id": "emoji-tray",
+    "cat": "Overlays",
+    "path": "./components/overlays/emoji-tray.ts"
+  },
+  {
+    "name": "Share Sheet",
+    "id": "share-sheet",
+    "cat": "Overlays",
+    "path": "./components/overlays/share-sheet.ts"
+  },
+  {
+    "name": "Quick Settings",
+    "id": "quick-settings",
+    "cat": "Overlays",
+    "path": "./components/overlays/quick-settings.ts"
+  },
+  {
+    "name": "Color Menu",
+    "id": "color-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/color-menu.ts"
+  },
+  {
+    "name": "Filter Sheet",
+    "id": "filter-sheet",
+    "cat": "Overlays",
+    "path": "./components/overlays/filter-sheet.ts"
+  },
+  {
+    "name": "Command Palette",
+    "id": "command-palette",
+    "cat": "Overlays",
+    "path": "./components/overlays/command-palette.ts"
+  },
+  {
+    "name": "Allocation Mixer",
+    "id": "allocation-mixer",
+    "cat": "Data display",
+    "path": "./components/data-display/allocation-mixer.ts"
+  },
+  {
+    "name": "Radar Skills",
+    "id": "radar-skills",
+    "cat": "Data display",
+    "path": "./components/data-display/radar-skills.ts"
+  },
+  {
+    "name": "Lap Chronograph",
+    "id": "lap-chronograph",
+    "cat": "Data display",
+    "path": "./components/data-display/lap-chronograph.ts"
+  },
+  {
+    "name": "Matrix Sequencer",
+    "id": "matrix-sequencer",
+    "cat": "Media",
+    "path": "./components/media/matrix-sequencer.ts"
+  },
+  {
+    "name": "Crop Framer",
+    "id": "crop-framer",
+    "cat": "Media",
+    "path": "./components/media/crop-framer.ts"
+  },
+  {
+    "name": "Waveform Trimmer",
+    "id": "waveform-trimmer",
+    "cat": "Media",
+    "path": "./components/media/waveform-trimmer.ts"
+  },
+  {
+    "name": "Pixel Loupe",
+    "id": "pixel-loupe",
+    "cat": "Media",
+    "path": "./components/media/pixel-loupe.ts"
+  },
+  {
+    "name": "Threshold Gauge",
+    "id": "threshold-gauge",
+    "cat": "Data display",
+    "path": "./components/data-display/threshold-gauge.ts"
+  },
+  {
+    "name": "Magnetic Button",
+    "id": "magnetic-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/magnetic-button.ts"
+  },
+  {
+    "name": "Spring Button",
+    "id": "spring-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/spring-button.ts"
+  },
+  {
+    "name": "Hold To Confirm",
+    "id": "hold-to-confirm",
+    "cat": "Buttons",
+    "path": "./components/buttons/hold-to-confirm.ts"
+  },
+  {
+    "name": "Split Button",
+    "id": "split-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/split-button.ts"
+  },
+  {
+    "name": "Glass Panel",
+    "id": "glass-panel",
+    "cat": "Cards",
+    "path": "./components/cards/glass-panel.ts"
+  },
+  {
+    "name": "Swipe Card Stack",
+    "id": "swipe-card-stack",
+    "cat": "Cards",
+    "path": "./components/cards/swipe-card-stack.ts"
+  },
+  {
+    "name": "Odometer Ticker",
+    "id": "odometer-ticker",
+    "cat": "Data display",
+    "path": "./components/data-display/odometer-ticker.ts"
+  },
+  {
+    "name": "Detent Meter",
+    "id": "detent-meter",
+    "cat": "Data display",
+    "path": "./components/data-display/detent-meter.ts"
+  },
+  {
+    "name": "Pulse Stat",
+    "id": "pulse-stat",
+    "cat": "Data display",
+    "path": "./components/data-display/pulse-stat.ts"
+  },
+  {
+    "name": "Validation Shake",
+    "id": "validation-shake",
+    "cat": "Feedback",
+    "path": "./components/feedback/validation-shake.ts"
+  },
+  {
+    "name": "Toast Rail",
+    "id": "toast-rail",
+    "cat": "Feedback",
+    "path": "./components/feedback/toast-rail.ts"
+  },
+  {
+    "name": "Utility Footer",
+    "id": "utility-footer",
+    "cat": "Footers",
+    "path": "./components/footers/utility-footer.ts"
+  },
+  {
+    "name": "Mega Footer",
+    "id": "mega-footer",
+    "cat": "Footers",
+    "path": "./components/footers/mega-footer.ts"
+  },
+  {
+    "name": "Command Header",
+    "id": "command-header",
+    "cat": "Headers",
+    "path": "./components/headers/command-header.ts"
+  },
+  {
+    "name": "Mega Header",
+    "id": "mega-header",
+    "cat": "Headers",
+    "path": "./components/headers/mega-header.ts"
+  },
+  {
+    "name": "Detent Slider",
+    "id": "detent-slider",
+    "cat": "Inputs",
+    "path": "./components/inputs/detent-slider.ts"
+  },
+  {
+    "name": "OTP Pad",
+    "id": "otp-pad",
+    "cat": "Inputs",
+    "path": "./components/inputs/otp-pad.ts"
+  },
+  {
+    "name": "Range Scrubber",
+    "id": "range-scrubber",
+    "cat": "Inputs",
+    "path": "./components/inputs/range-scrubber.ts"
+  },
+  {
+    "name": "Spring Loader",
+    "id": "spring-loader",
+    "cat": "Loaders",
+    "path": "./components/loaders/spring-loader.ts"
+  },
+  {
+    "name": "Shimmer Orbit",
+    "id": "shimmer-orbit",
+    "cat": "Loaders",
+    "path": "./components/loaders/shimmer-orbit.ts"
+  },
+  {
+    "name": "Velocity Carousel",
+    "id": "velocity-carousel",
+    "cat": "Media",
+    "path": "./components/media/velocity-carousel.ts"
+  },
+  {
+    "name": "Morph Tabs",
+    "id": "morph-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/morph-tabs.ts"
+  },
+  {
+    "name": "Context Radial",
+    "id": "context-radial",
+    "cat": "Overlays",
+    "path": "./components/overlays/context-radial.ts"
+  },
+  {
+    "name": "Shared Drawer",
+    "id": "shared-drawer",
+    "cat": "Overlays",
+    "path": "./components/overlays/shared-drawer.ts"
+  },
+  {
+    "name": "Atlas Landing",
+    "id": "atlas-landing",
+    "cat": "Cards",
+    "path": "./components/compositions/atlas-landing.ts",
+    "span": 4
+  },
+  {
+    "name": "Command Header XL",
+    "id": "command-header-xl",
+    "cat": "Headers",
+    "path": "./components/compositions/command-header-xl.ts",
+    "span": 4
+  },
+  {
+    "name": "Utility Footer XL",
+    "id": "utility-footer-xl",
+    "cat": "Footers",
+    "path": "./components/compositions/utility-footer-xl.ts",
+    "span": 4
+  },
+  {
+    "name": "Scroll Turning Showcase",
+    "id": "scroll-turning-showcase",
+    "cat": "Cards",
+    "path": "./components/compositions/scroll-turning-showcase.ts",
+    "span": 4
+  }
 ]

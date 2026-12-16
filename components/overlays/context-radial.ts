@@ -1,4 +1,4 @@
-/** Context Radial Ã‚Â· A compact, accessible interaction primitive for dark and light surfaces. */
+/** Context Radial · A compact, accessible interaction primitive for dark and light surfaces. */
 export interface Props {
   onChange?: (value: string) => void
   value?: string
@@ -21,7 +21,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const button = $<HTMLButtonElement>('button'), output = $('output'), body = $('.body'), glow = $('.glow')
   let value = props.value ?? '0'
   const paint = (next: string) => { value = next; output.textContent = next; props.onChange?.(next) }
-  body.innerHTML = `<div style="display:flex;justify-content:center"><button data-value="Share" aria-label="Share action">Ã¯Â¼â€¹</button></div>`
+  body.innerHTML = `<div style="display:flex;justify-content:center"><button data-value="Share" aria-label="Share action">+</button></div>`
   const range = root.querySelector<HTMLInputElement>('input[type=range]')
   if (range) range.value = props.value ?? range.value
   button.onclick = () => {
