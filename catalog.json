@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Magnetic Trajectory",
-    "id": "magnetic-trajectory",
-    "cat": "Buttons",
-    "path": "./components/buttons/magnetic-trajectory.ts"
-  },
-  {
     "name": "Rubber Band Action",
     "id": "rubber-band-action",
     "cat": "Buttons",
