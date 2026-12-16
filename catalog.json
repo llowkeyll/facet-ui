@@ -1110,5 +1110,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/pulse-status-action.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Tension Release Control",
+    "id": "tension-release-control",
+    "cat": "Buttons",
+    "path": "./components/buttons/tension-release-control.ts",
+    "span": "1x1"
   }
 ]
