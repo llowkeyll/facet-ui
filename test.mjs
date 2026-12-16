@@ -99,6 +99,13 @@ try {
                 check(root.querySelectorAll('button:not([hidden])').length === 1)
                 break
               }
+              case 'orbit-actions': {
+                el('#trigger').click()
+                check(!el('div').hidden)
+                el('div button').click()
+                check(el('div').hidden)
+                break
+              }
               // component checks
               default:
                 return false

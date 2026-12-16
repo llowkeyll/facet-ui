@@ -42,6 +42,12 @@
     "path": "./components/overlays/signal-console.ts"
   },
   {
+    "name": "Orbit Actions",
+    "id": "orbit-actions",
+    "cat": "Overlays",
+    "path": "./components/overlays/orbit-actions.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
