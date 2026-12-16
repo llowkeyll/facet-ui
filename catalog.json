@@ -1712,12 +1712,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Velocity Toast Stack",
-    "id": "velocity-toast-stack",
-    "cat": "Feedback",
-    "path": "./components/feedback/velocity-toast-stack.ts"
-  },
-  {
     "name": "Undo Snapshot Notice",
     "id": "undo-snapshot-notice",
     "cat": "Feedback",
