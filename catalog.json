@@ -1649,5 +1649,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/nested-context-tree.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Segmented Workspace Tabs",
+    "id": "segmented-workspace-tabs",
+    "cat": "Navigation",
+    "path": "./components/navigation/segmented-workspace-tabs.ts",
+    "span": "1x1"
   }
 ]
