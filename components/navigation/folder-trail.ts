@@ -1,7 +1,9 @@
 // Folder Trail · Mount on an empty div, then set data-theme to light or dark.
 // Includes Lucide icons (ISC) · https://lucide.dev/license
-export function mount(host: HTMLElement): void {
+export interface Props { onChange?: (value: string) => void; accent?: string }
+export function mount(host: HTMLElement, props: Props = {}): void {
   const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
+  if (props.accent) host.style.setProperty('--facet-accent', props.accent)
   root.innerHTML = /* HTML */ `<style>
       :host {
         --paper: #fff;

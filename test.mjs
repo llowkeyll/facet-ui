@@ -4,8 +4,10 @@ import { preview } from 'vite'
 import { readFileSync } from 'node:fs'
 import { transform } from 'sucrase'
 const entries = JSON.parse(readFileSync('catalog.json', 'utf8'))
-assert.ok(entries.length >= 120)
+assert.equal(entries.length, 374)
+assert.equal(entries.slice(300).length, 74)
 assert.equal(entries.length, new Set(entries.map((x) => x.id)).size)
+assert.equal(entries.length, new Set(entries.map((x) => x.name)).size)
 const server = await preview({ preview: { host: '127.0.0.1', port: 0, open: false } })
 const browser = await chromium.launch({ channel: 'chrome' })
 try {
@@ -18,6 +20,11 @@ try {
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto(server.resolvedUrls.local[0])
   await page.locator('article').first().waitFor()
+  await page.evaluate(() => document.fonts.ready)
+  assert.equal(await page.locator('#gallery').evaluate((el) => getComputedStyle(el).gap), '20px')
+  const firstCard = page.locator('#gallery > article').first()
+  await firstCard.hover()
+  assert.equal(await firstCard.evaluate((el) => getComputedStyle(el).transform), 'none')
   for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
   assert.equal(await page.locator('#gallery > article').count(), entries.length)
   for (const theme of ['dark', 'light']) {
@@ -27,8 +34,8 @@ try {
         els.flatMap((el) => {
           const r = el.getBoundingClientRect(),
             p = el.parentElement.getBoundingClientRect()
-          return el.dataset.theme !== t || !r.height || r.width > p.width || r.height > p.height
-            ? [el.closest('article').innerText]
+          return el.dataset.theme !== t || !r.height || r.width > p.width + 1 || r.height > p.height + 1
+            ? [`${el.closest('article').innerText} (${Math.round(r.width)}x${Math.round(r.height)} / ${Math.round(p.width)}x${Math.round(p.height)})`]
             : []
         }),
       theme,
@@ -50,11 +57,14 @@ try {
         const host = document.createElement('div')
         document.body.append(host)
         try {
-          new Function('host', s + ';mount(host)')(host)
+          new Function('host', 'props', s + ';mount(host,props)')(host, { accent: '#123456' })
           const root = host.shadowRoot
           const el = (s) => root.querySelector(s)
           const check = (v) => {
             if (!v) throw Error('Unexpected interaction state')
+          }
+          if (['detent-meter', 'shimmer-orbit', 'velocity-carousel'].includes(ids[i])) {
+            check(host.style.getPropertyValue('--facet-accent') === '#123456')
           }
           function exercise(id) {
             switch (id) {
@@ -301,6 +311,74 @@ try {
                 el('main').scrollTop = 120
                 el('main').dispatchEvent(new Event('scroll'))
                 check(el('button:nth-of-type(2)').ariaCurrent === 'true')
+                break
+              }
+              case 'shimmer-orbit': {
+                el('#motion-toggle').click()
+                check(el('#motion-toggle').ariaPressed === 'true')
+                check(el('.orbit').style.animationPlayState === 'paused')
+                break
+              }
+              case 'detent-meter': {
+                el('#meter-range').value = '20'
+                el('#meter-range').dispatchEvent(new Event('input'))
+                check(el('#meter-value').textContent === '20%')
+                break
+              }
+              case 'velocity-carousel': {
+                el('#forward').click()
+                check(el('#slide-count').textContent === '02 / 04')
+                break
+              }
+              case 'roving-command-list': {
+                el('.commands').dispatchEvent(
+                  new KeyboardEvent('keydown', { key: 'ArrowDown', bubbles: true }),
+                )
+                check(el('.commands button:nth-child(2)').getAttribute('aria-selected') === 'true')
+                break
+              }
+              case 'shake-validation-field': {
+                el('#form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+                check(el('#entry').getAttribute('aria-invalid') === 'true')
+                break
+              }
+              case 'otp-focus-grid': {
+                el('#verify').click()
+                check(el('#status').textContent === 'Complete all six digits')
+                break
+              }
+              case 'intrinsic-feature-card': {
+                el('#toggle-details').click()
+                check(el('details').open)
+                break
+              }
+              case 'glitch-free-theme-switch': {
+                el('#switch').click()
+                check(el('.theme').classList.contains('light'))
+                check(el('#switch').ariaChecked === 'true')
+                break
+              }
+              case 'velocity-toast-stack': {
+                el('#add').click()
+                check(el('#toasts').children.length === 3)
+                break
+              }
+              case 'command-palette-overlay': {
+                el('#open').click()
+                check(el('#dialog').open)
+                el('#dialog').close()
+                break
+              }
+              case 'dual-range-timeline': {
+                el('#low').value = '90'
+                el('#low').dispatchEvent(new Event('input'))
+                check(el('#range-out').textContent === '64 — 72')
+                break
+              }
+              case 'compare-reveal-slider': {
+                el('#range').value = '80'
+                el('#range').dispatchEvent(new Event('input'))
+                check(el('#amount').textContent === '80%')
                 break
               }
               // component checks

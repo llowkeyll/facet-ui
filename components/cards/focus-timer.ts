@@ -1,6 +1,8 @@
 // Focus Timer · Set data-theme on the host to light or dark.
-export function mount(host: HTMLElement): void {
+export interface Props { onChange?: (value: string) => void; accent?: string }
+export function mount(host: HTMLElement, props: Props = {}): void {
   const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
+  if (props.accent) host.style.setProperty('--facet-accent', props.accent)
   root.innerHTML = /* HTML */ `<style>
       :host {
         --ink: #21212d;

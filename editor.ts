@@ -47,7 +47,8 @@ export async function editor(dialog: HTMLDialogElement, item: Item, theme: strin
     node.replaceChildren()
     const text = view.state.doc.toString()
     const matches = Array.from(text.matchAll(/#[0-9a-fA-F]{6}\b/g))
-    const colors = [...new Set([...matches.slice(11), ...matches].map((m) => m[0]))].slice(0, 8)
+    const accent = Array.from(text.matchAll(/--accent\s*:[^;\n]*?(#[0-9a-fA-F]{6})\b/g), (m) => m[1])
+    const colors = [...new Set([...accent, ...matches.map((m) => m[0])])].slice(0, 8)
     node.hidden = !colors.length
     for (const hex of colors) {
       const input = document.createElement('input')
