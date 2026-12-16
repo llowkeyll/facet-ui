@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Range Player",
-    "id": "scrub-range-player",
-    "cat": "Media",
-    "path": "./components/media/scrub-range-player.ts"
-  },
-  {
     "name": "Scrubbed Hero Stage",
     "id": "scrubbed-hero-stage",
     "cat": "Media",
