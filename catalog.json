@@ -1348,5 +1348,12 @@
     "cat": "Cards",
     "path": "./components/cards/orbit-product-display.ts",
     "span": "2x2"
+  },
+  {
+    "name": "Rolling Number Ticker",
+    "id": "rolling-number-ticker",
+    "cat": "Data display",
+    "path": "./components/data-display/rolling-number-ticker.ts",
+    "span": "1x1"
   }
 ]
