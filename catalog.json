@@ -1054,11 +1054,5 @@
     "id": "threshold-gauge",
     "cat": "Data display",
     "path": "./components/data-display/threshold-gauge.ts"
-  },
-  {
-    "name": "Hold Gesture Switch",
-    "id": "hold-gesture-switch",
-    "cat": "Toggles",
-    "path": "./components/toggles/hold-gesture-switch.ts"
   }
 ]
