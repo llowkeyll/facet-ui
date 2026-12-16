@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Three-State Toggle",
-    "id": "three-state-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/three-state-toggle.ts"
-  },
-  {
     "name": "Hold Gesture Switch",
     "id": "hold-gesture-switch",
     "cat": "Toggles",
