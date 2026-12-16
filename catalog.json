@@ -1674,12 +1674,6 @@
     "span": 2
   },
   {
-    "name": "Staggered Signal Grid",
-    "id": "staggered-signal-grid",
-    "cat": "Cards",
-    "path": "./components/cards/staggered-signal-grid.ts"
-  },
-  {
     "name": "Scroll Reveal Card",
     "id": "scroll-reveal-card",
     "cat": "Cards",
