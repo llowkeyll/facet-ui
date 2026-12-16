@@ -1523,5 +1523,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/first-open-tooltip-group.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Async Upload Status Card",
+    "id": "async-upload-status-card",
+    "cat": "Feedback",
+    "path": "./components/feedback/async-upload-status-card.ts",
+    "span": "2x1"
   }
 ]
