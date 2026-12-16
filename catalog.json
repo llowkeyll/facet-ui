@@ -1194,5 +1194,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/split-command-control.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Glassmorphism Inspector",
+    "id": "glassmorphism-inspector",
+    "cat": "Cards",
+    "path": "./components/cards/glassmorphism-inspector.ts",
+    "span": "1x1"
   }
 ]
