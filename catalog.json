@@ -204,6 +204,12 @@
     "path": "./components/cards/fold-receipt.ts"
   },
   {
+    "name": "Week Navigator",
+    "id": "week-navigator",
+    "cat": "Navigation",
+    "path": "./components/navigation/week-navigator.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

@@ -258,6 +258,12 @@ try {
                 check(!el('#lines').inert)
                 break
               }
+              case 'week-navigator': {
+                const t = el('output').textContent
+                el('header button').click()
+                check(el('output').textContent !== t)
+                break
+              }
               // component checks
               default:
                 return false
