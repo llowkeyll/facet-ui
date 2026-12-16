@@ -1439,5 +1439,12 @@
     "cat": "Data display",
     "path": "./components/data-display/sticky-reading-progress.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Spring KPI Counter",
+    "id": "spring-kpi-counter",
+    "cat": "Data display",
+    "path": "./components/data-display/spring-kpi-counter.ts",
+    "span": "1x1"
   }
 ]
