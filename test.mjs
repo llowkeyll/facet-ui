@@ -106,6 +106,14 @@ try {
     assert.equal(await demo.locator('output').innerText(), '5 × £9.86 + 2 × £9.85')
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Motion Curve')
+    const demo = page.locator('.example')
+    await demo.getByLabel('Ease in').press('ArrowRight')
+    assert.equal(await demo.locator('output').innerText(), 'cubic-bezier(0.21, 0, 0.4, 1)')
+    await demo.getByText('Replay ↗').click()
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()

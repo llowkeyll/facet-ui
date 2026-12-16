@@ -1,5 +1,11 @@
 [
   {
+    "name": "Motion Curve",
+    "id": "motion-curve",
+    "cat": "Data display",
+    "path": "./components/data-display/motion-curve.ts"
+  },
+  {
     "name": "Bill Splitter",
     "id": "bill-splitter",
     "cat": "Cards",
