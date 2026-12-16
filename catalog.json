@@ -1256,12 +1256,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Signal Metric",
-    "id": "metric-signal-metric",
-    "cat": "Data display",
-    "path": "./components/data-display/metric-signal-metric.ts"
-  },
-  {
     "name": "Count Metric",
     "id": "metric-count-metric",
     "cat": "Data display",
