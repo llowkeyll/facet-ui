@@ -19,7 +19,7 @@ try {
   await page.goto(server.resolvedUrls.local[0])
   await page.locator('article').first().waitFor()
   for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
-  assert.equal(await page.locator('article').count(), entries.length)
+  assert.equal(await page.locator('#gallery > article').count(), entries.length)
   for (const theme of ['dark', 'light']) {
     if (theme === 'light') await page.locator('#theme').click()
     const problems = await page.locator('.example').evaluateAll(
@@ -382,7 +382,7 @@ try {
   await page.locator('[data-cat="Buttons"]').click()
   await page.getByRole('button', { name: 'Save Shimmer Button', exact: true }).click()
   await page.locator('[data-cat="Saved"]').click()
-  assert.equal(await page.locator('article').count(), 1)
+  assert.equal(await page.locator('#gallery > article').count(), 1)
   await page.locator('button.title').click()
   await page.locator('.cm-content').waitFor()
   const frame = page.frameLocator('iframe')
@@ -414,7 +414,7 @@ try {
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 375)
   await page.locator('#menu').click()
   await page.locator('[data-cat="Footers"]').click()
-  assert.ok((await page.locator('article').count()) >= 10)
+  assert.ok((await page.locator('#gallery > article').count()) >= 10)
   assert.deepEqual(errors, [])
   console.log(
     entries.length +

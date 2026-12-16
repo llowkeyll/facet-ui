@@ -6,6 +6,9 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
   root.innerHTML = /* HTML */ `<style>
       :host {
+        position: relative;
+        z-index: 0;
+        isolation: isolate;
         --ink: #211d30;
         --muted: #605971;
         --paper: #fff;
@@ -137,8 +140,8 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       </main>
     </div>
     <footer>
-      <button class="back" aria-label="Previous">←</button><output></output
-      ><button class="next" aria-label="Next">→</button>
+      <button class="back" aria-label="Previous">â†</button><output></output
+      ><button class="next" aria-label="Next">â†’</button>
     </footer>`
   const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!
   const all = (s: string) => Array.from(root.querySelectorAll<HTMLElement>(s))

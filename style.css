@@ -186,7 +186,8 @@ header {
   background: var(--bg);
   position: sticky;
   top: 0;
-  z-index: 3;
+  z-index: 20;
+  isolation: isolate;
 }
 .crumb {
   color: var(--dim);
@@ -660,3 +661,14 @@ body:has(dialog[open]) {
     display: none;
   }
 }
+
+
+/* Layered select treatment keeps native menu and keyboard behavior while removing default chrome. */
+.controls > label { position: relative; min-width: 178px; border-radius: 12px; box-shadow: 0 8px 24px #0002, inset 0 1px #fff1; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.controls > label:hover { border-color: color-mix(in srgb, var(--accent) 58%, var(--line)); box-shadow: 0 10px 28px #0003, inset 0 1px #fff2; }
+.controls > label:focus-within { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.controls select { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; padding: 0 4px; outline: none; cursor: pointer; font-weight: 620; }
+.controls select option { background: var(--card); color: var(--fg); }
+.controls > label > svg:last-child { color: var(--accent); transition: transform .2s var(--spring); }
+.controls > label:focus-within > svg:last-child { transform: rotate(180deg); }
+.stage, .example { position: relative; z-index: 0; }

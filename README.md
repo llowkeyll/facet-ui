@@ -1,6 +1,6 @@
 # Facet UI
 
-A local playground for 168 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+A local playground for 200 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
 
 ![Facet component gallery](docs/gallery.png)
 
@@ -19,7 +19,7 @@ Open [Facet on localhost](http://127.0.0.1:5180). Vite prints a different port i
 
 ## Explore
 
-- Press **Ctrl K** or **⌘ K** to search. Filter by category, sort by name, or switch to a list.
+- Press **Ctrl K** or **âŒ˜ K** to search. Filter by category, sort by name, or switch to a list.
 - Interact with a component in place. Select the title, background, or code icon to open its editor.
 - Edit TypeScript or choose a color swatch on desktop. The preview updates automatically. Use the sun or moon to preview another theme.
 - Copy the current draft or download a `.ts` file. Reset restores the original. Saved items, recent history, and drafts live in this browser on this origin. The gallery shows the original demos.
