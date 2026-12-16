@@ -1159,5 +1159,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/rubber-edge-control.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Velocity Swipe Trigger",
+    "id": "velocity-swipe-trigger",
+    "cat": "Buttons",
+    "path": "./components/buttons/velocity-swipe-trigger.ts",
+    "span": "1x1"
   }
 ]
