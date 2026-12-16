@@ -68,6 +68,11 @@ try {
                 check(el('output').textContent === 'Export')
                 break
               }
+              case 'liquid-workspace': {
+                el('button').dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight' }))
+                check(el('#t1').ariaSelected === 'true')
+                break
+              }
               // component checks
               default:
                 return false
