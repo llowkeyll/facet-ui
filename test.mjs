@@ -174,6 +174,13 @@ try {
                 check(el('button:last-child').textContent === first)
                 break
               }
+              case 'bento-reorder': {
+                const first = el('button').textContent
+                el('button').click()
+                el('button:last-child').click()
+                check(el('button:last-child').textContent === first)
+                break
+              }
               // component checks
               default:
                 return false

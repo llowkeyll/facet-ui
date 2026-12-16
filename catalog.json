@@ -114,6 +114,12 @@
     "path": "./components/cards/sprint-kanban.ts"
   },
   {
+    "name": "Bento Reorder",
+    "id": "bento-reorder",
+    "cat": "Data display",
+    "path": "./components/data-display/bento-reorder.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
