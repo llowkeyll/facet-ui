@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Sticky Progress Meter",
-    "id": "sticky-progress-meter",
-    "cat": "Data display",
-    "path": "./components/data-display/sticky-progress-meter.ts"
-  },
-  {
     "name": "Spring KPI Counter",
     "id": "spring-kpi-counter",
     "cat": "Data display",
