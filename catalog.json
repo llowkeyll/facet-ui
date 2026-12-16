@@ -1674,12 +1674,6 @@
     "span": 2
   },
   {
-    "name": "Orbit Product Stage",
-    "id": "orbit-product-stage",
-    "cat": "Cards",
-    "path": "./components/cards/orbit-product-stage.ts"
-  },
-  {
     "name": "Scrubbed Hero Stage",
     "id": "scrubbed-hero-stage",
     "cat": "Media",
