@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Spotlight Focus Dialog",
-    "id": "spotlight-focus-dialog",
-    "cat": "Overlays",
-    "path": "./components/overlays/spotlight-focus-dialog.ts"
-  },
-  {
     "name": "Pull-Up Share Sheet",
     "id": "pull-up-share-sheet",
     "cat": "Overlays",
