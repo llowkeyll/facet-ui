@@ -1243,5 +1243,12 @@
     "cat": "Cards",
     "path": "./components/cards/tactile-plan-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Tilt Perspective Card",
+    "id": "tilt-perspective-card",
+    "cat": "Cards",
+    "path": "./components/cards/tilt-perspective-card.ts",
+    "span": "1x1"
   }
 ]
