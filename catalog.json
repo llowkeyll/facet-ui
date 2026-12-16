@@ -1103,5 +1103,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/glide-navigation-action.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Pulse Status Action",
+    "id": "pulse-status-action",
+    "cat": "Buttons",
+    "path": "./components/buttons/pulse-status-action.ts",
+    "span": "1x1"
   }
 ]
