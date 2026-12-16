@@ -95,6 +95,17 @@ try {
     assert.equal(await demo.locator('output').innerText(), '0 · £0')
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Bill Splitter')
+    const demo = page.locator('.example')
+    await demo.getByText('15%').click()
+    assert.equal(await demo.locator('output').innerText(), '£23.00')
+    await demo.getByLabel('People').fill('0')
+    assert.equal(await demo.locator('output').innerText(), '—')
+    await demo.getByLabel('People').fill('7')
+    assert.equal(await demo.locator('output').innerText(), '5 × £9.86 + 2 × £9.85')
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()

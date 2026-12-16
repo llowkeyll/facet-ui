@@ -1,5 +1,11 @@
 [
   {
+    "name": "Bill Splitter",
+    "id": "bill-splitter",
+    "cat": "Cards",
+    "path": "./components/cards/bill-splitter.ts"
+  },
+  {
     "name": "Cinema Seats",
     "id": "cinema-seats",
     "cat": "Inputs",
