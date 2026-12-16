@@ -1593,5 +1593,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/nested-navigation-tree.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Radial Action Navigator",
+    "id": "radial-action-navigator",
+    "cat": "Navigation",
+    "path": "./components/navigation/radial-action-navigator.ts",
+    "span": "1x1"
   }
 ]
