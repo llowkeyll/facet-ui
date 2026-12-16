@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Nested Cascade Menu",
-    "id": "nested-cascade-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/nested-cascade-menu.ts"
-  },
-  {
     "name": "Spotlight Focus Dialog",
     "id": "spotlight-focus-dialog",
     "cat": "Overlays",
