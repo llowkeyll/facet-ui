@@ -1278,5 +1278,12 @@
     "cat": "Cards",
     "path": "./components/cards/focus-spotlight-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Beam Border Panel",
+    "id": "beam-border-panel",
+    "cat": "Cards",
+    "path": "./components/cards/beam-border-panel.ts",
+    "span": "1x1"
   }
 ]
