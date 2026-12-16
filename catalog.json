@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Glide Action",
-    "id": "action-glide-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-glide-action.ts"
-  },
-  {
     "name": "Pulse Action",
     "id": "action-pulse-action",
     "cat": "Buttons",
