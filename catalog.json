@@ -1674,12 +1674,6 @@
     "span": 2
   },
   {
-    "name": "Sticky Story Split",
-    "id": "sticky-story-split",
-    "cat": "Cards",
-    "path": "./components/cards/sticky-story-split.ts"
-  },
-  {
     "name": "Orbit Product Stage",
     "id": "orbit-product-stage",
     "cat": "Cards",
