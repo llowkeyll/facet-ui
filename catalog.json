@@ -1244,12 +1244,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Inline Notice",
-    "id": "toast-inline-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/toast-inline-notice.ts"
-  },
-  {
     "name": "Signal Notice",
     "id": "toast-signal-notice",
     "cat": "Feedback",
