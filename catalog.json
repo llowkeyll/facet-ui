@@ -1544,5 +1544,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/live-region-announcer.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Form Error Summary",
+    "id": "form-error-summary",
+    "cat": "Feedback",
+    "path": "./components/feedback/form-error-summary.ts",
+    "span": "2x1"
   }
 ]
