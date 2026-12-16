@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Split Button",
-    "id": "split-button",
-    "cat": "Buttons",
-    "path": "./components/buttons/split-button.ts"
-  },
-  {
     "name": "Glass Panel",
     "id": "glass-panel",
     "cat": "Cards",
