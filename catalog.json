@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Prism Loader",
-    "id": "loader-prism-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-prism-loader.ts"
-  },
-  {
     "name": "Frame Scrubber",
     "id": "scrub-frame-scrubber",
     "cat": "Media",
