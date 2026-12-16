@@ -1164,12 +1164,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Scroll Spy Rail",
-    "id": "scroll-spy-rail",
-    "cat": "Navigation",
-    "path": "./components/navigation/scroll-spy-rail.ts"
-  },
-  {
     "name": "Spring Tab Indicator",
     "id": "spring-tab-indicator",
     "cat": "Navigation",
