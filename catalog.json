@@ -18,6 +18,12 @@
     "path": "./components/navigation/liquid-workspace.ts"
   },
   {
+    "name": "Prism Inspector",
+    "id": "prism-inspector",
+    "cat": "Overlays",
+    "path": "./components/overlays/prism-inspector.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

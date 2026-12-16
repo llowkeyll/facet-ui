@@ -73,6 +73,12 @@ try {
                 check(el('#t1').ariaSelected === 'true')
                 break
               }
+              case 'prism-inspector': {
+                el('button').click()
+                check(el('dialog').open)
+                el('dialog').close()
+                break
+              }
               // component checks
               default:
                 return false
