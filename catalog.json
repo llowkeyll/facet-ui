@@ -138,6 +138,12 @@
     "path": "./components/media/playback-shuttle.ts"
   },
   {
+    "name": "Type Ramp",
+    "id": "type-ramp",
+    "cat": "Inputs",
+    "path": "./components/inputs/type-ramp.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
