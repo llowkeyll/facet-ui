@@ -1054,5 +1054,12 @@
     "id": "threshold-gauge",
     "cat": "Data display",
     "path": "./components/data-display/threshold-gauge.ts"
+  },
+  {
+    "name": "Magnetic Field Button",
+    "id": "magnetic-field-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/magnetic-field-button.ts",
+    "span": "1x1"
   }
 ]
