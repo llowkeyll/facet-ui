@@ -1075,5 +1075,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/hold-confirmation-gate.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Split Action Menu",
+    "id": "split-action-menu",
+    "cat": "Buttons",
+    "path": "./components/buttons/split-action-menu.ts",
+    "span": "1x1"
   }
 ]
