@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Ripple Action",
-    "id": "action-ripple-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-ripple-action.ts"
-  },
-  {
     "name": "Orbit Action",
     "id": "action-orbit-action",
     "cat": "Buttons",
