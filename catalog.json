@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Swipe Card Stack",
-    "id": "swipe-card-stack",
-    "cat": "Cards",
-    "path": "./components/cards/swipe-card-stack.ts"
-  },
-  {
     "name": "Odometer Ticker",
     "id": "odometer-ticker",
     "cat": "Data display",
