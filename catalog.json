@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Velocity Trigger",
-    "id": "velocity-trigger",
-    "cat": "Buttons",
-    "path": "./components/buttons/velocity-trigger.ts"
-  },
-  {
     "name": "Hold Spring Action",
     "id": "hold-spring-action",
     "cat": "Buttons",
