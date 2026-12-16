@@ -246,6 +246,12 @@
     "path": "./components/headers/sliding-disclosure.ts"
   },
   {
+    "name": "Scroll Spy Reader",
+    "id": "scroll-spy-reader",
+    "cat": "Navigation",
+    "path": "./components/navigation/scroll-spy-reader.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

@@ -297,6 +297,12 @@ try {
                 check(!el('nav').hidden)
                 break
               }
+              case 'scroll-spy-reader': {
+                el('main').scrollTop = 120
+                el('main').dispatchEvent(new Event('scroll'))
+                check(el('button:nth-of-type(2)').ariaCurrent === 'true')
+                break
+              }
               // component checks
               default:
                 return false
