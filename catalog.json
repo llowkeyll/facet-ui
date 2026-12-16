@@ -1453,5 +1453,12 @@
     "cat": "Data display",
     "path": "./components/data-display/live-sparkline-ledger.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Morphing Gauge Display",
+    "id": "morphing-gauge-display",
+    "cat": "Data display",
+    "path": "./components/data-display/morphing-gauge-display.ts",
+    "span": "2x1"
   }
 ]
