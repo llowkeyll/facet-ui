@@ -1530,5 +1530,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/async-upload-status-card.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Action Required Alert",
+    "id": "action-required-alert",
+    "cat": "Feedback",
+    "path": "./components/feedback/action-required-alert.ts",
+    "span": "2x1"
   }
 ]
