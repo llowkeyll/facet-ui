@@ -1264,5 +1264,12 @@
     "cat": "Cards",
     "path": "./components/cards/depth-map-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Parallax Image Card",
+    "id": "parallax-image-card",
+    "cat": "Cards",
+    "path": "./components/cards/parallax-image-card.ts",
+    "span": "1x1"
   }
 ]
