@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Frame Scrubber",
-    "id": "scrub-frame-scrubber",
-    "cat": "Media",
-    "path": "./components/media/scrub-frame-scrubber.ts"
-  },
-  {
     "name": "Wave Scrubber",
     "id": "scrub-wave-scrubber",
     "cat": "Media",
