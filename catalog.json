@@ -192,6 +192,12 @@
     "path": "./components/inputs/band-selector.ts"
   },
   {
+    "name": "Chroma Plane",
+    "id": "chroma-plane",
+    "cat": "Inputs",
+    "path": "./components/inputs/chroma-plane.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

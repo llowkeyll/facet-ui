@@ -247,6 +247,12 @@ try {
                 check(el('input').value === '79')
                 break
               }
+              case 'chroma-plane': {
+                el('input').value = '90'
+                el('section').dispatchEvent(new Event('input'))
+                check(el('output').textContent.includes('90%'))
+                break
+              }
               // component checks
               default:
                 return false
