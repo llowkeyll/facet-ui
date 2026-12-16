@@ -1,0 +1,123 @@
+// Currency Converter · Mount on an empty div, then set data-theme to light or dark.
+// Includes Lucide icons (ISC) · https://lucide.dev/license
+export function mount(host: HTMLElement): void {
+  const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
+  root.innerHTML = /* HTML */ `<style>
+      :host {
+        --paper: #fff;
+        --text: #17171d;
+        --muted: #737382;
+        --line: #dddde6;
+        --soft: #f1f1f6;
+        --accent: #7146e6;
+        color: var(--text);
+        font:
+          500 14px/1.4 'Inter Variable',
+          system-ui,
+          sans-serif;
+      }
+      :host([data-theme='dark']) {
+        --paper: #212127;
+        --text: #fafaff;
+        --muted: #acacb9;
+        --line: #383840;
+        --soft: #303038;
+        --accent: #b29afa;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+        min-width: 0;
+      }
+      button {
+        cursor: pointer;
+        border: 0;
+        background: none;
+        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: 0.22s;
+      }
+      button:hover {
+        filter: brightness(1.12);
+      }
+      button:active {
+        transform: scale(0.94);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.55;
+      }
+      svg {
+        flex-shrink: 0;
+        vertical-align: middle;
+      }
+      small {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @keyframes enter {
+        from {
+          transform: translateY(6px) scale(0.95);
+          opacity: 0;
+        }
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      label {
+        display: grid;
+        gap: 9px;
+        width: 234px;
+      }
+      input,
+      textarea,
+      select {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px;
+        background: var(--paper);
+        outline-color: var(--accent);
+      }
+      input[type='range'] {
+        padding: 0;
+        accent-color: var(--accent);
+      }
+      b {
+        font-size: 24px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    <label
+      >GBP to EUR<input type="number" value="100" min="0" /><b>€118.00</b
+      ><small>Example rate · 1.18</small></label
+    >`
+  const $ = (selector: string) => root.querySelector<HTMLElement>(selector)!
+
+  const input = root.querySelector('input')!
+  input.oninput = () => {
+    $('b').textContent = '€' + (Math.max(0, Number(input.value)) * 1.18).toFixed(2)
+  }
+}

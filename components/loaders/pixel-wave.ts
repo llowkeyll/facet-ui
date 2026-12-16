@@ -1,0 +1,124 @@
+// Pixel Wave · Mount on an empty div, then set data-theme to light or dark.
+// Includes Lucide icons (ISC) · https://lucide.dev/license
+export function mount(host: HTMLElement): void {
+  const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
+  root.innerHTML = /* HTML */ `<style>
+      :host {
+        --paper: #fff;
+        --text: #17171d;
+        --muted: #737382;
+        --line: #dddde6;
+        --soft: #f1f1f6;
+        --accent: #7146e6;
+        color: var(--text);
+        font:
+          500 14px/1.4 'Inter Variable',
+          system-ui,
+          sans-serif;
+      }
+      :host([data-theme='dark']) {
+        --paper: #212127;
+        --text: #fafaff;
+        --muted: #acacb9;
+        --line: #383840;
+        --soft: #303038;
+        --accent: #b29afa;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+        min-width: 0;
+      }
+      button {
+        cursor: pointer;
+        border: 0;
+        background: none;
+        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: 0.22s;
+      }
+      button:hover {
+        filter: brightness(1.12);
+      }
+      button:active {
+        transform: scale(0.94);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.55;
+      }
+      svg {
+        flex-shrink: 0;
+        vertical-align: middle;
+      }
+      small {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @keyframes enter {
+        from {
+          transform: translateY(6px) scale(0.95);
+          opacity: 0;
+        }
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      button {
+        display: grid;
+        grid-template-columns: repeat(4, 16px);
+        gap: 4px;
+      }
+      i {
+        width: 16px;
+        height: 16px;
+        border-radius: 4px;
+        background: #bd8cff;
+        animation: blocks 1s calc(var(--i) * -0.075s) infinite alternate;
+      }
+      @keyframes blocks {
+        to {
+          scale: 0.5;
+          opacity: 0.15;
+        }
+      }
+      button.paused *,
+      button.paused *:before,
+      button.paused *:after {
+        animation-play-state: paused;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    <button aria-label="Pause or resume animation">
+      <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i
+      ><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i
+      ><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i
+      ><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i>
+    </button>`
+  const $ = (selector: string) => root.querySelector<HTMLElement>(selector)!
+
+  const b = $('button')
+  b.onclick = () => b.setAttribute('aria-pressed', String(b.classList.toggle('paused')))
+}

@@ -1,0 +1,111 @@
+import assert from 'node:assert/strict'
+import { chromium } from 'playwright-core'
+import { preview } from 'vite'
+import { readFileSync } from 'node:fs'
+import { transform } from 'sucrase'
+const entries = JSON.parse(readFileSync('catalog.json', 'utf8'))
+assert.ok(entries.length >= 120)
+assert.equal(entries.length, new Set(entries.map((x) => x.id)).size)
+const server = await preview({ preview: { host: '127.0.0.1', port: 0, open: false } })
+const browser = await chromium.launch({ channel: 'chrome' })
+try {
+  const page = await browser.newPage({
+    viewport: { width: 1440, height: 960 },
+    permissions: ['clipboard-read', 'clipboard-write'],
+  })
+  page.setDefaultTimeout(6000)
+  const errors = []
+  page.on('pageerror', (e) => errors.push(e.message))
+  await page.goto(server.resolvedUrls.local[0])
+  await page.locator('article').first().waitFor()
+  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
+  assert.equal(await page.locator('article').count(), entries.length)
+  for (const theme of ['dark', 'light']) {
+    if (theme === 'light') await page.locator('#theme').click()
+    const problems = await page.locator('.example').evaluateAll(
+      (els, t) =>
+        els.flatMap((el) => {
+          const r = el.getBoundingClientRect(),
+            p = el.parentElement.getBoundingClientRect()
+          return el.dataset.theme !== t || !r.height || r.width > p.width || r.height > p.height
+            ? [el.closest('article').innerText]
+            : []
+        }),
+      theme,
+    )
+    assert.deepEqual(problems, [])
+  }
+  const samples = entries.map((e) =>
+    transform(readFileSync(e.path, 'utf8'), { transforms: ['typescript'] }).code.replace(
+      'export function mount',
+      'function mount',
+    ),
+  )
+  // Exercise the exact standalone modules in a fresh isolated document.
+  const demo = await browser.newPage()
+  demo.on('pageerror', (e) => errors.push(e.message))
+  const failures = await demo.evaluate(
+    (sources) =>
+      sources.flatMap((s, i) => {
+        const host = document.createElement('div')
+        document.body.append(host)
+        try {
+          new Function('host', s + ';mount(host)')(host)
+          const button = host.shadowRoot.querySelector('button')
+          if (button && !host.shadowRoot.querySelector('input[type=file]')) button.click()
+          return []
+        } catch (e) {
+          return [[i, String(e)]]
+        } finally {
+          host.remove()
+        }
+      }),
+    samples,
+  )
+  assert.deepEqual(failures, [])
+  await demo.close()
+  await page.locator('[data-cat="Buttons"]').click()
+  await page.locator('.save').first().click()
+  await page.locator('[data-cat="Saved"]').click()
+  assert.equal(await page.locator('article').count(), 1)
+  await page.locator('button.title').click()
+  await page.locator('.cm-content').waitFor()
+  const frame = page.frameLocator('iframe')
+  await page.locator('#palette input').first().fill('#123456')
+  await page.locator('#palette input').first().dispatchEvent('change')
+  await page.getByText('Draft saved locally').waitFor()
+  await page.locator('#reset').click()
+  await page.getByText('Original component').waitFor()
+  await frame.getByText('Generate').click()
+  await frame.getByText('Creating').waitFor()
+  await page.locator('.cm-content').press('Control+a')
+  await page.keyboard.insertText(
+    'export function mount(host: HTMLElement) { host.textContent = "Draft preview" }',
+  )
+  await frame.getByText('Draft preview').waitFor()
+  await page.locator('.primary').click()
+  await page.getByText('Copied to clipboard').waitFor()
+  await page.locator('#close').click()
+  await page.locator('button.title').click()
+  await frame.getByText('Draft preview').waitFor()
+  await page.locator('#reset').click()
+  await frame.getByText('Generate').waitFor()
+  await page.keyboard.press('Escape')
+  await page.locator('[data-cat="All components"]').click()
+  await page.locator('header input').fill('day & night')
+  await page.locator('.example button').click()
+  assert.equal(await page.locator('.example button').getAttribute('aria-pressed'), 'true')
+  await page.setViewportSize({ width: 375, height: 780 })
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 375)
+  await page.locator('#menu').click()
+  await page.locator('[data-cat="Footers"]').click()
+  assert.ok((await page.locator('article').count()) >= 10)
+  assert.deepEqual(errors, [])
+  console.log(
+    entries.length +
+      ' components passed gallery, theme, export, editor, persistence and responsive checks',
+  )
+} finally {
+  await browser.close()
+  server.httpServer.close()
+}

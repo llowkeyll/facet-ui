@@ -1,0 +1,124 @@
+// Bookmark Ribbon · Mount on an empty div, then set data-theme to light or dark.
+// Includes Lucide icons (ISC) · https://lucide.dev/license
+export function mount(host: HTMLElement): void {
+  const root = host.shadowRoot ?? host.attachShadow({ mode: 'open' })
+  root.innerHTML = /* HTML */ `<style>
+      :host {
+        --paper: #fff;
+        --text: #17171d;
+        --muted: #737382;
+        --line: #dddde6;
+        --soft: #f1f1f6;
+        --accent: #7146e6;
+        color: var(--text);
+        font:
+          500 14px/1.4 'Inter Variable',
+          system-ui,
+          sans-serif;
+      }
+      :host([data-theme='dark']) {
+        --paper: #212127;
+        --text: #fafaff;
+        --muted: #acacb9;
+        --line: #383840;
+        --soft: #303038;
+        --accent: #b29afa;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+        min-width: 0;
+      }
+      button {
+        cursor: pointer;
+        border: 0;
+        background: none;
+        padding: 0;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        transition: 0.22s;
+      }
+      button:hover {
+        filter: brightness(1.12);
+      }
+      button:active {
+        transform: scale(0.94);
+      }
+      button:disabled {
+        cursor: default;
+        opacity: 0.55;
+      }
+      svg {
+        flex-shrink: 0;
+        vertical-align: middle;
+      }
+      small {
+        color: var(--muted);
+        font-size: 12px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @keyframes enter {
+        from {
+          transform: translateY(6px) scale(0.95);
+          opacity: 0;
+        }
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      button {
+        width: 76px;
+        height: 76px;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: var(--paper);
+      }
+      .on svg {
+        color: #f8ab24;
+        fill: currentColor;
+        animation: enter 0.35s;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition: none !important;
+        }
+      }
+    </style>
+    <button aria-label="Bookmark Ribbon" aria-pressed="false">
+      <svg
+        aria-hidden="true"
+        width="38"
+        height="38"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+        />
+      </svg>
+    </button>`
+  const $ = (selector: string) => root.querySelector<HTMLElement>(selector)!
+
+  const b = $('button')
+  b.onclick = () => b.setAttribute('aria-pressed', String(b.classList.toggle('on')))
+}

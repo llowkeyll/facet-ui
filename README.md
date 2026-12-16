@@ -1,0 +1,63 @@
+# Facet UI
+
+A local playground for 120 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+
+![Facet component gallery](docs/gallery.png)
+
+## Run locally
+
+Use Node.js 24 and npm.
+
+```sh
+git clone https://github.com/llowkeyll/facet-ui.git
+cd facet-ui
+npm ci
+npm run dev -- --host 127.0.0.1
+```
+
+Open [Facet on localhost](http://127.0.0.1:5180). Vite prints a different port if 5180 is already in use.
+
+## Explore
+
+- Press **Ctrl K** or **⌘ K** to search. Filter by category, sort by name, or switch to a list.
+- Interact with a component in place. Select the title, background, or code icon to open its editor.
+- Edit TypeScript or choose a color swatch on desktop. The preview updates automatically. Use the sun or moon to preview another theme.
+- Copy the current draft or download a `.ts` file. Reset restores the original. Saved items, recent history, and drafts live in this browser on this origin. The gallery shows the original demos.
+
+![Live TypeScript editor and preview](docs/editor.png)
+
+## Use a component
+
+Each [component](components/) exports a `mount` function and contains its own markup, styles, icons, and event handlers. Place a `<div id="example"></div>` in your page and import the downloaded file in a TypeScript project.
+
+```ts
+import { mount } from './shimmer-button'
+
+const host = document.querySelector<HTMLElement>('#example')!
+host.dataset.theme = 'dark'
+mount(host)
+```
+
+Set `host.dataset.theme` to `light` to switch themes. The component uses a shadow root to keep its CSS local. Retain the [Lucide license notices](LUCIDE-LICENSE) when redistributing icons.
+
+The examples use local state and illustrative data. Connect your own services for uploads, subscriptions, billing, persistence, and other backend actions. The mini player synthesizes audio in the browser. Use trusted code in the editor. Its sandbox blocks network requests, but an infinite loop can still stall the tab.
+
+## Library
+
+| Controls | Layout | Display | States |
+| --- | --- | --- | --- |
+| [Buttons](components/buttons) | [Headers](components/headers) | [Cards](components/cards) | [Feedback](components/feedback) |
+| [Inputs](components/inputs) | [Footers](components/footers) | [Media](components/media) | [Overlays](components/overlays) |
+| [Toggles](components/toggles) | [Navigation](components/navigation) | [Data display](components/data-display) | [Loaders](components/loaders) |
+
+## Develop
+
+Add a TypeScript module under `components/<category>/` and register its name, unique ID, category, and path in [catalog.json](catalog.json). The gallery and source viewer both read that file.
+
+```sh
+npm run build
+npm test
+npm run preview
+```
+
+The build checks strict TypeScript and generates a static site in `dist/`. Tests use a local installation of Google Chrome via Playwright Core and start a temporary preview server. They check the gallery in both themes, exported modules, editing, copying, draft persistence, and mobile navigation.
