@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Magnetic Button",
-    "id": "magnetic-button",
-    "cat": "Buttons",
-    "path": "./components/buttons/magnetic-button.ts"
-  },
-  {
     "name": "Spring Button",
     "id": "spring-button",
     "cat": "Buttons",
