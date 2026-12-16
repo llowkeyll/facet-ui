@@ -1271,5 +1271,12 @@
     "cat": "Cards",
     "path": "./components/cards/parallax-image-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Focus Spotlight Card",
+    "id": "focus-spotlight-card",
+    "cat": "Cards",
+    "path": "./components/cards/focus-spotlight-card.ts",
+    "span": "1x1"
   }
 ]
