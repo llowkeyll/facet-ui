@@ -1178,13 +1178,6 @@
     "span": 4
   },
   {
-    "name": "Scroll Turning Showcase",
-    "id": "scroll-turning-showcase",
-    "cat": "Cards",
-    "path": "./components/compositions/scroll-turning-showcase.ts",
-    "span": 4
-  },
-  {
     "name": "Detent Field",
     "id": "field-detent-field",
     "cat": "Inputs",
