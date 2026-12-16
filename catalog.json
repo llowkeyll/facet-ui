@@ -90,6 +90,12 @@
     "path": "./components/inputs/paste-code.ts"
   },
   {
+    "name": "Vault Keypad",
+    "id": "vault-keypad",
+    "cat": "Inputs",
+    "path": "./components/inputs/vault-keypad.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

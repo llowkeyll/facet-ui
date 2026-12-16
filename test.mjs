@@ -152,6 +152,11 @@ try {
                 check(el('input').ariaInvalid === 'false')
                 break
               }
+              case 'vault-keypad': {
+                el('button').click()
+                check(el('output').textContent === '●○○○')
+                break
+              }
               // component checks
               default:
                 return false
