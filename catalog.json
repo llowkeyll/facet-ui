@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Vector Loader",
-    "id": "loader-vector-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-vector-loader.ts"
-  },
-  {
     "name": "Prism Loader",
     "id": "loader-prism-loader",
     "cat": "Loaders",
