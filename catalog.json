@@ -1092,12 +1092,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Dial Field",
-    "id": "field-dial-field",
-    "cat": "Inputs",
-    "path": "./components/inputs/field-dial-field.ts"
-  },
-  {
     "name": "Span Field",
     "id": "field-span-field",
     "cat": "Inputs",
