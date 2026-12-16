@@ -1208,5 +1208,12 @@
     "cat": "Cards",
     "path": "./components/cards/swipeable-story-deck.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Atlas Hero Composition",
+    "id": "atlas-hero-composition",
+    "cat": "Cards",
+    "path": "./components/cards/atlas-hero-composition.ts",
+    "span": "4x2"
   }
 ]
