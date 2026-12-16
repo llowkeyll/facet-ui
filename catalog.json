@@ -1,5 +1,11 @@
 [
   {
+    "name": "Focus Timer",
+    "id": "focus-timer",
+    "cat": "Cards",
+    "path": "./components/cards/focus-timer.ts"
+  },
+  {
     "name": "Shimmer Button",
     "id": "shimmer-button",
     "cat": "Buttons",

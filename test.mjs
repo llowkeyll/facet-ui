@@ -18,7 +18,8 @@ try {
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto(server.resolvedUrls.local[0])
   await page.locator('article').first().waitFor()
-  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
+  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++)
+    await page.locator('#more').click()
   assert.equal(await page.locator('article').count(), entries.length)
   for (const theme of ['dark', 'light']) {
     if (theme === 'light') await page.locator('#theme').click()
@@ -27,7 +28,10 @@ try {
         els.flatMap((el) => {
           const r = el.getBoundingClientRect(),
             p = el.parentElement.getBoundingClientRect()
-          return el.dataset.theme !== t || !r.height || r.width > p.width || r.height > p.height
+          return el.dataset.theme !== t ||
+            !r.height ||
+            r.width > p.width ||
+            r.height > p.height
             ? [el.closest('article').innerText]
             : []
         }),
@@ -64,6 +68,16 @@ try {
   )
   assert.deepEqual(failures, [])
   await demo.close()
+  {
+    await page.locator('main>header input').fill('Focus Timer')
+    const demo = page.locator('.example')
+    await demo.getByText('Start').click()
+    await demo.getByText('24:59').waitFor()
+    await demo.getByText('Pause').click()
+    await demo.getByText('Reset').click()
+    await demo.getByText('25:00').waitFor()
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()
@@ -92,7 +106,7 @@ try {
   await frame.getByText('Generate').waitFor()
   await page.keyboard.press('Escape')
   await page.locator('[data-cat="All components"]').click()
-  await page.locator('header input').fill('day & night')
+  await page.locator('main>header input').fill('day & night')
   await page.locator('.example button').click()
   assert.equal(await page.locator('.example button').getAttribute('aria-pressed'), 'true')
   await page.setViewportSize({ width: 375, height: 780 })
@@ -109,3 +123,4 @@ try {
   await browser.close()
   server.httpServer.close()
 }
+
