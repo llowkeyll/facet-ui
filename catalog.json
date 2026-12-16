@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Latch Action",
-    "id": "action-latch-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-latch-action.ts"
-  },
-  {
     "name": "Detent Field",
     "id": "field-detent-field",
     "cat": "Inputs",
