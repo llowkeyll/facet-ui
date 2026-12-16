@@ -1166,5 +1166,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/velocity-swipe-trigger.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Hold Spring Release",
+    "id": "hold-spring-release",
+    "cat": "Buttons",
+    "path": "./components/buttons/hold-spring-release.ts",
+    "span": "1x1"
   }
 ]
