@@ -1117,5 +1117,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/tension-release-control.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Halo Focus Button",
+    "id": "halo-focus-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/halo-focus-button.ts",
+    "span": "1x1"
   }
 ]
