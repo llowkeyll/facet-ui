@@ -1725,13 +1725,6 @@
     "span": 2
   },
   {
-    "name": "Pinned Story Footer",
-    "id": "pinned-story-footer",
-    "cat": "Footers",
-    "path": "./components/footers/pinned-story-footer.ts",
-    "span": 2
-  },
-  {
     "name": "Newsletter Grid Footer",
     "id": "newsletter-grid-footer",
     "cat": "Footers",
