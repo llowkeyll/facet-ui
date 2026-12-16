@@ -1418,5 +1418,12 @@
     "cat": "Data display",
     "path": "./components/data-display/gauge-arc-metric.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Large Odometer Display",
+    "id": "large-odometer-display",
+    "cat": "Data display",
+    "path": "./components/data-display/large-odometer-display.ts",
+    "span": "1x1"
   }
 ]
