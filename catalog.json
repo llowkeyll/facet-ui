@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Radial Menu",
-    "id": "menu-radial-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/menu-radial-menu.ts"
-  },
-  {
     "name": "Context Menu",
     "id": "menu-context-menu",
     "cat": "Overlays",
