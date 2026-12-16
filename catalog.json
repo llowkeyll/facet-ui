@@ -1145,5 +1145,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/kinetic-compression-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Magnetic Trajectory Trigger",
+    "id": "magnetic-trajectory-trigger",
+    "cat": "Buttons",
+    "path": "./components/buttons/magnetic-trajectory-trigger.ts",
+    "span": "1x1"
   }
 ]
