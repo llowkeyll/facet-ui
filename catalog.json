@@ -1256,12 +1256,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Delta Metric",
-    "id": "metric-delta-metric",
-    "cat": "Data display",
-    "path": "./components/data-display/metric-delta-metric.ts"
-  },
-  {
     "name": "Signal Metric",
     "id": "metric-signal-metric",
     "cat": "Data display",
