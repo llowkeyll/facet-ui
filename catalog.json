@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Floating Label Stack",
-    "id": "floating-label-stack",
-    "cat": "Inputs",
-    "path": "./components/inputs/floating-label-stack.ts"
-  },
-  {
     "name": "OTP Focus Grid",
     "id": "otp-focus-grid",
     "cat": "Inputs",
