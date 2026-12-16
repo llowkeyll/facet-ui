@@ -1061,5 +1061,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/magnetic-field-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Spring Loaded CTA",
+    "id": "spring-loaded-cta",
+    "cat": "Buttons",
+    "path": "./components/buttons/spring-loaded-cta.ts",
+    "span": "1x1"
   }
 ]
