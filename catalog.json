@@ -1622,13 +1622,6 @@
     "path": "./components/loaders/phase-matrix-loader.ts"
   },
   {
-    "name": "Sticky Progress Masthead",
-    "id": "sticky-progress-masthead",
-    "cat": "Headers",
-    "path": "./components/headers/sticky-progress-masthead.ts",
-    "span": 2
-  },
-  {
     "name": "Command Index Header",
     "id": "command-index-header",
     "cat": "Headers",
