@@ -1446,5 +1446,12 @@
     "cat": "Data display",
     "path": "./components/data-display/spring-kpi-counter.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Live Sparkline Ledger",
+    "id": "live-sparkline-ledger",
+    "cat": "Data display",
+    "path": "./components/data-display/live-sparkline-ledger.ts",
+    "span": "2x1"
   }
 ]
