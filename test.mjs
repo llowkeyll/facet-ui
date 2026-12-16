@@ -114,6 +114,16 @@ try {
     await demo.getByText('Replay ↗').click()
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Study Deck')
+    const demo = page.locator('.example')
+    await demo.locator('.deck').click()
+    assert.equal(await demo.locator('.deck').getAttribute('aria-pressed'), 'true')
+    await demo.getByLabel('Previous card').click()
+    await demo.getByText('Typography · 3 / 3').waitFor()
+    assert.equal(await demo.locator('.deck').getAttribute('aria-pressed'), 'false')
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()

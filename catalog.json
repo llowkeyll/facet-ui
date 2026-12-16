@@ -1,5 +1,11 @@
 [
   {
+    "name": "Study Deck",
+    "id": "study-deck",
+    "cat": "Cards",
+    "path": "./components/cards/study-deck.ts"
+  },
+  {
     "name": "Motion Curve",
     "id": "motion-curve",
     "cat": "Data display",
