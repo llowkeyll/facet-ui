@@ -85,6 +85,16 @@ try {
     assert.match(await demo.locator('output').innerText(), /121deg/)
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Cinema Seats')
+    const demo = page.locator('.example')
+    await demo.getByLabel('Seat A1').click()
+    await demo.getByLabel('Seat B1').click()
+    assert.equal(await demo.locator('output').innerText(), '2 · £24')
+    await demo.getByText('Clear').click()
+    assert.equal(await demo.locator('output').innerText(), '0 · £0')
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.locator('.save').first().click()
   await page.locator('[data-cat="Saved"]').click()
