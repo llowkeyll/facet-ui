@@ -1537,5 +1537,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/action-required-alert.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Live Region Announcer",
+    "id": "live-region-announcer",
+    "cat": "Feedback",
+    "path": "./components/feedback/live-region-announcer.ts",
+    "span": "2x1"
   }
 ]
