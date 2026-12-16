@@ -1390,5 +1390,12 @@
     "cat": "Data display",
     "path": "./components/data-display/count-up-metric.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Velocity Score Display",
+    "id": "velocity-score-display",
+    "cat": "Data display",
+    "path": "./components/data-display/velocity-score-display.ts",
+    "span": "1x1"
   }
 ]
