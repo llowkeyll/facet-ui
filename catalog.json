@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Detent Dial Input",
-    "id": "detent-dial-input",
-    "cat": "Inputs",
-    "path": "./components/inputs/detent-dial-input.ts"
-  },
-  {
     "name": "Token Color Tuner",
     "id": "token-color-tuner",
     "cat": "Inputs",
