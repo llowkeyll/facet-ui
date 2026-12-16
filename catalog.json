@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Pulse Action",
-    "id": "action-pulse-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-pulse-action.ts"
-  },
-  {
     "name": "Tension Action",
     "id": "action-tension-action",
     "cat": "Buttons",
