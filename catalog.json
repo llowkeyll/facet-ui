@@ -1723,12 +1723,5 @@
     "cat": "Headers",
     "path": "./components/headers/command-index-header.ts",
     "span": 2
-  },
-  {
-    "name": "Newsletter Grid Footer",
-    "id": "newsletter-grid-footer",
-    "cat": "Footers",
-    "path": "./components/footers/newsletter-grid-footer.ts",
-    "span": 3
   }
 ]
