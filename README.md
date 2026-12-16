@@ -17,6 +17,10 @@ npm run dev -- --host 127.0.0.1
 
 Open [Facet on localhost](http://127.0.0.1:5180). Vite prints a different port if 5180 is already in use.
 
+## Deploy to GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds and deploys the site whenever changes are pushed to `main`, or when started manually from the Actions tab. In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The project site is published at `https://llowkeyll.github.io/facet-ui/`.
+
 ## Explore
 
 - Press **Ctrl K** or **⌘ K** to search. Filter by category, sort by name, or switch to a list.
