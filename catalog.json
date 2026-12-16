@@ -1579,5 +1579,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/pinnable-inspector.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Expandable FAQ Row",
+    "id": "expandable-faq-row",
+    "cat": "Overlays",
+    "path": "./components/overlays/expandable-faq-row.ts",
+    "span": "1x1"
   }
 ]
