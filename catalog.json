@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Morphing Gauge Arc",
-    "id": "morphing-gauge-arc",
-    "cat": "Data display",
-    "path": "./components/data-display/morphing-gauge-arc.ts"
-  },
-  {
     "name": "Velocity Toast Stack",
     "id": "velocity-toast-stack",
     "cat": "Feedback",
