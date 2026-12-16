@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Tension Action",
-    "id": "action-tension-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-tension-action.ts"
-  },
-  {
     "name": "Halo Action",
     "id": "action-halo-action",
     "cat": "Buttons",
