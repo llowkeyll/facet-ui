@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Orbit Toggle",
-    "id": "toggle-orbit-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/toggle-orbit-toggle.ts"
-  },
-  {
     "name": "Latch Toggle",
     "id": "toggle-latch-toggle",
     "cat": "Toggles",
