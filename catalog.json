@@ -1474,5 +1474,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/swipe-dismiss-toast.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Layered Toast Stack",
+    "id": "layered-toast-stack",
+    "cat": "Feedback",
+    "path": "./components/feedback/layered-toast-stack.ts",
+    "span": "1x1"
   }
 ]
