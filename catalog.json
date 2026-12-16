@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Utility Footer",
-    "id": "utility-footer",
-    "cat": "Footers",
-    "path": "./components/footers/utility-footer.ts"
-  },
-  {
     "name": "Mega Footer",
     "id": "mega-footer",
     "cat": "Footers",
