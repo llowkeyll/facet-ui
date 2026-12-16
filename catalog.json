@@ -1558,5 +1558,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/copy-confirmation-toast.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Focus Coachmark",
+    "id": "focus-coachmark",
+    "cat": "Overlays",
+    "path": "./components/overlays/focus-coachmark.ts",
+    "span": "1x1"
   }
 ]
