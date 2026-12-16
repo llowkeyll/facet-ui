@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Drift Loader",
-    "id": "loader-drift-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-drift-loader.ts"
-  },
-  {
     "name": "Phase Loader",
     "id": "loader-phase-loader",
     "cat": "Loaders",
