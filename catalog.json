@@ -1369,5 +1369,12 @@
     "cat": "Data display",
     "path": "./components/data-display/pulse-activity-statistic.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Delta KPI Indicator",
+    "id": "delta-kpi-indicator",
+    "cat": "Data display",
+    "path": "./components/data-display/delta-kpi-indicator.ts",
+    "span": "1x1"
   }
 ]
