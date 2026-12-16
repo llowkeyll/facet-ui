@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Film Scrubber",
-    "id": "scrub-film-scrubber",
-    "cat": "Media",
-    "path": "./components/media/scrub-film-scrubber.ts"
-  },
-  {
     "name": "Range Player",
     "id": "scrub-range-player",
     "cat": "Media",
