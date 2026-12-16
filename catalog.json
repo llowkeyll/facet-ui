@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Dual Range Timeline",
-    "id": "dual-range-timeline",
-    "cat": "Inputs",
-    "path": "./components/inputs/dual-range-timeline.ts"
-  },
-  {
     "name": "Intrinsic Detail Field",
     "id": "intrinsic-detail-field",
     "cat": "Inputs",
