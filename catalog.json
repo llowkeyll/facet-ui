@@ -1663,5 +1663,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/animated-tree-navigator.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Velocity Spring Rail",
+    "id": "velocity-spring-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/velocity-spring-rail.ts",
+    "span": "1x1"
   }
 ]
