@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Focus Menu",
-    "id": "menu-focus-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/menu-focus-menu.ts"
-  },
-  {
     "name": "Spring Toggle",
     "id": "toggle-spring-toggle",
     "cat": "Toggles",
