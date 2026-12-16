@@ -24,6 +24,12 @@
     "path": "./components/overlays/prism-inspector.ts"
   },
   {
+    "name": "Kinetic Panorama",
+    "id": "kinetic-panorama",
+    "cat": "Media",
+    "path": "./components/media/kinetic-panorama.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
