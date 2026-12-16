@@ -1600,5 +1600,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/radial-action-navigator.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Scroll Spy Section Rail",
+    "id": "scroll-spy-section-rail",
+    "cat": "Navigation",
+    "path": "./components/navigation/scroll-spy-section-rail.ts",
+    "span": "1x1"
   }
 ]
