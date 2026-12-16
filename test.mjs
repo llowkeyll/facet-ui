@@ -162,6 +162,11 @@ try {
                 check(el('button').ariaPressed === 'true')
                 break
               }
+              case 'theme-capsule': {
+                el('button').click()
+                check(el('section').dataset.mode === 'light')
+                break
+              }
               // component checks
               default:
                 return false

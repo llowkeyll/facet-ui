@@ -102,6 +102,12 @@
     "path": "./components/overlays/hint-cluster.ts"
   },
   {
+    "name": "Theme Capsule",
+    "id": "theme-capsule",
+    "cat": "Toggles",
+    "path": "./components/toggles/theme-capsule.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
