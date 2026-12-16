@@ -1473,13 +1473,6 @@
     "span": 2
   },
   {
-    "name": "Utility Footer XL2",
-    "id": "layout-utility-footer-xl2",
-    "cat": "Footers",
-    "path": "./components/footers/layout-utility-footer-xl2.ts",
-    "span": 3
-  },
-  {
     "name": "Editorial Footer XL",
     "id": "layout-editorial-footer-xl",
     "cat": "Footers",
