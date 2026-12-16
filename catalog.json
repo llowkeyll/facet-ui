@@ -1565,5 +1565,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/focus-coachmark.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Activity Feed Notice",
+    "id": "activity-feed-notice",
+    "cat": "Feedback",
+    "path": "./components/feedback/activity-feed-notice.ts",
+    "span": "1x1"
   }
 ]
