@@ -1257,5 +1257,12 @@
     "cat": "Cards",
     "path": "./components/cards/stacked-layer-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Depth Map Card",
+    "id": "depth-map-card",
+    "cat": "Cards",
+    "path": "./components/cards/depth-map-card.ts",
+    "span": "1x1"
   }
 ]
