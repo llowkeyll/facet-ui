@@ -167,6 +167,13 @@ try {
                 check(el('section').dataset.mode === 'light')
                 break
               }
+              case 'sprint-kanban': {
+                const first = el('button').textContent
+                el('button').click()
+                el('button:last-child').click()
+                check(el('button:last-child').textContent === first)
+                break
+              }
               // component checks
               default:
                 return false

@@ -108,6 +108,12 @@
     "path": "./components/toggles/theme-capsule.ts"
   },
   {
+    "name": "Sprint Kanban",
+    "id": "sprint-kanban",
+    "cat": "Cards",
+    "path": "./components/cards/sprint-kanban.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
