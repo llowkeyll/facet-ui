@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Glass Panel",
-    "id": "glass-panel",
-    "cat": "Cards",
-    "path": "./components/cards/glass-panel.ts"
-  },
-  {
     "name": "Swipe Card Stack",
     "id": "swipe-card-stack",
     "cat": "Cards",
