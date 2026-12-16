@@ -1110,13 +1110,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Command Header XL",
-    "id": "command-header-xl",
-    "cat": "Headers",
-    "path": "./components/compositions/command-header-xl.ts",
-    "span": 4
-  },
-  {
     "name": "Detent Field",
     "id": "field-detent-field",
     "cat": "Inputs",
