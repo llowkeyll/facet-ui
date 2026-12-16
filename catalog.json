@@ -1614,5 +1614,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/spring-tab-indicator.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Directional Mega Menu",
+    "id": "directional-mega-menu",
+    "cat": "Navigation",
+    "path": "./components/navigation/directional-mega-menu.ts",
+    "span": "1x1"
   }
 ]
