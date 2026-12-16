@@ -1712,12 +1712,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Shake Validation Notice",
-    "id": "shake-validation-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/shake-validation-notice.ts"
-  },
-  {
     "name": "Connection Beacon",
     "id": "connection-beacon",
     "cat": "Feedback",
