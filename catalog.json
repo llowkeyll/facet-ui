@@ -1418,12 +1418,6 @@
     "path": "./components/navigation/spring-tab-indicator.ts"
   },
   {
-    "name": "Token Color Tuner",
-    "id": "token-color-tuner",
-    "cat": "Inputs",
-    "path": "./components/inputs/token-color-tuner.ts"
-  },
-  {
     "name": "Glitch-Free Theme Switch",
     "id": "glitch-free-theme-switch",
     "cat": "Toggles",
