@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Ring Loader",
-    "id": "loader-ring-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-ring-loader.ts"
-  },
-  {
     "name": "Drift Loader",
     "id": "loader-drift-loader",
     "cat": "Loaders",
