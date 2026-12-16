@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Kinetic Press",
-    "id": "kinetic-press",
-    "cat": "Buttons",
-    "path": "./components/buttons/kinetic-press.ts"
-  },
-  {
     "name": "Magnetic Trajectory",
     "id": "magnetic-trajectory",
     "cat": "Buttons",
