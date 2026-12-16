@@ -1473,13 +1473,6 @@
     "span": 2
   },
   {
-    "name": "Frame Footer XL",
-    "id": "layout-frame-footer-xl",
-    "cat": "Footers",
-    "path": "./components/footers/layout-frame-footer-xl.ts",
-    "span": 2
-  },
-  {
     "name": "Scrubbed Hero Stage",
     "id": "scrubbed-hero-stage",
     "cat": "Media",
