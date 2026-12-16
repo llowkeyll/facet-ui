@@ -1404,5 +1404,12 @@
     "cat": "Data display",
     "path": "./components/data-display/stacked-metric-tiles.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Trendline Metric",
+    "id": "trendline-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/trendline-metric.ts",
+    "span": "1x1"
   }
 ]
