@@ -1068,12 +1068,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Index Rail",
-    "id": "tabs-index-rail",
-    "cat": "Navigation",
-    "path": "./components/navigation/tabs-index-rail.ts"
-  },
-  {
     "name": "Orbit Menu",
     "id": "menu-orbit-menu",
     "cat": "Overlays",
