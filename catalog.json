@@ -1236,5 +1236,12 @@
     "cat": "Cards",
     "path": "./components/cards/orbit-product-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Tactile Plan Card",
+    "id": "tactile-plan-card",
+    "cat": "Cards",
+    "path": "./components/cards/tactile-plan-card.ts",
+    "span": "1x1"
   }
 ]
