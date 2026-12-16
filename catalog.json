@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Live Sparkline Ledger",
-    "id": "live-sparkline-ledger",
-    "cat": "Data display",
-    "path": "./components/data-display/live-sparkline-ledger.ts"
-  },
-  {
     "name": "Morphing Gauge Arc",
     "id": "morphing-gauge-arc",
     "cat": "Data display",
