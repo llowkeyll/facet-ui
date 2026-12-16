@@ -1516,5 +1516,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/connection-status-beacon.ts",
     "span": "1x1"
+  },
+  {
+    "name": "First Open Tooltip Group",
+    "id": "first-open-tooltip-group",
+    "cat": "Overlays",
+    "path": "./components/overlays/first-open-tooltip-group.ts",
+    "span": "1x1"
   }
 ]
