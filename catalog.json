@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Signal Loader",
-    "id": "loader-signal-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-signal-loader.ts"
-  },
-  {
     "name": "Pulse Loader",
     "id": "loader-pulse-loader",
     "cat": "Loaders",
