@@ -1473,13 +1473,6 @@
     "span": 2
   },
   {
-    "name": "Signal Footer XL",
-    "id": "layout-signal-footer-xl",
-    "cat": "Footers",
-    "path": "./components/footers/layout-signal-footer-xl.ts",
-    "span": 3
-  },
-  {
     "name": "Utility Footer XL2",
     "id": "layout-utility-footer-xl2",
     "cat": "Footers",
