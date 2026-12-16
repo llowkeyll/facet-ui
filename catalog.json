@@ -1164,13 +1164,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Atlas Landing",
-    "id": "atlas-landing",
-    "cat": "Cards",
-    "path": "./components/compositions/atlas-landing.ts",
-    "span": 4
-  },
-  {
     "name": "Command Header XL",
     "id": "command-header-xl",
     "cat": "Headers",
