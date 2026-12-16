@@ -1586,5 +1586,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/expandable-faq-row.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Nested Navigation Tree",
+    "id": "nested-navigation-tree",
+    "cat": "Navigation",
+    "path": "./components/navigation/nested-navigation-tree.ts",
+    "span": "2x1"
   }
 ]
