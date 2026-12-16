@@ -240,6 +240,12 @@
     "path": "./components/navigation/stack-router.ts"
   },
   {
+    "name": "Sliding Disclosure",
+    "id": "sliding-disclosure",
+    "cat": "Headers",
+    "path": "./components/headers/sliding-disclosure.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

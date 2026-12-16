@@ -292,6 +292,11 @@ try {
                 check(el('b').textContent === 'Home')
                 break
               }
+              case 'sliding-disclosure': {
+                el('button').click()
+                check(!el('nav').hidden)
+                break
+              }
               // component checks
               default:
                 return false
