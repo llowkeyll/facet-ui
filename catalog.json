@@ -1226,12 +1226,6 @@
     "path": "./components/inputs/field-tempo-field.ts"
   },
   {
-    "name": "Tactile Card",
-    "id": "card-tactile-card",
-    "cat": "Cards",
-    "path": "./components/cards/card-tactile-card.ts"
-  },
-  {
     "name": "Tilt Card",
     "id": "card-tilt-card",
     "cat": "Cards",
