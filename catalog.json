@@ -1398,13 +1398,6 @@
     "path": "./components/media/scrub-range-player.ts"
   },
   {
-    "name": "Studio Header XL",
-    "id": "layout-studio-header-xl",
-    "cat": "Headers",
-    "path": "./components/headers/layout-studio-header-xl.ts",
-    "span": 2
-  },
-  {
     "name": "Focus Header XL",
     "id": "layout-focus-header-xl",
     "cat": "Headers",
