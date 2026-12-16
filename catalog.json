@@ -1473,13 +1473,6 @@
     "span": 2
   },
   {
-    "name": "North Footer XL",
-    "id": "layout-north-footer-xl",
-    "cat": "Footers",
-    "path": "./components/footers/layout-north-footer-xl.ts",
-    "span": 3
-  },
-  {
     "name": "Frame Footer XL",
     "id": "layout-frame-footer-xl",
     "cat": "Footers",
