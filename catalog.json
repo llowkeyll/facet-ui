@@ -1092,12 +1092,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Detent Field",
-    "id": "field-detent-field",
-    "cat": "Inputs",
-    "path": "./components/inputs/field-detent-field.ts"
-  },
-  {
     "name": "Velocity Field",
     "id": "field-velocity-field",
     "cat": "Inputs",
