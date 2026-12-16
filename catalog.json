@@ -1138,5 +1138,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/latch-toggle-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Kinetic Compression Button",
+    "id": "kinetic-compression-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/kinetic-compression-button.ts",
+    "span": "1x1"
   }
 ]
