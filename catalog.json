@@ -1355,5 +1355,12 @@
     "cat": "Data display",
     "path": "./components/data-display/rolling-number-ticker.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Detent Range Meter",
+    "id": "detent-range-meter",
+    "cat": "Data display",
+    "path": "./components/data-display/detent-range-meter.ts",
+    "span": "1x1"
   }
 ]
