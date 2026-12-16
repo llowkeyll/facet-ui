@@ -1187,5 +1187,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/spotlight-search-trigger.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Split Command Control",
+    "id": "split-command-control",
+    "cat": "Buttons",
+    "path": "./components/buttons/split-command-control.ts",
+    "span": "1x1"
   }
 ]
