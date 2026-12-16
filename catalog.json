@@ -1398,13 +1398,6 @@
     "path": "./components/media/scrub-range-player.ts"
   },
   {
-    "name": "Editorial Header XL",
-    "id": "layout-editorial-header-xl",
-    "cat": "Headers",
-    "path": "./components/headers/layout-editorial-header-xl.ts",
-    "span": 3
-  },
-  {
     "name": "Orbit Header XL",
     "id": "layout-orbit-header-xl",
     "cat": "Headers",
