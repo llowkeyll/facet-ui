@@ -1725,13 +1725,6 @@
     "span": 2
   },
   {
-    "name": "Horizon Sitemap Footer",
-    "id": "horizon-sitemap-footer",
-    "cat": "Footers",
-    "path": "./components/footers/horizon-sitemap-footer.ts",
-    "span": 3
-  },
-  {
     "name": "Pinned Story Footer",
     "id": "pinned-story-footer",
     "cat": "Footers",
