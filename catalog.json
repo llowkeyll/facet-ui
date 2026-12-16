@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Range Scrubber",
-    "id": "range-scrubber",
-    "cat": "Inputs",
-    "path": "./components/inputs/range-scrubber.ts"
-  },
-  {
     "name": "Spring Loader",
     "id": "spring-loader",
     "cat": "Loaders",
