@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Directional Context Popup",
-    "id": "directional-context-popup",
-    "cat": "Overlays",
-    "path": "./components/overlays/directional-context-popup.ts"
-  },
-  {
     "name": "Nested Cascade Menu",
     "id": "nested-cascade-menu",
     "cat": "Overlays",
