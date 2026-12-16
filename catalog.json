@@ -1712,12 +1712,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Undo Snapshot Notice",
-    "id": "undo-snapshot-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/undo-snapshot-notice.ts"
-  },
-  {
     "name": "Coachmark Tooltip",
     "id": "coachmark-tooltip",
     "cat": "Feedback",
