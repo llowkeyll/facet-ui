@@ -157,6 +157,11 @@ try {
                 check(el('output').textContent === '●○○○')
                 break
               }
+              case 'hint-cluster': {
+                el('button').click()
+                check(el('button').ariaPressed === 'true')
+                break
+              }
               // component checks
               default:
                 return false

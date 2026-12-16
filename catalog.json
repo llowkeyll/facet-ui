@@ -96,6 +96,12 @@
     "path": "./components/inputs/vault-keypad.ts"
   },
   {
+    "name": "Hint Cluster",
+    "id": "hint-cluster",
+    "cat": "Overlays",
+    "path": "./components/overlays/hint-cluster.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
