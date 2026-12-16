@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Shimmer Orbit",
-    "id": "shimmer-orbit",
-    "cat": "Loaders",
-    "path": "./components/loaders/shimmer-orbit.ts"
-  },
-  {
     "name": "Velocity Carousel",
     "id": "velocity-carousel",
     "cat": "Media",
