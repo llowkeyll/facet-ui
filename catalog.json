@@ -1256,12 +1256,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Trend Metric",
-    "id": "metric-trend-metric",
-    "cat": "Data display",
-    "path": "./components/data-display/metric-trend-metric.ts"
-  },
-  {
     "name": "Gauge Metric",
     "id": "metric-gauge-metric",
     "cat": "Data display",
