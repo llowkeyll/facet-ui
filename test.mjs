@@ -264,6 +264,11 @@ try {
                 check(el('output').textContent !== t)
                 break
               }
+              case 'time-reels': {
+                el('button').click()
+                check(el('output').textContent === '08:30')
+                break
+              }
               // component checks
               default:
                 return false

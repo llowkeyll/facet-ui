@@ -210,6 +210,12 @@
     "path": "./components/navigation/week-navigator.ts"
   },
   {
+    "name": "Time Reels",
+    "id": "time-reels",
+    "cat": "Inputs",
+    "path": "./components/inputs/time-reels.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
