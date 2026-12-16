@@ -1635,5 +1635,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/roving-command-list.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Tooltip Delay Group",
+    "id": "tooltip-delay-group",
+    "cat": "Overlays",
+    "path": "./components/overlays/tooltip-delay-group.ts",
+    "span": "1x1"
   }
 ]
