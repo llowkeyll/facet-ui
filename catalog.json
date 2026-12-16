@@ -1674,12 +1674,6 @@
     "span": 2
   },
   {
-    "name": "Spotlight Surface Card",
-    "id": "spotlight-surface-card",
-    "cat": "Cards",
-    "path": "./components/cards/spotlight-surface-card.ts"
-  },
-  {
     "name": "Parallax Depth Stack",
     "id": "parallax-depth-stack",
     "cat": "Cards",
