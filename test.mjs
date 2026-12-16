@@ -123,6 +123,11 @@ try {
                 check(el('button').ariaExpanded === 'false')
                 break
               }
+              case 'project-tree': {
+                el('[role=treeitem]').click()
+                check(el('[role=group]').inert)
+                break
+              }
               // component checks
               default:
                 return false
