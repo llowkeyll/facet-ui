@@ -132,6 +132,12 @@
     "path": "./components/inputs/exposure-stops.ts"
   },
   {
+    "name": "Playback Shuttle",
+    "id": "playback-shuttle",
+    "cat": "Media",
+    "path": "./components/media/playback-shuttle.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

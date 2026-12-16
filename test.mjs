@@ -192,6 +192,12 @@ try {
                 check(el('output').textContent === '−2 EV')
                 break
               }
+              case 'playback-shuttle': {
+                el('input').value = '1'
+                el('input').dispatchEvent(new Event('input'))
+                check(el('output').textContent === '0.5×')
+                break
+              }
               // component checks
               default:
                 return false
