@@ -1226,12 +1226,6 @@
     "path": "./components/inputs/field-tempo-field.ts"
   },
   {
-    "name": "Tilt Card",
-    "id": "card-tilt-card",
-    "cat": "Cards",
-    "path": "./components/cards/card-tilt-card.ts"
-  },
-  {
     "name": "Stack Card",
     "id": "card-stack-card",
     "cat": "Cards",
