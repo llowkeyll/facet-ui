@@ -1068,5 +1068,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/spring-loaded-cta.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Hold Confirmation Gate",
+    "id": "hold-confirmation-gate",
+    "cat": "Buttons",
+    "path": "./components/buttons/hold-confirmation-gate.ts",
+    "span": "1x1"
   }
 ]
