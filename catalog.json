@@ -1712,12 +1712,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Coachmark Tooltip",
-    "id": "coachmark-tooltip",
-    "cat": "Feedback",
-    "path": "./components/feedback/coachmark-tooltip.ts"
-  },
-  {
     "name": "Shake Validation Notice",
     "id": "shake-validation-notice",
     "cat": "Feedback",
