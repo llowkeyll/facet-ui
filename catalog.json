@@ -1068,12 +1068,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Focus Rail",
-    "id": "tabs-focus-rail",
-    "cat": "Navigation",
-    "path": "./components/navigation/tabs-focus-rail.ts"
-  },
-  {
     "name": "Switch Rail",
     "id": "tabs-switch-rail",
     "cat": "Navigation",
