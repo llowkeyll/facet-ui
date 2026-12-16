@@ -1218,13 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Scrubbed Hero Stage",
-    "id": "scrubbed-hero-stage",
-    "cat": "Media",
-    "path": "./components/media/scrubbed-hero-stage.ts",
-    "span": 4
-  },
-  {
     "name": "Sticky Reading Progress",
     "id": "sticky-reading-progress",
     "cat": "Media",
