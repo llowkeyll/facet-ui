@@ -1124,5 +1124,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/halo-focus-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Vector Path Button",
+    "id": "vector-path-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/vector-path-button.ts",
+    "span": "1x1"
   }
 ]
