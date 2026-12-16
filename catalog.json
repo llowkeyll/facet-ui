@@ -1725,13 +1725,6 @@
     "span": 2
   },
   {
-    "name": "Marquee Footer Rail",
-    "id": "marquee-footer-rail",
-    "cat": "Footers",
-    "path": "./components/footers/marquee-footer-rail.ts",
-    "span": 2
-  },
-  {
     "name": "Horizon Sitemap Footer",
     "id": "horizon-sitemap-footer",
     "cat": "Footers",
