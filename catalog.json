@@ -1204,12 +1204,6 @@
     "span": 4
   },
   {
-    "name": "Vector Action",
-    "id": "action-vector-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/action-vector-action.ts"
-  },
-  {
     "name": "Latch Action",
     "id": "action-latch-action",
     "cat": "Buttons",
