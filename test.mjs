@@ -128,6 +128,14 @@ try {
                 check(el('[role=group]').inert)
                 break
               }
+              case 'slug-check': {
+                el('button').click()
+                check(el('input').ariaInvalid === 'true')
+                el('input').value = 'demo-name'
+                el('button').click()
+                check(el('input').ariaInvalid === 'false')
+                break
+              }
               // component checks
               default:
                 return false
