@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Glitch-Free Theme Switch",
-    "id": "glitch-free-theme-switch",
-    "cat": "Toggles",
-    "path": "./components/toggles/glitch-free-theme-switch.ts"
-  },
-  {
     "name": "Spring Segment Toggle",
     "id": "spring-segment-toggle",
     "cat": "Toggles",
