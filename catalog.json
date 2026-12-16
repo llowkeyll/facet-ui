@@ -1256,12 +1256,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Gauge Metric",
-    "id": "metric-gauge-metric",
-    "cat": "Data display",
-    "path": "./components/data-display/metric-gauge-metric.ts"
-  },
-  {
     "name": "Swipe Notice",
     "id": "toast-swipe-notice",
     "cat": "Feedback",
