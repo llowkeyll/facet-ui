@@ -1082,5 +1082,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/split-action-menu.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Ripple Feedback Button",
+    "id": "ripple-feedback-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/ripple-feedback-button.ts",
+    "span": "1x1"
   }
 ]
