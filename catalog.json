@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Velocity Film Scrubber",
-    "id": "velocity-film-scrubber",
-    "cat": "Media",
-    "path": "./components/media/velocity-film-scrubber.ts"
-  },
-  {
     "name": "Compare Reveal Slider",
     "id": "compare-reveal-slider",
     "cat": "Media",
