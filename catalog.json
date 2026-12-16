@@ -1334,5 +1334,12 @@
     "cat": "Cards",
     "path": "./components/cards/scroll-reveal-story-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Sticky Story Layout",
+    "id": "sticky-story-layout",
+    "cat": "Cards",
+    "path": "./components/cards/sticky-story-layout.ts",
+    "span": "2x2"
   }
 ]
