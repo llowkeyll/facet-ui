@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Shortcut Command Button",
-    "id": "shortcut-command-button",
-    "cat": "Buttons",
-    "path": "./components/buttons/shortcut-command-button.ts"
-  },
-  {
     "name": "Spotlight Trigger",
     "id": "spotlight-trigger",
     "cat": "Buttons",
