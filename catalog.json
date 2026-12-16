@@ -1607,5 +1607,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/scroll-spy-section-rail.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Spring Tab Indicator",
+    "id": "spring-tab-indicator",
+    "cat": "Navigation",
+    "path": "./components/navigation/spring-tab-indicator.ts",
+    "span": "1x1"
   }
 ]
