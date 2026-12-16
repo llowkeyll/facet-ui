@@ -1068,12 +1068,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Rail Tabs",
-    "id": "tabs-rail-tabs",
-    "cat": "Navigation",
-    "path": "./components/navigation/tabs-rail-tabs.ts"
-  },
-  {
     "name": "Signal Tabs",
     "id": "tabs-signal-tabs",
     "cat": "Navigation",
