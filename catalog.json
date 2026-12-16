@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Command Header",
-    "id": "command-header",
-    "cat": "Headers",
-    "path": "./components/headers/command-header.ts"
-  },
-  {
     "name": "Mega Header",
     "id": "mega-header",
     "cat": "Headers",
