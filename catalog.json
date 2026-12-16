@@ -1180,5 +1180,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/shortcut-command-trigger.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Spotlight Search Trigger",
+    "id": "spotlight-search-trigger",
+    "cat": "Buttons",
+    "path": "./components/buttons/spotlight-search-trigger.ts",
+    "span": "1x1"
   }
 ]
