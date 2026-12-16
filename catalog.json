@@ -1313,5 +1313,12 @@
     "cat": "Cards",
     "path": "./components/cards/superellipse-geometry-panel.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Intrinsic Feature Tile",
+    "id": "intrinsic-feature-tile",
+    "cat": "Cards",
+    "path": "./components/cards/intrinsic-feature-tile.ts",
+    "span": "2x1"
   }
 ]
