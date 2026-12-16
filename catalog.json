@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Detent Slider",
-    "id": "detent-slider",
-    "cat": "Inputs",
-    "path": "./components/inputs/detent-slider.ts"
-  },
-  {
     "name": "OTP Pad",
     "id": "otp-pad",
     "cat": "Inputs",
