@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Orbit Menu",
-    "id": "menu-orbit-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/menu-orbit-menu.ts"
-  },
-  {
     "name": "Radial Menu",
     "id": "menu-radial-menu",
     "cat": "Overlays",
