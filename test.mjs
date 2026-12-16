@@ -106,6 +106,13 @@ try {
                 check(el('div').hidden)
                 break
               }
+              case 'canvas-context-menu': {
+                el('#trigger').click()
+                check(!el('div').hidden)
+                el('div button').click()
+                check(el('div').hidden)
+                break
+              }
               // component checks
               default:
                 return false

@@ -48,6 +48,12 @@
     "path": "./components/overlays/orbit-actions.ts"
   },
   {
+    "name": "Canvas Context Menu",
+    "id": "canvas-context-menu",
+    "cat": "Overlays",
+    "path": "./components/overlays/canvas-context-menu.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",
