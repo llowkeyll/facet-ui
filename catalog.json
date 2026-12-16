@@ -1436,12 +1436,6 @@
     "path": "./components/overlays/delayed-help-tooltip.ts"
   },
   {
-    "name": "Scroll Orbit Loader",
-    "id": "scroll-orbit-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/scroll-orbit-loader.ts"
-  },
-  {
     "name": "Phase Matrix Loader",
     "id": "phase-matrix-loader",
     "cat": "Loaders",
