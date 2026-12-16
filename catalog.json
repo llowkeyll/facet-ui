@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Quiet Toggle",
-    "id": "toggle-quiet-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/toggle-quiet-toggle.ts"
-  },
-  {
     "name": "Dual Toggle",
     "id": "toggle-dual-toggle",
     "cat": "Toggles",
