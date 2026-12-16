@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Beacon Toggle",
-    "id": "toggle-beacon-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/toggle-beacon-toggle.ts"
-  },
-  {
     "name": "Glitch-Free Theme Switch",
     "id": "glitch-free-theme-switch",
     "cat": "Toggles",
