@@ -1432,5 +1432,12 @@
     "cat": "Data display",
     "path": "./components/data-display/sibling-metric-matrix.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Sticky Reading Progress",
+    "id": "sticky-reading-progress",
+    "cat": "Data display",
+    "path": "./components/data-display/sticky-reading-progress.ts",
+    "span": "1x1"
   }
 ]
