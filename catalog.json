@@ -1398,13 +1398,6 @@
     "path": "./components/media/scrub-range-player.ts"
   },
   {
-    "name": "Index Header XL",
-    "id": "layout-index-header-xl",
-    "cat": "Headers",
-    "path": "./components/headers/layout-index-header-xl.ts",
-    "span": 2
-  },
-  {
     "name": "North Header XL",
     "id": "layout-north-header-xl",
     "cat": "Headers",
