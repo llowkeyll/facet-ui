@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Reduced Motion Switch",
-    "id": "reduced-motion-switch",
-    "cat": "Toggles",
-    "path": "./components/toggles/reduced-motion-switch.ts"
-  },
-  {
     "name": "Three-State Toggle",
     "id": "three-state-toggle",
     "cat": "Toggles",
