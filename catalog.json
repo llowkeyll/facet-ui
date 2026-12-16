@@ -1226,12 +1226,6 @@
     "path": "./components/inputs/field-tempo-field.ts"
   },
   {
-    "name": "Stack Card",
-    "id": "card-stack-card",
-    "cat": "Cards",
-    "path": "./components/cards/card-stack-card.ts"
-  },
-  {
     "name": "Depth Card",
     "id": "card-depth-card",
     "cat": "Cards",
