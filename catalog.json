@@ -1285,5 +1285,12 @@
     "cat": "Cards",
     "path": "./components/cards/beam-border-panel.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Spotlight Material Surface",
+    "id": "spotlight-material-surface",
+    "cat": "Cards",
+    "path": "./components/cards/spotlight-material-surface.ts",
+    "span": "1x1"
   }
 ]
