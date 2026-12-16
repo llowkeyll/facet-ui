@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Focus Scrubber",
-    "id": "scrub-focus-scrubber",
-    "cat": "Media",
-    "path": "./components/media/scrub-focus-scrubber.ts"
-  },
-  {
     "name": "Film Scrubber",
     "id": "scrub-film-scrubber",
     "cat": "Media",
