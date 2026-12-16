@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Orbit Loader XL",
-    "id": "loader-orbit-loader-xl",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-orbit-loader-xl.ts"
-  },
-  {
     "name": "Signal Loader",
     "id": "loader-signal-loader",
     "cat": "Loaders",
