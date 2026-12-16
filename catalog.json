@@ -1656,5 +1656,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/segmented-workspace-tabs.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Animated Tree Navigator",
+    "id": "animated-tree-navigator",
+    "cat": "Navigation",
+    "path": "./components/navigation/animated-tree-navigator.ts",
+    "span": "2x1"
   }
 ]
