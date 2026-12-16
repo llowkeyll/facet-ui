@@ -181,6 +181,11 @@ try {
                 check(el('button:last-child').textContent === first)
                 break
               }
+              case 'momentum-toasts': {
+                el('header button').click()
+                check(root.querySelectorAll('article').length === 3)
+                break
+              }
               // component checks
               default:
                 return false
