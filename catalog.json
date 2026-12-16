@@ -144,6 +144,12 @@
     "path": "./components/inputs/type-ramp.ts"
   },
   {
+    "name": "Rolling Counter",
+    "id": "rolling-counter",
+    "cat": "Data display",
+    "path": "./components/data-display/rolling-counter.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

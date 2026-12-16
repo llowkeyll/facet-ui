@@ -204,6 +204,11 @@ try {
                 check(el('output').textContent === '14')
                 break
               }
+              case 'rolling-counter': {
+                el('button:last-child').click()
+                check(el('output').textContent === '1000')
+                break
+              }
               // component checks
               default:
                 return false
