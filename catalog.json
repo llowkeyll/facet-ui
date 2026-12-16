@@ -1292,5 +1292,12 @@
     "cat": "Cards",
     "path": "./components/cards/spotlight-material-surface.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Layered Parallax Stage",
+    "id": "layered-parallax-stage",
+    "cat": "Cards",
+    "path": "./components/cards/layered-parallax-stage.ts",
+    "span": "2x2"
   }
 ]
