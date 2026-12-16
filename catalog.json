@@ -186,6 +186,12 @@
     "path": "./components/cards/presence-fan.ts"
   },
   {
+    "name": "Band Selector",
+    "id": "band-selector",
+    "cat": "Inputs",
+    "path": "./components/inputs/band-selector.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

@@ -241,6 +241,12 @@ try {
                 check(el('output').textContent.includes('Mo'))
                 break
               }
+              case 'band-selector': {
+                el('input').value = '95'
+                el('input').dispatchEvent(new Event('input'))
+                check(el('input').value === '79')
+                break
+              }
               // component checks
               default:
                 return false
