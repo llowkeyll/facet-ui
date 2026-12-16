@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Context Menu",
-    "id": "menu-context-menu",
-    "cat": "Overlays",
-    "path": "./components/overlays/menu-context-menu.ts"
-  },
-  {
     "name": "Quick Menu",
     "id": "menu-quick-menu",
     "cat": "Overlays",
