@@ -1218,12 +1218,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Scroll Chapter Rail",
-    "id": "scroll-chapter-rail",
-    "cat": "Media",
-    "path": "./components/media/scroll-chapter-rail.ts"
-  },
-  {
     "name": "Velocity Film Scrubber",
     "id": "velocity-film-scrubber",
     "cat": "Media",
