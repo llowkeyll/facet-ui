@@ -1320,5 +1320,12 @@
     "cat": "Cards",
     "path": "./components/cards/intrinsic-feature-tile.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Staggered Signal Matrix",
+    "id": "staggered-signal-matrix",
+    "cat": "Cards",
+    "path": "./components/cards/staggered-signal-matrix.ts",
+    "span": "1x1"
   }
 ]
