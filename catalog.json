@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Morph Drawer Panel",
-    "id": "morph-drawer-panel",
-    "cat": "Overlays",
-    "path": "./components/overlays/morph-drawer-panel.ts"
-  },
-  {
     "name": "Radial Shortcut Menu",
     "id": "radial-shortcut-menu",
     "cat": "Overlays",
