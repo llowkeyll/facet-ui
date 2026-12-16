@@ -1129,13 +1129,6 @@
     "span": 4
   },
   {
-    "name": "Utility Footer XL",
-    "id": "utility-footer-xl",
-    "cat": "Footers",
-    "path": "./components/compositions/utility-footer-xl.ts",
-    "span": 4
-  },
-  {
     "name": "Detent Field",
     "id": "field-detent-field",
     "cat": "Inputs",
