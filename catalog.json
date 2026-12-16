@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Hold Spring Action",
-    "id": "hold-spring-action",
-    "cat": "Buttons",
-    "path": "./components/buttons/hold-spring-action.ts"
-  },
-  {
     "name": "Shortcut Command Button",
     "id": "shortcut-command-button",
     "cat": "Buttons",
