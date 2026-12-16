@@ -1131,5 +1131,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/vector-path-button.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Latch Toggle Button",
+    "id": "latch-toggle-button",
+    "cat": "Buttons",
+    "path": "./components/buttons/latch-toggle-button.ts",
+    "span": "1x1"
   }
 ]
