@@ -1250,5 +1250,12 @@
     "cat": "Cards",
     "path": "./components/cards/tilt-perspective-card.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Stacked Layer Card",
+    "id": "stacked-layer-card",
+    "cat": "Cards",
+    "path": "./components/cards/stacked-layer-card.ts",
+    "span": "1x1"
   }
 ]
