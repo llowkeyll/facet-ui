@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Command Palette Overlay",
-    "id": "command-palette-overlay",
-    "cat": "Overlays",
-    "path": "./components/overlays/command-palette-overlay.ts"
-  },
-  {
     "name": "Directional Context Popup",
     "id": "directional-context-popup",
     "cat": "Overlays",
