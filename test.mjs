@@ -209,6 +209,11 @@ try {
                 check(el('output').textContent === '1000')
                 break
               }
+              case 'split-flap-clock': {
+                el('button:last-child').click()
+                check(el('output').textContent === '10:00')
+                break
+              }
               // component checks
               default:
                 return false
