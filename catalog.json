@@ -156,6 +156,12 @@
     "path": "./components/data-display/split-flap-clock.ts"
   },
   {
+    "name": "Spotlight Blueprint",
+    "id": "spotlight-blueprint",
+    "cat": "Cards",
+    "path": "./components/cards/spotlight-blueprint.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

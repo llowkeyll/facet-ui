@@ -214,6 +214,11 @@ try {
                 check(el('output').textContent === '10:00')
                 break
               }
+              case 'spotlight-blueprint': {
+                el('button').click()
+                check(el('span').textContent === 'Light pinned')
+                break
+              }
               // component checks
               default:
                 return false
