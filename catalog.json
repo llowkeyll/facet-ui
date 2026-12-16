@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Spring KPI Counter",
-    "id": "spring-kpi-counter",
-    "cat": "Data display",
-    "path": "./components/data-display/spring-kpi-counter.ts"
-  },
-  {
     "name": "Live Sparkline Ledger",
     "id": "live-sparkline-ledger",
     "cat": "Data display",
