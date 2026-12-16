@@ -1244,12 +1244,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Action Notice",
-    "id": "toast-action-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/toast-action-notice.ts"
-  },
-  {
     "name": "Orbit Menu",
     "id": "menu-orbit-menu",
     "cat": "Overlays",
