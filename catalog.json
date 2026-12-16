@@ -1222,5 +1222,12 @@
     "cat": "Cards",
     "path": "./components/cards/scroll-turn-narrative.ts",
     "span": "4x2"
+  },
+  {
+    "name": "Drift Surface Card",
+    "id": "drift-surface-card",
+    "cat": "Cards",
+    "path": "./components/cards/drift-surface-card.ts",
+    "span": "1x1"
   }
 ]
