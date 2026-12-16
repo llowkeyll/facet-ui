@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Spring Toggle",
-    "id": "toggle-spring-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/toggle-spring-toggle.ts"
-  },
-  {
     "name": "Orbit Toggle",
     "id": "toggle-orbit-toggle",
     "cat": "Toggles",
