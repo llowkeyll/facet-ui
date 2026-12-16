@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Mega Header",
-    "id": "mega-header",
-    "cat": "Headers",
-    "path": "./components/headers/mega-header.ts"
-  },
-  {
     "name": "Detent Slider",
     "id": "detent-slider",
     "cat": "Inputs",
