@@ -1642,5 +1642,12 @@
     "cat": "Overlays",
     "path": "./components/overlays/tooltip-delay-group.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Nested Context Tree",
+    "id": "nested-context-tree",
+    "cat": "Overlays",
+    "path": "./components/overlays/nested-context-tree.ts",
+    "span": "2x1"
   }
 ]
