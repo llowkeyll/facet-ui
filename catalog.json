@@ -1411,5 +1411,12 @@
     "cat": "Data display",
     "path": "./components/data-display/trendline-metric.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Gauge Arc Metric",
+    "id": "gauge-arc-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/gauge-arc-metric.ts",
+    "span": "1x1"
   }
 ]
