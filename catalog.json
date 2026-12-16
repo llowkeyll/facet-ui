@@ -1134,12 +1134,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Pull-Up Share Sheet",
-    "id": "pull-up-share-sheet",
-    "cat": "Overlays",
-    "path": "./components/overlays/pull-up-share-sheet.ts"
-  },
-  {
     "name": "Morph Drawer Panel",
     "id": "morph-drawer-panel",
     "cat": "Overlays",
