@@ -1224,12 +1224,6 @@
     "path": "./components/toggles/toggle-beacon-toggle.ts"
   },
   {
-    "name": "Phase Loader",
-    "id": "loader-phase-loader",
-    "cat": "Loaders",
-    "path": "./components/loaders/loader-phase-loader.ts"
-  },
-  {
     "name": "Vector Loader",
     "id": "loader-vector-loader",
     "cat": "Loaders",
