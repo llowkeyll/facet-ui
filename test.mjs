@@ -230,6 +230,12 @@ try {
                 check(el('output').textContent === '20 px')
                 break
               }
+              case 'album-drawer': {
+                el('.open').click()
+                el('.track').click()
+                check(el('#songs').hidden)
+                break
+              }
               // component checks
               default:
                 return false
