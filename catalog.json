@@ -1362,5 +1362,12 @@
     "cat": "Data display",
     "path": "./components/data-display/detent-range-meter.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Pulse Activity Statistic",
+    "id": "pulse-activity-statistic",
+    "cat": "Data display",
+    "path": "./components/data-display/pulse-activity-statistic.ts",
+    "span": "1x1"
   }
 ]
