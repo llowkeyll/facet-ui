@@ -1712,12 +1712,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Connection Beacon",
-    "id": "connection-beacon",
-    "cat": "Feedback",
-    "path": "./components/feedback/connection-beacon.ts"
-  },
-  {
     "name": "Command Palette Overlay",
     "id": "command-palette-overlay",
     "cat": "Overlays",
