@@ -1397,5 +1397,12 @@
     "cat": "Data display",
     "path": "./components/data-display/velocity-score-display.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Stacked Metric Tiles",
+    "id": "stacked-metric-tiles",
+    "cat": "Data display",
+    "path": "./components/data-display/stacked-metric-tiles.ts",
+    "span": "1x1"
   }
 ]
