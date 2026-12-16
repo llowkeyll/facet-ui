@@ -1226,12 +1226,6 @@
     "path": "./components/inputs/field-tempo-field.ts"
   },
   {
-    "name": "Focus Card",
-    "id": "card-focus-card",
-    "cat": "Cards",
-    "path": "./components/cards/card-focus-card.ts"
-  },
-  {
     "name": "Rail Tabs",
     "id": "tabs-rail-tabs",
     "cat": "Navigation",
