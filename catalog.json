@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Context Radial",
-    "id": "context-radial",
-    "cat": "Overlays",
-    "path": "./components/overlays/context-radial.ts"
-  },
-  {
     "name": "Shared Drawer",
     "id": "shared-drawer",
     "cat": "Overlays",
