@@ -1621,5 +1621,12 @@
     "cat": "Navigation",
     "path": "./components/navigation/directional-mega-menu.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Breadcrumb Morph Trail",
+    "id": "breadcrumb-morph-trail",
+    "cat": "Navigation",
+    "path": "./components/navigation/breadcrumb-morph-trail.ts",
+    "span": "1x1"
   }
 ]
