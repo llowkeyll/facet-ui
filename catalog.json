@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Hold To Confirm",
-    "id": "hold-to-confirm",
-    "cat": "Buttons",
-    "path": "./components/buttons/hold-to-confirm.ts"
-  },
-  {
     "name": "Split Button",
     "id": "split-button",
     "cat": "Buttons",
