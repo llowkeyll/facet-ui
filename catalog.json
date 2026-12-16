@@ -1244,12 +1244,6 @@
     "path": "./components/navigation/tabs-index-rail.ts"
   },
   {
-    "name": "Queue Notice",
-    "id": "toast-queue-notice",
-    "cat": "Feedback",
-    "path": "./components/feedback/toast-queue-notice.ts"
-  },
-  {
     "name": "Status Notice",
     "id": "toast-status-notice",
     "cat": "Feedback",
