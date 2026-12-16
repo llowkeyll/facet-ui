@@ -1622,13 +1622,6 @@
     "path": "./components/loaders/phase-matrix-loader.ts"
   },
   {
-    "name": "Responsive Mega Header",
-    "id": "responsive-mega-header",
-    "cat": "Headers",
-    "path": "./components/headers/responsive-mega-header.ts",
-    "span": 2
-  },
-  {
     "name": "Sticky Progress Masthead",
     "id": "sticky-progress-masthead",
     "cat": "Headers",
