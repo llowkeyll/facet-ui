@@ -162,6 +162,12 @@
     "path": "./components/cards/spotlight-blueprint.ts"
   },
   {
+    "name": "Relay Beam",
+    "id": "relay-beam",
+    "cat": "Cards",
+    "path": "./components/cards/relay-beam.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

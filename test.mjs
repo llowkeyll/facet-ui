@@ -219,6 +219,11 @@ try {
                 check(el('span').textContent === 'Light pinned')
                 break
               }
+              case 'relay-beam': {
+                el('button').click()
+                check(el('div').classList.contains('off'))
+                break
+              }
               // component checks
               default:
                 return false
