@@ -1772,12 +1772,6 @@
     "path": "./components/toggles/hold-gesture-switch.ts"
   },
   {
-    "name": "Sibling Metric Row",
-    "id": "sibling-metric-row",
-    "cat": "Data display",
-    "path": "./components/data-display/sibling-metric-row.ts"
-  },
-  {
     "name": "Sticky Progress Meter",
     "id": "sticky-progress-meter",
     "cat": "Data display",
