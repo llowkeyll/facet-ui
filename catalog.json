@@ -1201,5 +1201,12 @@
     "cat": "Cards",
     "path": "./components/cards/glassmorphism-inspector.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Swipeable Story Deck",
+    "id": "swipeable-story-deck",
+    "cat": "Cards",
+    "path": "./components/cards/swipeable-story-deck.ts",
+    "span": "2x1"
   }
 ]
