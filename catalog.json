@@ -1509,5 +1509,12 @@
     "cat": "Feedback",
     "path": "./components/feedback/queue-notification-stack.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Connection Status Beacon",
+    "id": "connection-status-beacon",
+    "cat": "Feedback",
+    "path": "./components/feedback/connection-status-beacon.ts",
+    "span": "1x1"
   }
 ]
