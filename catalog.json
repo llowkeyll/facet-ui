@@ -1748,12 +1748,6 @@
     "span": 2
   },
   {
-    "name": "Split Command Button",
-    "id": "split-command-button",
-    "cat": "Buttons",
-    "path": "./components/buttons/split-command-button.ts"
-  },
-  {
     "name": "Beam Focus Card",
     "id": "beam-focus-card",
     "cat": "Cards",
