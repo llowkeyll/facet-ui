@@ -1460,5 +1460,12 @@
     "cat": "Data display",
     "path": "./components/data-display/morphing-gauge-display.ts",
     "span": "2x1"
+  },
+  {
+    "name": "Shake Validation Field",
+    "id": "shake-validation-field",
+    "cat": "Feedback",
+    "path": "./components/feedback/shake-validation-field.ts",
+    "span": "1x1"
   }
 ]
