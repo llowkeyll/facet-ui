@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Spring Segment Toggle",
-    "id": "spring-segment-toggle",
-    "cat": "Toggles",
-    "path": "./components/toggles/spring-segment-toggle.ts"
-  },
-  {
     "name": "Reduced Motion Switch",
     "id": "reduced-motion-switch",
     "cat": "Toggles",
