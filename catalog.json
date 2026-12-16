@@ -1327,5 +1327,12 @@
     "cat": "Cards",
     "path": "./components/cards/staggered-signal-matrix.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Scroll Reveal Story Card",
+    "id": "scroll-reveal-story-card",
+    "cat": "Cards",
+    "path": "./components/cards/scroll-reveal-story-card.ts",
+    "span": "1x1"
   }
 ]
