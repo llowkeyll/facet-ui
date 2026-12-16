@@ -1092,12 +1092,6 @@
     "path": "./components/overlays/shared-drawer.ts"
   },
   {
-    "name": "Signal Field",
-    "id": "field-signal-field",
-    "cat": "Inputs",
-    "path": "./components/inputs/field-signal-field.ts"
-  },
-  {
     "name": "Notch Field",
     "id": "field-notch-field",
     "cat": "Inputs",
