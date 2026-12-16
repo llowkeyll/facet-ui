@@ -1383,5 +1383,12 @@
     "cat": "Data display",
     "path": "./components/data-display/signal-strength-metric.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Count Up Metric",
+    "id": "count-up-metric",
+    "cat": "Data display",
+    "path": "./components/data-display/count-up-metric.ts",
+    "span": "1x1"
   }
 ]
