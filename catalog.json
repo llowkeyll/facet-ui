@@ -1152,5 +1152,12 @@
     "cat": "Buttons",
     "path": "./components/buttons/magnetic-trajectory-trigger.ts",
     "span": "1x1"
+  },
+  {
+    "name": "Rubber Edge Control",
+    "id": "rubber-edge-control",
+    "cat": "Buttons",
+    "path": "./components/buttons/rubber-edge-control.ts",
+    "span": "1x1"
   }
 ]
