@@ -1056,12 +1056,6 @@
     "path": "./components/data-display/threshold-gauge.ts"
   },
   {
-    "name": "Spring Button",
-    "id": "spring-button",
-    "cat": "Buttons",
-    "path": "./components/buttons/spring-button.ts"
-  },
-  {
     "name": "Hold To Confirm",
     "id": "hold-to-confirm",
     "cat": "Buttons",
