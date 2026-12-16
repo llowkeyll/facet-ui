@@ -84,6 +84,12 @@
     "path": "./components/inputs/secure-phrase.ts"
   },
   {
+    "name": "Paste Code",
+    "id": "paste-code",
+    "cat": "Inputs",
+    "path": "./components/inputs/paste-code.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

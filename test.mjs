@@ -144,6 +144,14 @@ try {
                 check(el('input').ariaInvalid === 'false')
                 break
               }
+              case 'paste-code': {
+                el('button').click()
+                check(el('input').ariaInvalid === 'true')
+                el('input').value = '123456'
+                el('button').click()
+                check(el('input').ariaInvalid === 'false')
+                break
+              }
               // component checks
               default:
                 return false
