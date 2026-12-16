@@ -1,5 +1,11 @@
 [
   {
+    "name": "Flux Launch",
+    "id": "flux-launch",
+    "cat": "Buttons",
+    "path": "./components/buttons/flux-launch.ts"
+  },
+  {
     "name": "Study Deck",
     "id": "study-deck",
     "cat": "Cards",

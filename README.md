@@ -1,6 +1,6 @@
 # Facet UI
 
-A local playground for 126 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+A local playground for 127 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
 
 ![Facet component gallery](docs/gallery.png)
 
@@ -49,6 +49,8 @@ The examples use local state and illustrative data. Connect your own services fo
 | [Buttons](components/buttons) | [Headers](components/headers) | [Cards](components/cards) | [Feedback](components/feedback) |
 | [Inputs](components/inputs) | [Footers](components/footers) | [Media](components/media) | [Overlays](components/overlays) |
 | [Toggles](components/toggles) | [Navigation](components/navigation) | [Data display](components/data-display) | [Loaders](components/loaders) |
+
+New modules starting with Flux Launch accept optional typed props, including an `onChange` callback. Inspect the exported `Props` interface in each file for its event type.
 
 ## Develop
 

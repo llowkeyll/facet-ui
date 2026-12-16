@@ -18,8 +18,7 @@ try {
   page.on('pageerror', (e) => errors.push(e.message))
   await page.goto(server.resolvedUrls.local[0])
   await page.locator('article').first().waitFor()
-  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++)
-    await page.locator('#more').click()
+  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
   assert.equal(await page.locator('article').count(), entries.length)
   for (const theme of ['dark', 'light']) {
     if (theme === 'light') await page.locator('#theme').click()
@@ -28,10 +27,7 @@ try {
         els.flatMap((el) => {
           const r = el.getBoundingClientRect(),
             p = el.parentElement.getBoundingClientRect()
-          return el.dataset.theme !== t ||
-            !r.height ||
-            r.width > p.width ||
-            r.height > p.height
+          return el.dataset.theme !== t || !r.height || r.width > p.width || r.height > p.height
             ? [el.closest('article').innerText]
             : []
         }),
@@ -49,12 +45,31 @@ try {
   const demo = await browser.newPage()
   demo.on('pageerror', (e) => errors.push(e.message))
   const failures = await demo.evaluate(
-    (sources) =>
+    ({ sources, ids }) =>
       sources.flatMap((s, i) => {
         const host = document.createElement('div')
         document.body.append(host)
         try {
           new Function('host', s + ';mount(host)')(host)
+          const root = host.shadowRoot
+          const el = (s) => root.querySelector(s)
+          const check = (v) => {
+            if (!v) throw Error('Unexpected interaction state')
+          }
+          function exercise(id) {
+            switch (id) {
+              case 'flux-launch': {
+                el('button').click()
+                check(el('button').ariaPressed === 'true')
+                break
+              }
+              // component checks
+              default:
+                return false
+            }
+            return true
+          }
+          if (exercise(ids[i])) return []
           const button = host.shadowRoot.querySelector('button')
           if (button && !host.shadowRoot.querySelector('input[type=file]')) button.click()
           return []
@@ -64,7 +79,7 @@ try {
           host.remove()
         }
       }),
-    samples,
+    { sources: samples, ids: entries.map((e) => e.id) },
   )
   assert.deepEqual(failures, [])
   await demo.close()
@@ -125,7 +140,7 @@ try {
     await page.locator('main>header input').clear()
   }
   await page.locator('[data-cat="Buttons"]').click()
-  await page.locator('.save').first().click()
+  await page.getByRole('button', { name: 'Save Shimmer Button', exact: true }).click()
   await page.locator('[data-cat="Saved"]').click()
   assert.equal(await page.locator('article').count(), 1)
   await page.locator('button.title').click()
