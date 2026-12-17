@@ -25,7 +25,6 @@ ${tool('Sun', 'Switch theme', 'theme')}<a href="${repo}" target="_blank" aria-la
 <div class="controls"><label>${icon('ArrowDownUp', 15)}<select aria-label="Sort"><option>Featured</option><option>Name A–Z</option><option>Name Z–A</option></select>${icon('ChevronDown', 15)}</label><div class="switch">${tool('LayoutGrid', 'Grid view', 'grid')}${tool('List', 'List view', 'list')}</div></div></div>
 <div id="gallery"></div><button id="more">Load more ${icon('ChevronDown', 16)}</button></div></main>`
 const input = $<HTMLInputElement>('input'),
-  sort = $<HTMLSelectElement>('select'),
   gallery = $('#gallery')
 const dialog = $<HTMLDialogElement>('dialog')
 const nav = () => {
@@ -95,9 +94,7 @@ function render() {
         (cat === 'Recent' && recent.includes(x.id))) &&
       q.every((t) => (x.name + ' ' + x.cat).toLowerCase().includes(t)),
   )
-  if (sort.selectedIndex)
-    matched.sort((a, b) => a.name.localeCompare(b.name) * (sort.selectedIndex === 1 ? 1 : -1))
-  else if (cat === 'Recent') matched.sort((a, b) => recent.indexOf(a.id) - recent.indexOf(b.id))
+  if (cat === 'Recent') matched.sort((a, b) => recent.indexOf(a.id) - recent.indexOf(b.id))
   $('h1').innerHTML = (input.value ? 'Search results' : cat) + ' <span>' + matched.length + '</span>'
   gallery.replaceChildren()
   for (const x of matched.slice(0, limit)) {
@@ -158,7 +155,7 @@ $('#more').onclick = () => {
   limit += 18
   render()
 }
-input.oninput = sort.onchange = () => {
+input.oninput = () => {
   limit = 18
   render()
   scrollTo(0, 0)
@@ -175,4 +172,3 @@ nav()
 applyTheme()
 view(false)
 render()
-
