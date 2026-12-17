@@ -14,8 +14,6 @@ let cat = 'All components',
   theme = store.theme || 'dark'
 const tool = (name: string, label: string, id = '') =>
   `<button class="tool" aria-label="${label}" title="${label}" ${id ? 'id="' + id + '"' : ''}>${icon(name)}</button>`
-const gh =
-$('#app').innerHTML =
   `<aside><a class="brand" href="./"><img src="${facetIcon}" width="33">Facet <em>UI</em></a><nav></nav><a class="git" href="${repo}" target="_blank">${gh} GitHub ${icon('ArrowUpRight', 16)}</a></aside>
 <div id="veil"></div><main><header>${tool('Menu', 'Menu', 'menu')}<div class="crumb">${icon('Layers', 19)} Library ${icon('ChevronRight', 15)} <b>Components</b></div>
 <label>${icon('Search', 17)}<input type="search" placeholder="Search components..." aria-label="Search components"><kbd>Ctrl K</kbd></label>
