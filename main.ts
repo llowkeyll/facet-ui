@@ -10,7 +10,7 @@ const store = localStorage
 const saved = new Set<string>(JSON.parse(store.saved || '[]'))
 let recent: string[] = JSON.parse(store.recent || '[]')
 let cat = 'All components',
-  limit = 18,
+  limit = 40,
   theme = store.theme || 'dark'
 const tool = (name: string, label: string, id = '') =>
   `<button class="tool" aria-label="${label}" title="${label}" ${id ? 'id="' + id + '"' : ''}>${icon(name)}</button>`
@@ -21,8 +21,7 @@ $('#app').innerHTML =
 <div id="veil"></div><main><header>${tool('Menu', 'Menu', 'menu')}<div class="crumb">${icon('Layers', 19)} Library ${icon('ChevronRight', 15)} <b>Components</b></div>
 <label>${icon('Search', 17)}<input type="search" placeholder="Search components..." aria-label="Search components"><kbd>Ctrl K</kbd></label>
 ${tool('Sun', 'Switch theme', 'theme')}<a href="${repo}" target="_blank" aria-label="GitHub">${gh}</a></header>
-<div class="content"><div class="head"><div><h1></h1><p>Explore, customize, and copy interactive TypeScript components.</p></div>
-<div class="controls"><label>${icon('ArrowDownUp', 15)}<select aria-label="Sort"><option>Featured</option><option>Name A–Z</option><option>Name Z–A</option></select>${icon('ChevronDown', 15)}</label><div class="switch">${tool('LayoutGrid', 'Grid view', 'grid')}${tool('List', 'List view', 'list')}</div></div></div>
+<div class="content"><div class="head"><div><h1></h1><p>Explore, customize, and copy interactive TypeScript components.</p></div></div>
 <div id="gallery"></div><button id="more">Load more ${icon('ChevronDown', 16)}</button></div></main>`
 const input = $<HTMLInputElement>('input'),
   gallery = $('#gallery')
@@ -55,11 +54,6 @@ export async function copy(text: string) {
   } catch {
     notify('Clipboard unavailable. Select code in the editor.')
   }
-}
-function view(list: boolean) {
-  gallery.classList.toggle('list', list)
-  $('#grid').classList.toggle('active', !list)
-  $('#list').classList.toggle('active', list)
 }
 function applyTheme() {
   document.documentElement.dataset.theme = store.theme = theme
@@ -149,8 +143,6 @@ $('#theme').onclick = () => {
   applyTheme()
 }
 $('#menu').onclick = $('#veil').onclick = () => document.body.classList.toggle('menu')
-$('#grid').onclick = () => view(false)
-$('#list').onclick = () => view(true)
 $('#more').onclick = () => {
   limit += 18
   render()
@@ -170,5 +162,4 @@ window.onkeydown = (e) => {
 }
 nav()
 applyTheme()
-view(false)
 render()
