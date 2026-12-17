@@ -1,6 +1,6 @@
 /**
- * Shortcut Recorder · capture a keyboard chord for one named action.
- * Click Record and press a key combination; Escape cancels, Backspace clears.
+ * Shortcut Recorder · assign a keyboard chord to one named action.
+ * Record starts capture; Escape cancels; Backspace clears the binding.
  */
 export interface Props {
   accent?: string;
@@ -24,16 +24,21 @@ export function mount(host: HTMLElement, props: Props = {}): void {
 
   root.innerHTML = /* HTML */ `<style>
       :host {
-        --surface: #111016;
-        --surface-raised: #191720;
-        --surface-inset: #0b0a0f;
-        --ink: #f5f3fb;
-        --muted: #a09aad;
-        --line: #ffffff19;
-        --accent: var(--facet-accent, #a78bfa);
-        --success: #62d8a7;
-        --warning: #efc16f;
-        --danger: #f08c9a;
+        --surface: rgba(20, 23, 31, 0.88);
+        --surface-raised: #1b1f2a;
+        --surface-inset: rgba(8, 9, 12, 0.72);
+        --ink: #f4f2fa;
+        --muted: #9ca3af;
+        --quiet: #6b7280;
+        --line: rgba(255, 255, 255, 0.08);
+        --line-hover: rgba(255, 255, 255, 0.16);
+        --accent: var(--facet-accent, #7936ff);
+        --accent-bright: #9775ff;
+        --accent-soft: rgba(121, 54, 255, 0.18);
+        --accent-glow: rgba(121, 54, 255, 0.35);
+        --success: #10b981;
+        --warning: #f59e0b;
+        --danger: #f43f5e;
         --space-1: 4px;
         --space-2: 8px;
         --space-3: 12px;
@@ -41,30 +46,59 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         --radius-sm: 8px;
         --radius-md: 12px;
         --radius-lg: 16px;
-        --border: 1px solid var(--line);
-        display: block;
+        --hairline: 1px solid var(--line);
+        position: relative;
+        display: grid;
         width: 100%;
+        height: clamp(222px, 16.8vw, 268px);
+        place-items: center;
+        overflow: hidden;
         color: var(--ink);
+        background:
+          radial-gradient(
+              circle,
+              rgba(255, 255, 255, 0.09) 1.15px,
+              transparent 1.2px
+            )
+            center / 14px 14px,
+          #08090c;
         font:
-          500 13px/1.45 "Inter Variable",
+          500 12px/1.4 Inter,
+          "Inter Variable",
           system-ui,
           sans-serif;
         color-scheme: dark;
+        container-type: inline-size;
       }
       :host([data-theme="light"]) {
-        --surface: #fff;
-        --surface-raised: #f6f4fb;
-        --surface-inset: #f0edf6;
-        --ink: #252330;
-        --muted: #716d7d;
-        --line: #25233024;
-        --accent: var(--facet-accent, #6544c7);
-        --success: #17845c;
-        --warning: #9b6708;
-        --danger: #bd4158;
+        --surface: rgba(250, 249, 253, 0.92);
+        --surface-raised: #fff;
+        --surface-inset: rgba(241, 239, 247, 0.82);
+        --ink: #211e2b;
+        --muted: #666477;
+        --quiet: #817e8e;
+        --line: rgba(27, 24, 38, 0.1);
+        --line-hover: rgba(27, 24, 38, 0.18);
+        --accent: var(--facet-accent, #6733df);
+        --accent-bright: #6d42db;
+        --accent-soft: rgba(121, 54, 255, 0.12);
+        --accent-glow: rgba(121, 54, 255, 0.2);
+        --success: #087c58;
+        --warning: #956006;
+        --danger: #c52e4d;
         color-scheme: light;
+        background:
+          radial-gradient(
+              circle,
+              rgba(22, 20, 30, 0.1) 1.15px,
+              transparent 1.2px
+            )
+            center / 14px 14px,
+          #f7f6fa;
       }
-      * {
+      *,
+      *::before,
+      *::after {
         box-sizing: border-box;
       }
       button {
@@ -75,87 +109,76 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         display: none !important;
       }
 
+      .favorite-safe-zone {
+        position: absolute;
+        z-index: 0;
+        top: 0;
+        right: 0;
+        width: 48px;
+        height: 48px;
+        pointer-events: none;
+      }
       .panel {
-        width: 100%;
-        padding: var(--space-4);
-        border: var(--border);
+        position: relative;
+        z-index: 1;
+        display: grid;
+        width: min(75%, 460px);
+        height: 82%;
+        min-height: 182px;
+        max-height: calc(100% - 12px);
+        grid-template-rows: auto minmax(44px, 1fr) auto auto;
+        gap: var(--space-2);
+        padding: var(--space-3) 18px var(--space-3) 14px;
+        overflow: hidden;
+        border: var(--hairline);
         border-radius: var(--radius-lg);
         background: var(--surface);
-        animation: enter 0.24s ease-out both;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
       }
       header {
         display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: var(--space-3);
-        margin-bottom: var(--space-4);
+        min-width: 0;
+        flex-direction: column;
+        justify-content: center;
+        gap: 3px;
       }
       .eyebrow {
-        display: block;
-        margin-bottom: var(--space-1);
         color: var(--muted);
         font:
-          600 10px/1.2 ui-monospace,
-          SFMono-Regular,
+          600 9px/1.2 "JetBrains Mono",
+          ui-monospace,
           monospace;
-        letter-spacing: 0.1em;
+        letter-spacing: 0.08em;
         text-transform: uppercase;
       }
       h2 {
         margin: 0;
+        overflow: hidden;
         color: var(--ink);
-        font-size: 14px;
+        font-size: 13px;
         font-weight: 650;
-        line-height: 1.35;
+        letter-spacing: -0.02em;
+        line-height: 1.25;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
-      .state {
-        display: inline-flex;
-        flex: 0 0 auto;
-        align-items: center;
-        gap: 6px;
-        min-height: 24px;
-        padding: 3px 8px;
-        border: var(--border);
-        border-radius: 999px;
-        color: var(--muted);
-        font:
-          600 9px/1 ui-monospace,
-          SFMono-Regular,
-          monospace;
-        letter-spacing: 0.06em;
-      }
-      .dot {
-        width: 6px;
-        height: 6px;
-        border-radius: 50%;
-        background: var(--muted);
-      }
-      .panel[data-state="recording"] .dot {
-        background: var(--warning);
-      }
-      .panel[data-state="captured"] .dot,
-      .panel[data-state="reset"] .dot {
-        background: var(--success);
-      }
-      .panel[data-state="cleared"] .dot {
-        background: var(--danger);
-      }
-
       .binding {
         display: grid;
-        min-height: 66px;
+        min-width: 0;
+        min-height: 44px;
         place-items: center;
-        padding: var(--space-3);
-        border: var(--border);
+        padding: var(--space-2);
+        border: var(--hairline);
         border-radius: var(--radius-md);
         background: var(--surface-inset);
         transition:
-          border-color 0.16s ease,
-          background 0.16s ease;
+          border-color 160ms cubic-bezier(0.2, 0, 0.4, 1),
+          background-color 160ms cubic-bezier(0.2, 0, 0.4, 1);
       }
       .panel[data-state="recording"] .binding {
-        border-color: color-mix(in srgb, var(--accent) 68%, var(--line));
-        background: color-mix(in srgb, var(--accent) 8%, var(--surface-inset));
+        border-color: color-mix(in srgb, var(--accent-bright) 72%, var(--line));
+        background: color-mix(in srgb, var(--accent) 10%, var(--surface-inset));
       }
       .chord {
         display: flex;
@@ -163,135 +186,231 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         align-items: center;
         justify-content: center;
         flex-wrap: wrap;
-        gap: var(--space-2);
+        gap: 6px;
       }
       kbd {
         display: inline-grid;
-        min-width: 32px;
-        min-height: 32px;
+        min-width: 29px;
+        min-height: 27px;
         place-items: center;
-        padding: 0 9px;
-        border: var(--border);
-        border-bottom: 2px solid
-          color-mix(in srgb, var(--accent) 42%, var(--line));
+        padding: 0 7px;
+        border: var(--hairline);
+        border-bottom-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+        border-bottom-width: 2px;
         border-radius: var(--radius-sm);
         background: var(--surface-raised);
         color: var(--ink);
         font:
-          650 12px/1 ui-monospace,
-          SFMono-Regular,
+          650 10px/1 "JetBrains Mono",
+          ui-monospace,
           monospace;
+        font-variant-numeric: tabular-nums;
       }
       .keycap--new {
-        animation: key-pop 0.18s cubic-bezier(0.2, 1.25, 0.35, 1) both;
+        animation: key-arrive 180ms cubic-bezier(0.2, 0, 0.4, 1) both;
       }
       .plus,
       .empty {
         color: var(--muted);
         font:
-          11px ui-monospace,
-          SFMono-Regular,
+          10px "JetBrains Mono",
+          ui-monospace,
           monospace;
       }
       .empty {
-        font-family: "Inter Variable", system-ui, sans-serif;
+        font-family: Inter, "Inter Variable", system-ui, sans-serif;
       }
 
       .actions {
         display: flex;
+        min-width: 0;
         align-items: center;
-        justify-content: space-between;
-        gap: var(--space-2);
-        margin-top: var(--space-3);
+        gap: 4px;
       }
-      button {
-        min-height: 34px;
-        padding: 0 11px;
-        border: var(--border);
+      .primary,
+      .icon-action {
+        display: inline-flex;
+        min-height: 32px;
+        align-items: center;
+        justify-content: center;
+        border: var(--hairline);
         border-radius: var(--radius-sm);
         background: var(--surface-raised);
         cursor: pointer;
-        transition:
-          transform 0.16s ease,
-          background 0.16s ease,
-          border-color 0.16s ease,
-          color 0.16s ease;
         touch-action: manipulation;
+        transition:
+          transform 150ms cubic-bezier(0.2, 0, 0.4, 1),
+          border-color 150ms cubic-bezier(0.2, 0, 0.4, 1),
+          background-color 150ms cubic-bezier(0.2, 0, 0.4, 1),
+          color 150ms cubic-bezier(0.2, 0, 0.4, 1);
       }
-      button:hover:not(:disabled) {
-        border-color: color-mix(in srgb, var(--accent) 50%, var(--line));
+      .primary {
+        min-width: 0;
+        flex: 1 1 auto;
+        justify-content: flex-start;
+        gap: 7px;
+        padding: 0 8px;
+        border-color: color-mix(in srgb, var(--accent) 42%, var(--line));
+        background: var(--accent-soft);
+        color: var(--ink);
+        font-size: 10px;
+        font-weight: 650;
+        white-space: nowrap;
       }
-      button:active:not(:disabled) {
+      .primary:hover:not(:disabled),
+      .icon-action:hover:not(:disabled) {
+        border-color: var(--line-hover);
+        background: color-mix(
+          in srgb,
+          var(--accent) 22%,
+          var(--surface-raised)
+        );
+      }
+      .primary:active:not(:disabled),
+      .icon-action:active:not(:disabled) {
         transform: scale(0.97);
       }
-      button:focus-visible {
-        outline: 2px solid var(--accent);
+      .primary:focus-visible,
+      .icon-action:focus-visible {
+        outline: 2px solid var(--accent-bright);
         outline-offset: 2px;
       }
-      button:disabled {
+      .primary:disabled,
+      .icon-action:disabled {
         cursor: default;
         opacity: 0.42;
       }
-      .primary {
-        display: inline-flex;
-        min-width: 142px;
-        align-items: center;
-        justify-content: center;
-        gap: 7px;
-        border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
-        background: color-mix(
-          in srgb,
-          var(--accent) 16%,
-          var(--surface-raised)
-        );
-        color: var(--ink);
-        font-weight: 600;
-      }
-      .record-icon {
-        width: 7px;
-        height: 7px;
+      .record-dot,
+      .status-dot {
+        width: 6px;
+        height: 6px;
+        flex: 0 0 6px;
         border-radius: 50%;
-        background: var(--accent);
+        background: var(--accent-bright);
       }
-      .panel[data-state="recording"] .record-icon {
+      .panel[data-state="recording"] .record-dot,
+      .panel[data-state="recording"] .status-dot {
         background: var(--warning);
+        box-shadow: 0 0 0 3px
+          color-mix(in srgb, var(--warning) 16%, transparent);
+        animation: live-pulse 1s ease-in-out infinite;
       }
-      .utilities {
+      .icon-action {
+        width: 28px;
+        min-width: 28px;
+        min-height: 28px;
+        flex: 0 0 28px;
+        padding: 0;
+        color: var(--muted);
+      }
+      .icon-action:disabled {
+        color: var(--quiet);
+      }
+      .icon-action svg {
+        width: 12px;
+        height: 12px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.5;
+      }
+      .action-label {
+        display: none;
+      }
+      .footer {
         display: flex;
-        gap: var(--space-1);
-      }
-      .utility {
+        min-width: 0;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
         color: var(--muted);
-        font-size: 11px;
+        font-size: 9px;
+        line-height: 1.3;
       }
-      .hint {
-        min-height: 15px;
-        margin: var(--space-2) 0 0;
+      .status {
+        display: inline-flex;
+        flex: 0 0 auto;
+        align-items: center;
+        gap: 6px;
         color: var(--muted);
-        font-size: 10px;
-        line-height: 1.4;
+        font:
+          600 9px/1.2 "JetBrains Mono",
+          ui-monospace,
+          monospace;
+        letter-spacing: 0.04em;
       }
       output {
         color: inherit;
+        font: inherit;
       }
-      @keyframes enter {
+      .panel[data-state="captured"] .status,
+      .panel[data-state="reset"] .status {
+        color: var(--success);
+      }
+      .panel[data-state="captured"] .status-dot,
+      .panel[data-state="reset"] .status-dot {
+        background: var(--success);
+      }
+      .panel[data-state="cleared"] .status {
+        color: var(--danger);
+      }
+      .panel[data-state="cleared"] .status-dot {
+        background: var(--danger);
+      }
+      .hint {
+        min-width: 0;
+        overflow: hidden;
+        color: var(--muted);
+        text-align: right;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      @container (max-width: 280px) {
+        .panel {
+          padding-right: 22px;
+        }
+      }
+      @container (min-width: 360px) {
+        .actions {
+          gap: 6px;
+        }
+        .primary {
+          gap: 8px;
+          padding-inline: 10px;
+          font-size: 11px;
+        }
+        .icon-action {
+          width: auto;
+          min-width: 62px;
+          flex: 0 0 auto;
+          gap: 5px;
+          padding-inline: 8px;
+        }
+        .action-label {
+          display: inline;
+          font-size: 10px;
+        }
+        .icon-action svg {
+          width: 11px;
+          height: 11px;
+        }
+      }
+      @keyframes key-arrive {
         from {
-          opacity: 0;
-          transform: translate3d(0, 5px, 0) scale(0.99);
+          opacity: 0.55;
+          transform: translate3d(0, 2px, 0) scale(0.9);
         }
         to {
           opacity: 1;
           transform: translate3d(0, 0, 0) scale(1);
         }
       }
-      @keyframes key-pop {
-        from {
-          opacity: 0.5;
-          transform: translate3d(0, 2px, 0) scale(0.86);
-        }
-        to {
-          opacity: 1;
-          transform: translate3d(0, 0, 0) scale(1);
+      @keyframes live-pulse {
+        50% {
+          opacity: 0.55;
+          transform: scale(0.78);
         }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -304,16 +423,11 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         }
       }
     </style>
+    <span class="favorite-safe-zone" aria-hidden="true"></span>
     <section class="panel" data-state="ready" aria-labelledby="label">
       <header>
-        <div>
-          <span class="eyebrow">INPUT / SHORTCUT</span>
-          <h2 id="label">Keyboard shortcut</h2>
-        </div>
-        <span class="state"
-          ><span class="dot" aria-hidden="true"></span
-          ><output id="status" aria-live="polite">READY</output></span
-        >
+        <span class="eyebrow">INPUT / 177</span>
+        <h2 id="label">Keyboard shortcut</h2>
       </header>
       <div class="binding">
         <div
@@ -323,33 +437,52 @@ export function mount(host: HTMLElement, props: Props = {}): void {
           aria-label="Current shortcut"
         ></div>
       </div>
-      <div class="actions">
+    <div class="actions" role="group" aria-label="Shortcut controls">
         <button
           class="primary"
           id="record"
           type="button"
+          aria-label="Record shortcut"
           aria-pressed="false"
           aria-describedby="hint"
         >
-          <span class="record-icon" aria-hidden="true"></span
-          ><span id="record-label">Record shortcut</span>
+          <span class="record-dot" aria-hidden="true"></span>
+          <span id="record-label">Record</span>
         </button>
-        <div class="utilities">
-          <button
-            class="utility"
-            id="clear"
-            type="button"
-            aria-label="Clear shortcut"
-          >
-            Clear
-          </button>
-          <button class="utility" id="reset" type="button">Reset</button>
-        </div>
+        <button
+          class="icon-action"
+          id="clear"
+          type="button"
+          aria-label="Clear shortcut"
+          title="Clear shortcut"
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path
+              d="M3 4.5h10M6 4.5V3h4v1.5M5 6.5v5.2c0 .7.5 1.3 1.2 1.3h3.6c.7 0 1.2-.6 1.2-1.3V6.5M6.5 7.2v4M9.5 7.2v4"
+            />
+          </svg>
+          <span class="action-label">Clear</span>
+        </button>
+        <button
+          class="icon-action"
+          id="reset"
+          type="button"
+          aria-label="Restore default shortcut"
+          title="Restore default shortcut"
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3.1 6.4A5 5 0 1 1 3 9M3 3.8v3.3h3.3" />
+          </svg>
+          <span class="action-label">Reset</span>
+        </button>
       </div>
-      <p class="hint" id="hint">
-        Choose Record, then press a key combination. Esc cancels; Backspace
-        clears.
-      </p>
+      <div class="footer">
+        <span class="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <output id="status" aria-live="polite">READY</output>
+        </span>
+        <span class="hint" id="hint">Esc cancels · ⌫ clears</span>
+      </div>
     </section>`;
 
   const panel = root.querySelector<HTMLElement>(".panel")!;
@@ -371,20 +504,22 @@ export function mount(host: HTMLElement, props: Props = {}): void {
   const display = (value: string | null, animate = false) => {
     chord.replaceChildren();
     const parts = value ? value.split(" + ").filter(Boolean) : [];
-    if (!parts.length) {
+
+    if (parts.length === 0) {
       const empty = document.createElement("span");
       empty.className = "empty";
       empty.textContent = "No shortcut assigned";
       chord.append(empty);
     } else {
       parts.forEach((part, index) => {
-        if (index) {
+        if (index > 0) {
           const plus = document.createElement("span");
           plus.className = "plus";
           plus.textContent = "+";
           plus.setAttribute("aria-hidden", "true");
           chord.append(plus);
         }
+
         const key = document.createElement("kbd");
         key.className =
           animate && index === parts.length - 1 ? "keycap--new" : "";
@@ -393,6 +528,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         chord.append(key);
       });
     }
+
     chord.setAttribute(
       "aria-label",
       value ? "Current shortcut " + value : "No shortcut assigned",
@@ -408,10 +544,9 @@ export function mount(host: HTMLElement, props: Props = {}): void {
     recording = false;
     panel.dataset.state = next;
     record.setAttribute("aria-pressed", "false");
-    recordLabel.textContent = "Record shortcut";
+    recordLabel.textContent = "Record";
     status.textContent = message;
-    hint.textContent =
-      "Choose Record, then press a key combination. Esc cancels; Backspace clears.";
+    hint.textContent = "Esc cancels · ⌫ clears";
   };
 
   const clearShortcut = () => {
@@ -427,8 +562,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
     record.setAttribute("aria-pressed", "true");
     recordLabel.textContent = "Listening…";
     status.textContent = "LISTENING";
-    hint.textContent =
-      "Press a key combination now. Esc cancels; Backspace clears.";
+    hint.textContent = "Press a shortcut · Esc cancels · ⌫ clears";
     record.focus();
   };
 
@@ -462,7 +596,9 @@ export function mount(host: HTMLElement, props: Props = {}): void {
     { signal: controller.signal },
   );
 
-  clear.addEventListener("click", clearShortcut, { signal: controller.signal });
+  clear.addEventListener("click", clearShortcut, {
+    signal: controller.signal,
+  });
   reset.addEventListener(
     "click",
     () => {
@@ -515,6 +651,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       if (event.metaKey) parts.push("Meta");
       parts.push(key);
       shortcut = parts.join(" + ");
+
       display(shortcut, true);
       finish("captured", "CAPTURED");
       props.onChange?.(shortcut);

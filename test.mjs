@@ -26,6 +26,39 @@ try {
   assert.equal(await firstCard.evaluate((el) => getComputedStyle(el).transform), 'none')
   for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
   assert.equal(await page.locator('#gallery > article').count(), entries.length)
+  const recorderStage = page.locator('#gallery > article').filter({ hasText: 'Shortcut Recorder' }).locator('.stage')
+  assert.equal(await recorderStage.count(), 1)
+  const recorderGeometry = await recorderStage.evaluate((stage) => {
+    const host = stage.querySelector('.example')
+    const root = host?.shadowRoot
+    const panel = root?.querySelector('.panel')
+    const safe = root?.querySelector('.favorite-safe-zone')
+    if (!host || !root || !panel || !safe) return null
+    const stageRect = stage.getBoundingClientRect()
+    const panelRect = panel.getBoundingClientRect()
+    const safeRect = safe.getBoundingClientRect()
+    const interactive = root.querySelectorAll('#label, #chord, #record, #clear, #reset, #status')
+    const collision = [...interactive].some((element) => {
+      const rect = element.getBoundingClientRect()
+      return rect.left < safeRect.right && rect.right > safeRect.left &&
+        rect.top < safeRect.bottom && rect.bottom > safeRect.top
+    })
+    return {
+      panelRatio: panelRect.width / stageRect.width,
+      safeWidth: safeRect.width,
+      safeHeight: safeRect.height,
+      collision,
+      canvas: getComputedStyle(host).backgroundColor,
+      dots: getComputedStyle(host).backgroundImage,
+    }
+  })
+  assert.ok(recorderGeometry)
+  assert.ok(Math.abs(recorderGeometry.panelRatio - 0.75) < 0.02)
+  assert.equal(recorderGeometry.safeWidth, 48)
+  assert.equal(recorderGeometry.safeHeight, 48)
+  assert.equal(recorderGeometry.collision, false)
+  assert.equal(recorderGeometry.canvas, 'rgb(8, 9, 12)')
+  assert.ok(recorderGeometry.dots.startsWith('radial-gradient'))
   for (const theme of ['dark', 'light']) {
     if (theme === 'light') await page.locator('#theme').click()
     const problems = await page.locator('.example').evaluateAll(
@@ -346,6 +379,10 @@ try {
                 break
               }
               case 'shortcut-recorder': {
+                const safeZone = el('.favorite-safe-zone').getBoundingClientRect()
+                check(safeZone.width === 48 && safeZone.height === 48)
+                check(getComputedStyle(host).backgroundColor === 'rgb(8, 9, 12)')
+                check(getComputedStyle(el('.panel')).backdropFilter === 'blur(8px)')
                 el('#record').click()
                 check(el('#record').getAttribute('aria-pressed') === 'true')
                 el('#record').dispatchEvent(
