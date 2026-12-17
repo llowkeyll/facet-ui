@@ -130,7 +130,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         width: min(176px, 75%);
         aspect-ratio: 1 / 1;
         max-height: calc(100% - 28px);
-        margin-top: 28px;
+        margin-top: 45px;
         grid-template-rows: auto minmax(38px, 1fr) auto auto;
         gap: var(--space-2);
         padding: var(--space-3);
