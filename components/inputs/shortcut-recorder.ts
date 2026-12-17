@@ -10,7 +10,12 @@ export interface Props {
 }
 
 type CaptureState =
-  "ready" | "recording" | "captured" | "cleared" | "cancelled" | "reset";
+  | "ready"
+  | "recording"
+  | "captured"
+  | "cleared"
+  | "cancelled"
+  | "reset";
 
 const activeMounts = new WeakMap<HTMLElement, AbortController>();
 
@@ -40,11 +45,10 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         --warning: #f59e0b;
         --danger: #f43f5e;
         --space-1: 4px;
-        --space-2: 8px;
-        --space-3: 12px;
-        --space-4: 16px;
-        --radius-sm: 8px;
-        --radius-md: 12px;
+        --space-2: 6px;
+        --space-3: 10px;
+        --radius-sm: 7px;
+        --radius-md: 10px;
         --radius-lg: 16px;
         --hairline: 1px solid var(--line);
         position: relative;
@@ -56,13 +60,14 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         color: var(--ink);
         background:
           radial-gradient(
-              circle,
-              rgba(255, 255, 255, 0.09) 1.15px,
-            )
+            circle,
+            rgba(255, 255, 255, 0.09) 1.15px,
+            transparent 1.2px
+          )
             center / 14px 14px,
           #08090c;
         font:
-          500 12px/1.4 Inter,
+          500 12px/1.35 Inter,
           "Inter Variable",
           system-ui,
           sans-serif;
@@ -88,10 +93,10 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         color-scheme: light;
         background:
           radial-gradient(
-              circle,
-              rgba(22, 20, 30, 0.1) 1.15px,
-              transparent 1.2px
-            )
+            circle,
+            rgba(22, 20, 30, 0.1) 1.15px,
+            transparent 1.2px
+          )
             center / 14px 14px,
           #f7f6fa;
       }
@@ -117,17 +122,19 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         height: 48px;
         pointer-events: none;
       }
+
+      /* Thinner square card with rounded corners, lowered inside the preview stage */
       .panel {
         position: relative;
         z-index: 1;
         display: grid;
-        width: min(75%, 460px);
-        height: 82%;
-        min-height: 182px;
-        max-height: calc(100% - 12px);
-        grid-template-rows: auto minmax(44px, 1fr) auto auto;
+        width: min(176px, 75%);
+        aspect-ratio: 1 / 1;
+        max-height: calc(100% - 28px);
+        margin-top: 22px;
+        grid-template-rows: auto minmax(38px, 1fr) auto auto;
         gap: var(--space-2);
-        padding: var(--space-3) 18px var(--space-3) 14px;
+        padding: var(--space-3);
         overflow: hidden;
         border: var(--hairline);
         border-radius: var(--radius-lg);
@@ -135,17 +142,18 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         backdrop-filter: blur(8px);
         -webkit-backdrop-filter: blur(8px);
       }
+
       header {
         display: flex;
         min-width: 0;
         flex-direction: column;
         justify-content: center;
-        gap: 3px;
+        gap: 2px;
       }
       .eyebrow {
         color: var(--muted);
         font:
-          600 9px/1.2 "JetBrains Mono",
+          600 8.5px/1.15 "JetBrains Mono",
           ui-monospace,
           monospace;
         letter-spacing: 0.08em;
@@ -155,19 +163,20 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         margin: 0;
         overflow: hidden;
         color: var(--ink);
-        font-size: 13px;
+        font-size: 12px;
         font-weight: 650;
         letter-spacing: -0.02em;
-        line-height: 1.25;
+        line-height: 1.2;
         text-overflow: ellipsis;
         white-space: nowrap;
       }
+
       .binding {
         display: grid;
         min-width: 0;
-        min-height: 44px;
+        min-height: 38px;
         place-items: center;
-        padding: var(--space-2);
+        padding: 4px 6px;
         border: var(--hairline);
         border-radius: var(--radius-md);
         background: var(--surface-inset);
@@ -185,14 +194,14 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         align-items: center;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 6px;
+        gap: 4px;
       }
       kbd {
         display: inline-grid;
-        min-width: 29px;
-        min-height: 27px;
+        min-width: 24px;
+        min-height: 22px;
         place-items: center;
-        padding: 0 7px;
+        padding: 0 5px;
         border: var(--hairline);
         border-bottom-color: color-mix(in srgb, var(--accent) 45%, var(--line));
         border-bottom-width: 2px;
@@ -200,7 +209,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         background: var(--surface-raised);
         color: var(--ink);
         font:
-          650 10px/1 "JetBrains Mono",
+          650 9px/1 "JetBrains Mono",
           ui-monospace,
           monospace;
         font-variant-numeric: tabular-nums;
@@ -212,12 +221,13 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       .empty {
         color: var(--muted);
         font:
-          10px "JetBrains Mono",
+          9px/1 "JetBrains Mono",
           ui-monospace,
           monospace;
       }
       .empty {
         font-family: Inter, "Inter Variable", system-ui, sans-serif;
+        text-align: center;
       }
 
       .actions {
@@ -229,7 +239,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       .primary,
       .icon-action {
         display: inline-flex;
-        min-height: 32px;
+        min-height: 26px;
         align-items: center;
         justify-content: center;
         border: var(--hairline);
@@ -247,12 +257,12 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         min-width: 0;
         flex: 1 1 auto;
         justify-content: flex-start;
-        gap: 7px;
-        padding: 0 8px;
+        gap: 5px;
+        padding: 0 6px;
         border-color: color-mix(in srgb, var(--accent) 42%, var(--line));
         background: var(--accent-soft);
         color: var(--ink);
-        font-size: 10px;
+        font-size: 9.5px;
         font-weight: 650;
         white-space: nowrap;
       }
@@ -281,9 +291,9 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       }
       .record-dot,
       .status-dot {
-        width: 6px;
-        height: 6px;
-        flex: 0 0 6px;
+        width: 5px;
+        height: 5px;
+        flex: 0 0 5px;
         border-radius: 50%;
         background: var(--accent-bright);
       }
@@ -295,10 +305,10 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         animation: live-pulse 1s ease-in-out infinite;
       }
       .icon-action {
-        width: 28px;
-        min-width: 28px;
-        min-height: 28px;
-        flex: 0 0 28px;
+        width: 24px;
+        min-width: 24px;
+        min-height: 24px;
+        flex: 0 0 24px;
         padding: 0;
         color: var(--muted);
       }
@@ -306,8 +316,8 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         color: var(--quiet);
       }
       .icon-action svg {
-        width: 12px;
-        height: 12px;
+        width: 11px;
+        height: 11px;
         fill: none;
         stroke: currentColor;
         stroke-linecap: round;
@@ -317,24 +327,25 @@ export function mount(host: HTMLElement, props: Props = {}): void {
       .action-label {
         display: none;
       }
+
       .footer {
         display: flex;
         min-width: 0;
         align-items: center;
         justify-content: space-between;
-        gap: 8px;
+        gap: 4px;
         color: var(--muted);
-        font-size: 9px;
-        line-height: 1.3;
+        font-size: 8px;
+        line-height: 1.2;
       }
       .status {
         display: inline-flex;
         flex: 0 0 auto;
         align-items: center;
-        gap: 6px;
+        gap: 4px;
         color: var(--muted);
         font:
-          600 9px/1.2 "JetBrains Mono",
+          600 8px/1.1 "JetBrains Mono",
           ui-monospace,
           monospace;
         letter-spacing: 0.04em;
@@ -366,36 +377,6 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         white-space: nowrap;
       }
 
-      @container (max-width: 280px) {
-        .panel {
-          padding-right: 22px;
-        }
-      }
-      @container (min-width: 360px) {
-        .actions {
-          gap: 6px;
-        }
-        .primary {
-          gap: 8px;
-          padding-inline: 10px;
-          font-size: 11px;
-        }
-        .icon-action {
-          width: auto;
-          min-width: 62px;
-          flex: 0 0 auto;
-          gap: 5px;
-          padding-inline: 8px;
-        }
-        .action-label {
-          display: inline;
-          font-size: 10px;
-        }
-        .icon-action svg {
-          width: 11px;
-          height: 11px;
-        }
-      }
       @keyframes key-arrive {
         from {
           opacity: 0.55;
@@ -436,7 +417,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
           aria-label="Current shortcut"
         ></div>
       </div>
-    <div class="actions" role="group" aria-label="Shortcut controls">
+      <div class="actions" role="group" aria-label="Shortcut controls">
         <button
           class="primary"
           id="record"
