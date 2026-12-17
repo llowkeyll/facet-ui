@@ -45,7 +45,7 @@ mount(host, {
 })
 ```
 
-`Shortcut Recorder` captures modifier and key combinations. Escape cancels recording; Backspace clears the binding; Reset restores the default.
+`Shortcut Recorder` captures modifier and key combinations for a named action. Escape cancels recording; Backspace or Clear removes the binding; Reset restores the default. Set `label`, `defaultShortcut`, or `accent` through its typed `Props` interface, and use `onChange` to receive the new chord or `null`.
 
 Set `host.dataset.theme` to `light` to switch themes. The component uses a shadow root to keep its CSS local. Retain the [Lucide license notices](LUCIDE-LICENSE) when redistributing icons.
 

@@ -56,7 +56,11 @@ try {
         const host = document.createElement('div')
         document.body.append(host)
         try {
-          new Function('host', 'props', s + ';mount(host,props)')(host, { accent: '#123456' })
+          const changes = []
+          new Function('host', 'props', s + ';mount(host,props)')(host, {
+            accent: '#123456',
+            onChange: ids[i] === 'shortcut-recorder' ? (value) => changes.push(value) : undefined,
+          })
           const root = host.shadowRoot
           const el = (s) => root.querySelector(s)
           const check = (v) => {
@@ -343,14 +347,29 @@ try {
               }
               case 'shortcut-recorder': {
                 el('#record').click()
+                check(el('#record').getAttribute('aria-pressed') === 'true')
                 el('#record').dispatchEvent(
                   new KeyboardEvent('keydown', { key: 'p', ctrlKey: true, bubbles: true }),
                 )
                 check(el('#chord').getAttribute('aria-label') === 'Current shortcut Ctrl + P')
                 check(el('#record').getAttribute('aria-pressed') === 'false')
                 check(el('#status').textContent === 'CAPTURED')
+                check(changes[0] === 'Ctrl + P')
+                el('#clear').click()
+                check(el('#chord').getAttribute('aria-label') === 'No shortcut assigned')
+                check(el('#status').textContent === 'CLEARED')
+                check(changes[1] === null)
+                el('#record').click()
+                el('#record').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
+                check(el('#status').textContent === 'CANCELLED')
+                check(el('#record').getAttribute('aria-pressed') === 'false')
+                el('#record').click()
+                el('#record').dispatchEvent(new KeyboardEvent('keydown', { key: 'Backspace', bubbles: true }))
+                check(el('#chord').getAttribute('aria-label') === 'No shortcut assigned')
+                check(changes[2] === null)
                 el('#reset').click()
                 check(el('#chord').getAttribute('aria-label') === 'Current shortcut Ctrl + K')
+                check(changes[3] === 'Ctrl + K')
                 break
               }
               case 'otp-focus-grid': {
