@@ -1054,5 +1054,11 @@
     "id": "threshold-gauge",
     "cat": "Data display",
     "path": "./components/data-display/threshold-gauge.ts"
+  },
+  {
+    "name": "Shortcut Recorder",
+    "id": "shortcut-recorder",
+    "cat": "Inputs",
+    "path": "./components/inputs/shortcut-recorder.ts"
   }
 ]

@@ -1,6 +1,6 @@
 # Facet UI
 
-A local playground for 300 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+A local playground for 177 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
 
 ![Facet component gallery](docs/gallery.png)
 
@@ -35,12 +35,17 @@ The workflow in `.github/workflows/pages.yml` builds and deploys the site whenev
 Each [component](components/) exports a `mount` function and contains its own markup, styles, icons, and event handlers. Place a `<div id="example"></div>` in your page and import the downloaded file in a TypeScript project.
 
 ```ts
-import { mount } from './shimmer-button'
+import { mount } from './shortcut-recorder'
 
 const host = document.querySelector<HTMLElement>('#example')!
 host.dataset.theme = 'dark'
-mount(host)
+mount(host, {
+  defaultShortcut: 'Ctrl + K',
+  onChange: (shortcut) => console.log(shortcut ?? 'Shortcut cleared'),
+})
 ```
+
+`Shortcut Recorder` captures modifier and key combinations. Escape cancels recording; Backspace clears the binding; Reset restores the default.
 
 Set `host.dataset.theme` to `light` to switch themes. The component uses a shadow root to keep its CSS local. Retain the [Lucide license notices](LUCIDE-LICENSE) when redistributing icons.
 

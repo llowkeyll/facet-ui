@@ -4,7 +4,7 @@ import { preview } from 'vite'
 import { readFileSync } from 'node:fs'
 import { transform } from 'sucrase'
 const entries = JSON.parse(readFileSync('catalog.json', 'utf8'))
-assert.equal(entries.length, 176)
+assert.equal(entries.length, 177)
 assert.equal(entries.length, new Set(entries.map((x) => x.id)).size)
 assert.equal(entries.length, new Set(entries.map((x) => x.name)).size)
 const server = await preview({ preview: { host: '127.0.0.1', port: 0, open: false } })
@@ -339,6 +339,18 @@ try {
               case 'shake-validation-field': {
                 el('#form').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
                 check(el('#entry').getAttribute('aria-invalid') === 'true')
+                break
+              }
+              case 'shortcut-recorder': {
+                el('#record').click()
+                el('#record').dispatchEvent(
+                  new KeyboardEvent('keydown', { key: 'p', ctrlKey: true, bubbles: true }),
+                )
+                check(el('#chord').getAttribute('aria-label') === 'Current shortcut Ctrl + P')
+                check(el('#record').getAttribute('aria-pressed') === 'false')
+                check(el('#status').textContent === 'CAPTURED')
+                el('#reset').click()
+                check(el('#chord').getAttribute('aria-label') === 'Current shortcut Ctrl + K')
                 break
               }
               case 'otp-focus-grid': {
