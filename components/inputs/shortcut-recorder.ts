@@ -62,6 +62,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
           radial-gradient(
             circle,
             rgba(255, 255, 255, 0.09) 1.15px,
+            transparent 1.2px
           )
             center / 14px 14px,
           #08090c;
@@ -127,7 +128,7 @@ export function mount(host: HTMLElement, props: Props = {}): void {
         position: relative;
         z-index: 1;
         display: grid;
-        width: min(176px, 75%);
+        width: min(75%, 254px);
         aspect-ratio: 1 / 1;
         max-height: calc(100% - 28px);
         margin-top: 45px;

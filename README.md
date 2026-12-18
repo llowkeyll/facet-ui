@@ -1,6 +1,6 @@
 # Facet UI
 
-A local playground for 177 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
+A local playground for 178 standalone TypeScript components. Try the interaction, adjust the colors, and copy a complete file into your project.
 
 ![Facet component gallery](docs/gallery.png)
 
@@ -46,6 +46,8 @@ mount(host, {
 ```
 
 `Shortcut Recorder` captures modifier and key combinations for a named action inside a centered, responsive glass panel. Its dotted canvas leaves a 48px favorite-button clearance at the top right. Escape cancels recording; Backspace or Clear removes the binding; Reset restores the default. Set `label`, `defaultShortcut`, or `accent` through its typed `Props` interface, and use `onChange` to receive the new chord or `null`.
+
+`Inline Rename` turns a file name into an editable row. Select the row to start editing; Enter or the check button saves, Escape or the cancel button restores the previous name. Blank names shake the field and are rejected, and a live counter tracks the `maxLength` limit. Set `value`, `maxLength`, or `accent` through its typed `Props` interface, and use `onChange` to receive each saved name.
 
 Set `host.dataset.theme` to `light` to switch themes. The component uses a shadow root to keep its CSS local. Retain the [Lucide license notices](LUCIDE-LICENSE) when redistributing icons.
 
