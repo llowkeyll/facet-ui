@@ -4,7 +4,7 @@ import { preview } from 'vite'
 import { readFileSync } from 'node:fs'
 import { transform } from 'sucrase'
 const entries = JSON.parse(readFileSync('catalog.json', 'utf8'))
-assert.equal(entries.length, 177)
+assert.equal(entries.length, 178)
 assert.equal(entries.length, new Set(entries.map((x) => x.id)).size)
 assert.equal(entries.length, new Set(entries.map((x) => x.name)).size)
 const server = await preview({ preview: { host: '127.0.0.1', port: 0, open: false } })
@@ -24,7 +24,7 @@ try {
   const firstCard = page.locator('#gallery > article').first()
   await firstCard.hover()
   assert.equal(await firstCard.evaluate((el) => getComputedStyle(el).transform), 'none')
-  for (let i = 0; i < Math.ceil(entries.length / 18) - 1; i++) await page.locator('#more').click()
+  for (let i = 0; i < Math.ceil(Math.max(0, entries.length - 40) / 18); i++) await page.locator('#more').click()
   assert.equal(await page.locator('#gallery > article').count(), entries.length)
   const recorderStage = page.locator('#gallery > article').filter({ hasText: 'Shortcut Recorder' }).locator('.stage')
   assert.equal(await recorderStage.count(), 1)
@@ -92,18 +92,51 @@ try {
           const changes = []
           new Function('host', 'props', s + ';mount(host,props)')(host, {
             accent: '#123456',
-            onChange: ids[i] === 'shortcut-recorder' ? (value) => changes.push(value) : undefined,
+            onChange: ['shortcut-recorder', 'inline-rename'].includes(ids[i])
+              ? (value) => changes.push(value)
+              : undefined,
           })
           const root = host.shadowRoot
           const el = (s) => root.querySelector(s)
           const check = (v) => {
             if (!v) throw Error('Unexpected interaction state')
           }
-          if (['detent-meter', 'shimmer-orbit', 'velocity-carousel'].includes(ids[i])) {
+          if (
+            ['detent-meter', 'shimmer-orbit', 'velocity-carousel', 'inline-rename'].includes(ids[i])
+          ) {
             check(host.style.getPropertyValue('--facet-accent') === '#123456')
           }
           function exercise(id) {
             switch (id) {
+              case 'inline-rename': {
+                check(el('.text').textContent === 'Quarterly report')
+                el('#name').click()
+                check(el('#editor').hidden === false)
+                check(el('#name').hidden === true)
+                check(el('#input').value === 'Quarterly report')
+                el('#input').value = '  Design   brief  '
+                el('#input').dispatchEvent(new Event('input'))
+                check(el('#status').textContent === 'Unsaved changes')
+                el('#editor').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+                check(el('.text').textContent === 'Design brief')
+                check(el('#status').textContent === 'Saved')
+                check(changes[0] === 'Design brief')
+                check(el('#count').textContent === '12 / 32')
+                el('#name').click()
+                el('#editor').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+                check(el('#status').textContent === 'Unchanged')
+                check(changes.length === 1)
+                el('#name').click()
+                el('#input').value = '   '
+                el('#editor').dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }))
+                check(el('#input').getAttribute('aria-invalid') === 'true')
+                check(el('#status').textContent === 'Name required')
+                el('#input').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
+                check(el('.text').textContent === 'Design brief')
+                check(el('#status').textContent === 'Cancelled')
+                check(changes.length === 1)
+                break
+              }
               case 'flux-launch': {
                 el('button').click()
                 check(el('button').ariaPressed === 'true')
@@ -524,6 +557,20 @@ try {
     assert.equal(await demo.locator('.deck').getAttribute('aria-pressed'), 'false')
     await page.locator('main>header input').clear()
   }
+  {
+    await page.locator('main>header input').fill('Inline Rename')
+    const demo = page.locator('.example')
+    await demo.getByRole('button', { name: 'Rename Quarterly report' }).click()
+    await demo.getByLabel('File name').fill('Launch notes')
+    await demo.getByLabel('File name').press('Enter')
+    await demo.getByText('Saved').waitFor()
+    await demo.getByRole('button', { name: 'Rename Launch notes' }).waitFor()
+    await demo.getByRole('button', { name: 'Rename Launch notes' }).click()
+    await demo.getByLabel('File name').press('Escape')
+    await demo.getByText('Cancelled').waitFor()
+    assert.equal(await demo.locator('form.editor').isVisible(), false)
+    await page.locator('main>header input').clear()
+  }
   await page.locator('[data-cat="Buttons"]').click()
   await page.getByRole('button', { name: 'Save Shimmer Button', exact: true }).click()
   await page.locator('[data-cat="Saved"]').click()
@@ -535,7 +582,7 @@ try {
   await page.locator('#palette input').first().dispatchEvent('change')
   await page.getByText('Draft saved locally').waitFor()
   await page.locator('#reset').click()
-  await page.getByText('Original component').waitFor()
+  await page.getByText('Reset to original').waitFor()
   await frame.getByText('Generate').click()
   await frame.getByText('Creating').waitFor()
   await page.locator('.cm-content').press('Control+a')

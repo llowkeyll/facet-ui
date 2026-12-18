@@ -1060,5 +1060,11 @@
     "id": "shortcut-recorder",
     "cat": "Inputs",
     "path": "./components/inputs/shortcut-recorder.ts"
+  },
+  {
+    "name": "Inline Rename",
+    "id": "inline-rename",
+    "cat": "Inputs",
+    "path": "./components/inputs/inline-rename.ts"
   }
 ]
